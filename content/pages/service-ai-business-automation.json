@@ -1,0 +1,554 @@
+{
+  "page": "Service – AI Business Automation",
+  "order": 4,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "Services",
+      "text": "Services"
+    },
+    {
+      "original": "AI Business Automation",
+      "text": "AI Business Automation"
+    },
+    {
+      "original": "SERVICE 02 · BUSINESS PROCESS AUTOMATION",
+      "text": "SERVICE 02 · BUSINESS PROCESS AUTOMATION"
+    },
+    {
+      "original": "AI Business",
+      "text": "AI Business"
+    },
+    {
+      "original": "Automation",
+      "text": "Automation"
+    },
+    {
+      "original": "Services.",
+      "text": "Services."
+    },
+    {
+      "original": "Less Manual Work.",
+      "text": "Less Manual Work."
+    },
+    {
+      "original": "More Business Growth.",
+      "text": "More Business Growth."
+    },
+    {
+      "original": "Nexora Studios helps businesses streamline repetitive tasks, connect their existing tools and build intelligent automation workflows that reduce manual work, improve operational efficiency and give teams more time for meaningful work.",
+      "text": "Nexora Studios helps businesses streamline repetitive tasks, connect their existing tools and build intelligent automation workflows that reduce manual work, improve operational efficiency and give teams more time for meaningful work."
+    },
+    {
+      "original": "Book Your AI Discovery Call",
+      "text": "Book Your AI Discovery Call"
+    },
+    {
+      "original": "See How It Works",
+      "text": "See How It Works"
+    },
+    {
+      "original": "Works with your current tools",
+      "text": "Works with your current tools"
+    },
+    {
+      "original": "You approve every rule",
+      "text": "You approve every rule"
+    },
+    {
+      "original": "Human oversight built in",
+      "text": "Human oversight built in"
+    },
+    {
+      "original": "LIVE AUTOMATION WORKFLOW",
+      "text": "LIVE AUTOMATION WORKFLOW"
+    },
+    {
+      "original": "ILLUSTRATIVE",
+      "text": "ILLUSTRATIVE"
+    },
+    {
+      "original": "Lead management · example run",
+      "text": "Lead management · example run"
+    },
+    {
+      "original": "5 / 6 steps",
+      "text": "5 / 6 steps"
+    },
+    {
+      "original": "01 · TRIGGER",
+      "text": "01 · TRIGGER"
+    },
+    {
+      "original": "New customer enquiry received",
+      "text": "New customer enquiry received"
+    },
+    {
+      "original": "Website form · 09:41:02",
+      "text": "Website form · 09:41:02"
+    },
+    {
+      "original": "DONE",
+      "text": "DONE"
+    },
+    {
+      "original": "02 · AI · EXTRACT",
+      "text": "02 · AI · EXTRACT"
+    },
+    {
+      "original": "Enquiry details extracted",
+      "text": "Enquiry details extracted"
+    },
+    {
+      "original": "Service, location, timeline · 09:41:04",
+      "text": "Service, location, timeline · 09:41:04"
+    },
+    {
+      "original": "03 · RULES · QUALIFY",
+      "text": "03 · RULES · QUALIFY"
+    },
+    {
+      "original": "Lead qualified against your criteria",
+      "text": "Lead qualified against your criteria"
+    },
+    {
+      "original": "Matches service area and budget · 09:41:05",
+      "text": "Matches service area and budget · 09:41:05"
+    },
+    {
+      "original": "04 · CRM",
+      "text": "04 · CRM"
+    },
+    {
+      "original": "Contact added to the CRM",
+      "text": "Contact added to the CRM"
+    },
+    {
+      "original": "New deal created · 09:41:06",
+      "text": "New deal created · 09:41:06"
+    },
+    {
+      "original": "05 · FOLLOW-UP",
+      "text": "05 · FOLLOW-UP"
+    },
+    {
+      "original": "Personalized follow-up prepared",
+      "text": "Personalized follow-up prepared"
+    },
+    {
+      "original": "Sent by approved rule · 09:41:07",
+      "text": "Sent by approved rule · 09:41:07"
+    },
+    {
+      "original": "RUNNING",
+      "text": "RUNNING"
+    },
+    {
+      "original": "06 · NOTIFY",
+      "text": "06 · NOTIFY"
+    },
+    {
+      "original": "Sales team notified",
+      "text": "Sales team notified"
+    },
+    {
+      "original": "Waiting · Slack / email",
+      "text": "Waiting · Slack / email"
+    },
+    {
+      "original": "QUEUED",
+      "text": "QUEUED"
+    },
+    {
+      "original": "Runs around the clock",
+      "text": "Runs around the clock"
+    },
+    {
+      "original": "Exceptions go to a person",
+      "text": "Exceptions go to a person"
+    },
+    {
+      "original": "Example only · not a client system",
+      "text": "Example only · not a client system"
+    },
+    {
+      "original": "THE CHALLENGE",
+      "text": "THE CHALLENGE"
+    },
+    {
+      "original": "Manual work shouldn't",
+      "text": "Manual work shouldn't"
+    },
+    {
+      "original": "slow your business down.",
+      "text": "slow your business down."
+    },
+    {
+      "original": "When growth depends on people copying data, chasing replies and building reports by hand, small delays add up — and customers notice.",
+      "text": "When growth depends on people copying data, chasing replies and building reports by hand, small delays add up — and customers notice."
+    },
+    {
+      "original": "Slow Lead Response",
+      "text": "Slow Lead Response"
+    },
+    {
+      "original": "Potential customers can lose interest when enquiries wait hours for a reply.",
+      "text": "Potential customers can lose interest when enquiries wait hours for a reply."
+    },
+    {
+      "original": "Repetitive Data Entry",
+      "text": "Repetitive Data Entry"
+    },
+    {
+      "original": "Copying information between apps takes time and makes errors more likely.",
+      "text": "Copying information between apps takes time and makes errors more likely."
+    },
+    {
+      "original": "Manual Reporting",
+      "text": "Manual Reporting"
+    },
+    {
+      "original": "Pulling numbers from several tools into a report creates admin work every week.",
+      "text": "Pulling numbers from several tools into a report creates admin work every week."
+    },
+    {
+      "original": "Inconsistent Follow-ups",
+      "text": "Inconsistent Follow-ups"
+    },
+    {
+      "original": "Without an organized workflow, enquiries and follow-up opportunities slip through.",
+      "text": "Without an organized workflow, enquiries and follow-up opportunities slip through."
+    },
+    {
+      "original": "CAPABILITIES",
+      "text": "CAPABILITIES"
+    },
+    {
+      "original": "What our AI business automation",
+      "text": "What our AI business automation"
+    },
+    {
+      "original": "services include.",
+      "text": "services include."
+    },
+    {
+      "original": "Practical business process automation, designed around the processes, tools and requirements you already have.",
+      "text": "Practical business process automation, designed around the processes, tools and requirements you already have."
+    },
+    {
+      "original": "Lead Capture and Routing",
+      "text": "Lead Capture and Routing"
+    },
+    {
+      "original": "Capture incoming enquiries, organize lead details and route each lead to the right person or system.",
+      "text": "Capture incoming enquiries, organize lead details and route each lead to the right person or system."
+    },
+    {
+      "original": "Automated Follow-ups",
+      "text": "Automated Follow-ups"
+    },
+    {
+      "original": "Reminders, email sequences and follow-up workflows that run on rules you approve.",
+      "text": "Reminders, email sequences and follow-up workflows that run on rules you approve."
+    },
+    {
+      "original": "Document and Data Processing",
+      "text": "Document and Data Processing"
+    },
+    {
+      "original": "AI helps extract, organize, summarize and move information from emails, forms and documents.",
+      "text": "AI helps extract, organize, summarize and move information from emails, forms and documents."
+    },
+    {
+      "original": "Automated Reporting",
+      "text": "Automated Reporting"
+    },
+    {
+      "original": "Collect business data automatically and deliver scheduled reports to the people who need them.",
+      "text": "Collect business data automatically and deliver scheduled reports to the people who need them."
+    },
+    {
+      "original": "Internal Task Automation",
+      "text": "Internal Task Automation"
+    },
+    {
+      "original": "Streamline repetitive admin tasks, notifications, approvals and hand-offs inside your team.",
+      "text": "Streamline repetitive admin tasks, notifications, approvals and hand-offs inside your team."
+    },
+    {
+      "original": "Business Tool Integrations",
+      "text": "Business Tool Integrations"
+    },
+    {
+      "original": "Connect CRMs, spreadsheets, email platforms, project tools and other compatible apps.",
+      "text": "Connect CRMs, spreadsheets, email platforms, project tools and other compatible apps."
+    },
+    {
+      "original": "OUR APPROACH",
+      "text": "OUR APPROACH"
+    },
+    {
+      "original": "How we automate your business,",
+      "text": "How we automate your business,"
+    },
+    {
+      "original": "step by step.",
+      "text": "step by step."
+    },
+    {
+      "original": "STEP 01",
+      "text": "STEP 01"
+    },
+    {
+      "original": "Workflow Assessment",
+      "text": "Workflow Assessment"
+    },
+    {
+      "original": "We map your current processes, tools, repetitive tasks and the challenges they cause.",
+      "text": "We map your current processes, tools, repetitive tasks and the challenges they cause."
+    },
+    {
+      "original": "STEP 02",
+      "text": "STEP 02"
+    },
+    {
+      "original": "Automation Blueprint",
+      "text": "Automation Blueprint"
+    },
+    {
+      "original": "We design a practical workflow, choose the integrations and agree the requirements and scope.",
+      "text": "We design a practical workflow, choose the integrations and agree the requirements and scope."
+    },
+    {
+      "original": "STEP 03",
+      "text": "STEP 03"
+    },
+    {
+      "original": "Build and Test",
+      "text": "Build and Test"
+    },
+    {
+      "original": "We configure the approved automation, connect your apps and test reliability and error handling.",
+      "text": "We configure the approved automation, connect your apps and test reliability and error handling."
+    },
+    {
+      "original": "STEP 04",
+      "text": "STEP 04"
+    },
+    {
+      "original": "Monitor and Improve",
+      "text": "Monitor and Improve"
+    },
+    {
+      "original": "Where ongoing support is part of the agreed scope, we review performance and refine the workflow.",
+      "text": "Where ongoing support is part of the agreed scope, we review performance and refine the workflow."
+    },
+    {
+      "original": "This follows the same four phases as every Nexora project.",
+      "text": "This follows the same four phases as every Nexora project."
+    },
+    {
+      "original": "See how we work in detail",
+      "text": "See how we work in detail"
+    },
+    {
+      "original": "WHAT YOU CAN EXPECT",
+      "text": "WHAT YOU CAN EXPECT"
+    },
+    {
+      "original": "What changes when routine work",
+      "text": "What changes when routine work"
+    },
+    {
+      "original": "runs itself.",
+      "text": "runs itself."
+    },
+    {
+      "original": "Faster Lead Response",
+      "text": "Faster Lead Response"
+    },
+    {
+      "original": "Automated workflows help you acknowledge and route new enquiries more consistently.",
+      "text": "Automated workflows help you acknowledge and route new enquiries more consistently."
+    },
+    {
+      "original": "Fewer Manual Errors",
+      "text": "Fewer Manual Errors"
+    },
+    {
+      "original": "Less copying data between apps means fewer chances for mistakes to creep in.",
+      "text": "Less copying data between apps means fewer chances for mistakes to creep in."
+    },
+    {
+      "original": "Consistent Follow-ups",
+      "text": "Consistent Follow-ups"
+    },
+    {
+      "original": "Reminders and follow-up tasks run on schedule, so important enquiries are not overlooked.",
+      "text": "Reminders and follow-up tasks run on schedule, so important enquiries are not overlooked."
+    },
+    {
+      "original": "More Time for Higher-Value Work",
+      "text": "More Time for Higher-Value Work"
+    },
+    {
+      "original": "Your team spends less time on repetitive tasks and more on customers, strategy and growth.",
+      "text": "Your team spends less time on repetitive tasks and more on customers, strategy and growth."
+    },
+    {
+      "original": "Results vary. Actual outcomes depend on your business, workflow complexity, implementation quality and existing systems.",
+      "text": "Results vary. Actual outcomes depend on your business, workflow complexity, implementation quality and existing systems."
+    },
+    {
+      "original": "IN SHORT",
+      "text": "IN SHORT"
+    },
+    {
+      "original": "What are AI business automation services?",
+      "text": "What are AI business automation services?"
+    },
+    {
+      "original": "AI business automation services design and build systems that handle repetitive business work — such as data entry, lead follow-up, reporting and approvals — by connecting the apps you already use and adding AI where judgement is needed.",
+      "text": "AI business automation services design and build systems that handle repetitive business work — such as data entry, lead follow-up, reporting and approvals — by connecting the apps you already use and adding AI where judgement is needed."
+    },
+    {
+      "original": "Traditional business process automation follows fixed rules: when a form arrives, copy it to a spreadsheet. AI-powered automation can also read and understand information — pulling details from an email, summarizing a document or deciding which team should handle an enquiry. Combined, they let a business automate processes end to end while connecting its CRM, email, spreadsheets and other tools through integrations and APIs.",
+      "text": "Traditional business process automation follows fixed rules: when a form arrives, copy it to a spreadsheet. AI-powered automation can also read and understand information — pulling details from an email, summarizing a document or deciding which team should handle an enquiry. Combined, they let a business automate processes end to end while connecting its CRM, email, spreadsheets and other tools through integrations and APIs."
+    },
+    {
+      "original": "Human oversight stays essential: people set the rules, approve important steps and handle exceptions. For most small businesses, the best start is one manageable workflow — often lead handling or reporting — then expanding once it proves useful. Not sure which workflow comes first? Start with",
+      "text": "Human oversight stays essential: people set the rules, approve important steps and handle exceptions. For most small businesses, the best start is one manageable workflow — often lead handling or reporting — then expanding once it proves useful. Not sure which workflow comes first? Start with"
+    },
+    {
+      "original": "AI consulting",
+      "text": "AI consulting"
+    },
+    {
+      "original": ". Want to extend automation to customers or marketing? See",
+      "text": ". Want to extend automation to customers or marketing? See"
+    },
+    {
+      "original": "AI chatbots",
+      "text": "AI chatbots"
+    },
+    {
+      "original": "AI marketing automation",
+      "text": "AI marketing automation"
+    },
+    {
+      "original": "and",
+      "text": "and"
+    },
+    {
+      "original": "custom AI integrations",
+      "text": "custom AI integrations"
+    },
+    {
+      "original": "FAQ",
+      "text": "FAQ"
+    },
+    {
+      "original": "AI business automation questions,",
+      "text": "AI business automation questions,"
+    },
+    {
+      "original": "answered.",
+      "text": "answered."
+    },
+    {
+      "original": "Something else on your mind?",
+      "text": "Something else on your mind?"
+    },
+    {
+      "original": "Ask us directly",
+      "text": "Ask us directly"
+    },
+    {
+      "original": "RELATED SERVICES",
+      "text": "RELATED SERVICES"
+    },
+    {
+      "original": "Works even better",
+      "text": "Works even better"
+    },
+    {
+      "original": "together.",
+      "text": "together."
+    },
+    {
+      "original": "View all AI services",
+      "text": "View all AI services"
+    },
+    {
+      "original": "CUSTOMER ENGAGEMENT",
+      "text": "CUSTOMER ENGAGEMENT"
+    },
+    {
+      "original": "AI Chatbots",
+      "text": "AI Chatbots"
+    },
+    {
+      "original": "Support",
+      "text": "Support"
+    },
+    {
+      "original": "Pair your workflows with a customer assistant that answers questions, captures enquiries and qualifies leads.",
+      "text": "Pair your workflows with a customer assistant that answers questions, captures enquiries and qualifies leads."
+    },
+    {
+      "original": "Explore",
+      "text": "Explore"
+    },
+    {
+      "original": "BUSINESS INTELLIGENCE",
+      "text": "BUSINESS INTELLIGENCE"
+    },
+    {
+      "original": "AI Dashboards",
+      "text": "AI Dashboards"
+    },
+    {
+      "original": "Intelligence",
+      "text": "Intelligence"
+    },
+    {
+      "original": "See what your automations are doing — connected dashboards and automated reports in one place.",
+      "text": "See what your automations are doing — connected dashboards and automated reports in one place."
+    },
+    {
+      "original": "MARKETING",
+      "text": "MARKETING"
+    },
+    {
+      "original": "AI Marketing Automation",
+      "text": "AI Marketing Automation"
+    },
+    {
+      "original": "Streamline marketing workflows, lead nurturing, content processes and campaign reporting.",
+      "text": "Streamline marketing workflows, lead nurturing, content processes and campaign reporting."
+    },
+    {
+      "original": "START WITH ONE WORKFLOW",
+      "text": "START WITH ONE WORKFLOW"
+    },
+    {
+      "original": "Ready to automate the work",
+      "text": "Ready to automate the work"
+    },
+    {
+      "original": "that slows you down?",
+      "text": "that slows you down?"
+    },
+    {
+      "original": "Tell us about your business, your repetitive tasks and the tools you already use. Let's explore practical automation opportunities that fit the way your business operates.",
+      "text": "Tell us about your business, your repetitive tasks and the tools you already use. Let's explore practical automation opportunities that fit the way your business operates."
+    },
+    {
+      "original": "Explore Industry Solutions",
+      "text": "Explore Industry Solutions"
+    }
+  ]
+}

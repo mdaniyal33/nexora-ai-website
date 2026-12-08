@@ -1,0 +1,534 @@
+{
+  "page": "Service – AI Consulting",
+  "order": 3,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "Services",
+      "text": "Services"
+    },
+    {
+      "original": "AI Consulting",
+      "text": "AI Consulting"
+    },
+    {
+      "original": "Implementation",
+      "text": "Implementation"
+    },
+    {
+      "original": "SERVICE 01 · AI CONSULTING",
+      "text": "SERVICE 01 · AI CONSULTING"
+    },
+    {
+      "original": "IMPLEMENTATION",
+      "text": "IMPLEMENTATION"
+    },
+    {
+      "original": "AI",
+      "text": "AI"
+    },
+    {
+      "original": "Consulting",
+      "text": "Consulting"
+    },
+    {
+      "original": "Services.",
+      "text": "Services."
+    },
+    {
+      "original": "A Clear Plan.",
+      "text": "A Clear Plan."
+    },
+    {
+      "original": "Then a Working System.",
+      "text": "Then a Working System."
+    },
+    {
+      "original": "Nexora Studios helps small businesses work out where AI is genuinely worth using, choose the right tools and turn the plan into working systems — with practical advice, honest priorities and implementation built in.",
+      "text": "Nexora Studios helps small businesses work out where AI is genuinely worth using, choose the right tools and turn the plan into working systems — with practical advice, honest priorities and implementation built in."
+    },
+    {
+      "original": "Book Your AI Discovery Call",
+      "text": "Book Your AI Discovery Call"
+    },
+    {
+      "original": "See How It Works",
+      "text": "See How It Works"
+    },
+    {
+      "original": "Plain-language advice",
+      "text": "Plain-language advice"
+    },
+    {
+      "original": "Prioritized by value and effort",
+      "text": "Prioritized by value and effort"
+    },
+    {
+      "original": "Implementation included",
+      "text": "Implementation included"
+    },
+    {
+      "original": "AI OPPORTUNITY ROADMAP",
+      "text": "AI OPPORTUNITY ROADMAP"
+    },
+    {
+      "original": "ILLUSTRATIVE",
+      "text": "ILLUSTRATIVE"
+    },
+    {
+      "original": "Example business · 6 opportunities reviewed",
+      "text": "Example business · 6 opportunities reviewed"
+    },
+    {
+      "original": "VALUE",
+      "text": "VALUE"
+    },
+    {
+      "original": "Lead follow-up automation",
+      "text": "Lead follow-up automation"
+    },
+    {
+      "original": "High value · low effort",
+      "text": "High value · low effort"
+    },
+    {
+      "original": "NOW",
+      "text": "NOW"
+    },
+    {
+      "original": "Website FAQ assistant",
+      "text": "Website FAQ assistant"
+    },
+    {
+      "original": "Weekly sales report",
+      "text": "Weekly sales report"
+    },
+    {
+      "original": "Medium value · low effort",
+      "text": "Medium value · low effort"
+    },
+    {
+      "original": "NEXT",
+      "text": "NEXT"
+    },
+    {
+      "original": "Invoice data entry",
+      "text": "Invoice data entry"
+    },
+    {
+      "original": "Medium value · medium effort",
+      "text": "Medium value · medium effort"
+    },
+    {
+      "original": "Internal AI assistant",
+      "text": "Internal AI assistant"
+    },
+    {
+      "original": "Medium value · higher effort",
+      "text": "Medium value · higher effort"
+    },
+    {
+      "original": "LATER",
+      "text": "LATER"
+    },
+    {
+      "original": "Replace the CRM",
+      "text": "Replace the CRM"
+    },
+    {
+      "original": "Low value · high effort",
+      "text": "Low value · high effort"
+    },
+    {
+      "original": "NOT YET",
+      "text": "NOT YET"
+    },
+    {
+      "original": "Ranked by value and effort",
+      "text": "Ranked by value and effort"
+    },
+    {
+      "original": "Honest 'not yet' calls",
+      "text": "Honest 'not yet' calls"
+    },
+    {
+      "original": "Example only · not a client plan",
+      "text": "Example only · not a client plan"
+    },
+    {
+      "original": "THE CHALLENGE",
+      "text": "THE CHALLENGE"
+    },
+    {
+      "original": "AI is everywhere.",
+      "text": "AI is everywhere."
+    },
+    {
+      "original": "A clear plan is rare.",
+      "text": "A clear plan is rare."
+    },
+    {
+      "original": "Most small businesses don't lack AI tools — they lack the time to work out which ones fit, in what order, and how to make them work together.",
+      "text": "Most small businesses don't lack AI tools — they lack the time to work out which ones fit, in what order, and how to make them work together."
+    },
+    {
+      "original": "Too Many Tools, No Plan",
+      "text": "Too Many Tools, No Plan"
+    },
+    {
+      "original": "New AI tools appear every week, and it's hard to tell which ones are worth paying for.",
+      "text": "New AI tools appear every week, and it's hard to tell which ones are worth paying for."
+    },
+    {
+      "original": "Unclear Starting Point",
+      "text": "Unclear Starting Point"
+    },
+    {
+      "original": "Teams know AI could help but can't see which task to tackle first.",
+      "text": "Teams know AI could help but can't see which task to tackle first."
+    },
+    {
+      "original": "Pilots That Go Nowhere",
+      "text": "Pilots That Go Nowhere"
+    },
+    {
+      "original": "Experiments with chatbots or AI writing tools stall without a clear owner or goal.",
+      "text": "Experiments with chatbots or AI writing tools stall without a clear owner or goal."
+    },
+    {
+      "original": "Worry About Risk",
+      "text": "Worry About Risk"
+    },
+    {
+      "original": "Concerns about cost, data and getting it wrong keep useful projects on hold.",
+      "text": "Concerns about cost, data and getting it wrong keep useful projects on hold."
+    },
+    {
+      "original": "CAPABILITIES",
+      "text": "CAPABILITIES"
+    },
+    {
+      "original": "What our AI consulting",
+      "text": "What our AI consulting"
+    },
+    {
+      "original": "services include.",
+      "text": "services include."
+    },
+    {
+      "original": "Practical AI consulting for small businesses — from the first opportunity review to working systems your team actually uses.",
+      "text": "Practical AI consulting for small businesses — from the first opportunity review to working systems your team actually uses."
+    },
+    {
+      "original": "AI Opportunity Assessment",
+      "text": "AI Opportunity Assessment"
+    },
+    {
+      "original": "We review your processes and find the tasks where AI can save time or improve service.",
+      "text": "We review your processes and find the tasks where AI can save time or improve service."
+    },
+    {
+      "original": "AI Strategy and Roadmap",
+      "text": "AI Strategy and Roadmap"
+    },
+    {
+      "original": "A prioritized plan that starts with quick wins and shows what each step involves.",
+      "text": "A prioritized plan that starts with quick wins and shows what each step involves."
+    },
+    {
+      "original": "Tool and Vendor Selection",
+      "text": "Tool and Vendor Selection"
+    },
+    {
+      "original": "Honest guidance on which AI and automation tools fit your needs and budget — and which to skip.",
+      "text": "Honest guidance on which AI and automation tools fit your needs and budget — and which to skip."
+    },
+    {
+      "original": "Generative AI Consulting",
+      "text": "Generative AI Consulting"
+    },
+    {
+      "original": "Where tools like Claude and ChatGPT can safely help with writing, research, support and admin.",
+      "text": "Where tools like Claude and ChatGPT can safely help with writing, research, support and admin."
+    },
+    {
+      "original": "Implementation Planning and Delivery",
+      "text": "Implementation Planning and Delivery"
+    },
+    {
+      "original": "We scope the first project in detail, then build it with you so the plan becomes real.",
+      "text": "We scope the first project in detail, then build it with you so the plan becomes real."
+    },
+    {
+      "original": "Team Enablement",
+      "text": "Team Enablement"
+    },
+    {
+      "original": "Simple training and an AI usage policy so your team uses new tools confidently and safely.",
+      "text": "Simple training and an AI usage policy so your team uses new tools confidently and safely."
+    },
+    {
+      "original": "OUR APPROACH",
+      "text": "OUR APPROACH"
+    },
+    {
+      "original": "How AI consulting works,",
+      "text": "How AI consulting works,"
+    },
+    {
+      "original": "step by step.",
+      "text": "step by step."
+    },
+    {
+      "original": "STEP 01",
+      "text": "STEP 01"
+    },
+    {
+      "original": "Discovery Call",
+      "text": "Discovery Call"
+    },
+    {
+      "original": "We learn how your business works, your goals and where time is being lost.",
+      "text": "We learn how your business works, your goals and where time is being lost."
+    },
+    {
+      "original": "STEP 02",
+      "text": "STEP 02"
+    },
+    {
+      "original": "Opportunity Review",
+      "text": "Opportunity Review"
+    },
+    {
+      "original": "We review the processes involved and rank opportunities by value, effort and risk.",
+      "text": "We review the processes involved and rank opportunities by value, effort and risk."
+    },
+    {
+      "original": "STEP 03",
+      "text": "STEP 03"
+    },
+    {
+      "original": "Roadmap and Scope",
+      "text": "Roadmap and Scope"
+    },
+    {
+      "original": "You receive a prioritized plan and a clearly scoped first project to approve.",
+      "text": "You receive a prioritized plan and a clearly scoped first project to approve."
+    },
+    {
+      "original": "STEP 04",
+      "text": "STEP 04"
+    },
+    {
+      "original": "Implement and Review",
+      "text": "Implement and Review"
+    },
+    {
+      "original": "We build the first solution, review the results with you and plan the next step.",
+      "text": "We build the first solution, review the results with you and plan the next step."
+    },
+    {
+      "original": "Consulting covers the Discover and Design phases of every Nexora project.",
+      "text": "Consulting covers the Discover and Design phases of every Nexora project."
+    },
+    {
+      "original": "See how we work in detail",
+      "text": "See how we work in detail"
+    },
+    {
+      "original": "WHAT YOU CAN EXPECT",
+      "text": "WHAT YOU CAN EXPECT"
+    },
+    {
+      "original": "What changes when you have",
+      "text": "What changes when you have"
+    },
+    {
+      "original": "a clear AI plan.",
+      "text": "a clear AI plan."
+    },
+    {
+      "original": "Clear Priorities",
+      "text": "Clear Priorities"
+    },
+    {
+      "original": "Know which AI opportunities are worth pursuing first, and why.",
+      "text": "Know which AI opportunities are worth pursuing first, and why."
+    },
+    {
+      "original": "Smarter Tool Spending",
+      "text": "Smarter Tool Spending"
+    },
+    {
+      "original": "Avoid paying for tools that don't fit how your business works.",
+      "text": "Avoid paying for tools that don't fit how your business works."
+    },
+    {
+      "original": "Lower Implementation Risk",
+      "text": "Lower Implementation Risk"
+    },
+    {
+      "original": "Start with a scoped, manageable project instead of a large, uncertain one.",
+      "text": "Start with a scoped, manageable project instead of a large, uncertain one."
+    },
+    {
+      "original": "A More Confident Team",
+      "text": "A More Confident Team"
+    },
+    {
+      "original": "Your people understand the tools and the rules for using them.",
+      "text": "Your people understand the tools and the rules for using them."
+    },
+    {
+      "original": "Results vary. Actual outcomes depend on your business, workflow complexity, implementation quality and existing systems.",
+      "text": "Results vary. Actual outcomes depend on your business, workflow complexity, implementation quality and existing systems."
+    },
+    {
+      "original": "IN SHORT",
+      "text": "IN SHORT"
+    },
+    {
+      "original": "What are AI consulting services?",
+      "text": "What are AI consulting services?"
+    },
+    {
+      "original": "AI consulting services help a business decide where artificial intelligence is worth using, choose suitable tools and plan how to roll them out — ideally ending with working systems, not just a report.",
+      "text": "AI consulting services help a business decide where artificial intelligence is worth using, choose suitable tools and plan how to roll them out — ideally ending with working systems, not just a report."
+    },
+    {
+      "original": "For small businesses, good AI consulting is practical. It starts with how work actually flows through your team, identifies repetitive or time-consuming tasks, and weighs each opportunity by its value, effort and risk. Generative AI consulting looks specifically at tools like Claude and ChatGPT: where they can help with writing, research and customer communication, and where human review stays essential.",
+      "text": "For small businesses, good AI consulting is practical. It starts with how work actually flows through your team, identifies repetitive or time-consuming tasks, and weighs each opportunity by its value, effort and risk. Generative AI consulting looks specifically at tools like Claude and ChatGPT: where they can help with writing, research and customer communication, and where human review stays essential."
+    },
+    {
+      "original": "The difference between advice and results is implementation. At Nexora Studios, consulting leads straight into building —",
+      "text": "The difference between advice and results is implementation. At Nexora Studios, consulting leads straight into building —"
+    },
+    {
+      "original": "business process automation",
+      "text": "business process automation"
+    },
+    {
+      "original": "AI chatbots",
+      "text": "AI chatbots"
+    },
+    {
+      "original": "AI dashboards",
+      "text": "AI dashboards"
+    },
+    {
+      "original": "or",
+      "text": "or"
+    },
+    {
+      "original": "custom AI integrations",
+      "text": "custom AI integrations"
+    },
+    {
+      "original": "— starting with one manageable project.",
+      "text": "— starting with one manageable project."
+    },
+    {
+      "original": "FAQ",
+      "text": "FAQ"
+    },
+    {
+      "original": "AI consulting questions,",
+      "text": "AI consulting questions,"
+    },
+    {
+      "original": "answered.",
+      "text": "answered."
+    },
+    {
+      "original": "Something else on your mind?",
+      "text": "Something else on your mind?"
+    },
+    {
+      "original": "Ask us directly",
+      "text": "Ask us directly"
+    },
+    {
+      "original": "RELATED SERVICES",
+      "text": "RELATED SERVICES"
+    },
+    {
+      "original": "Works even better",
+      "text": "Works even better"
+    },
+    {
+      "original": "together.",
+      "text": "together."
+    },
+    {
+      "original": "View all AI services",
+      "text": "View all AI services"
+    },
+    {
+      "original": "OPERATIONS",
+      "text": "OPERATIONS"
+    },
+    {
+      "original": "AI Business Automation",
+      "text": "AI Business Automation"
+    },
+    {
+      "original": "Automate repetitive tasks, connect your tools and build workflows that cut manual work.",
+      "text": "Automate repetitive tasks, connect your tools and build workflows that cut manual work."
+    },
+    {
+      "original": "Explore",
+      "text": "Explore"
+    },
+    {
+      "original": "CUSTOM DEVELOPMENT",
+      "text": "CUSTOM DEVELOPMENT"
+    },
+    {
+      "original": "Custom AI Integrations",
+      "text": "Custom AI Integrations"
+    },
+    {
+      "original": "Connect AI to your own systems, data and processes through APIs and webhooks.",
+      "text": "Connect AI to your own systems, data and processes through APIs and webhooks."
+    },
+    {
+      "original": "CUSTOMER ENGAGEMENT",
+      "text": "CUSTOMER ENGAGEMENT"
+    },
+    {
+      "original": "AI Chatbots",
+      "text": "AI Chatbots"
+    },
+    {
+      "original": "Support",
+      "text": "Support"
+    },
+    {
+      "original": "Customer assistants that answer questions, capture enquiries and qualify leads.",
+      "text": "Customer assistants that answer questions, capture enquiries and qualify leads."
+    },
+    {
+      "original": "START WITH A CONVERSATION",
+      "text": "START WITH A CONVERSATION"
+    },
+    {
+      "original": "Not sure where AI fits",
+      "text": "Not sure where AI fits"
+    },
+    {
+      "original": "in your business?",
+      "text": "in your business?"
+    },
+    {
+      "original": "Tell us how your business works and what you'd like to improve. We'll help you find the most practical place to start — and tell you honestly where AI won't help.",
+      "text": "Tell us how your business works and what you'd like to improve. We'll help you find the most practical place to start — and tell you honestly where AI won't help."
+    },
+    {
+      "original": "Explore Industry Solutions",
+      "text": "Explore Industry Solutions"
+    }
+  ]
+}

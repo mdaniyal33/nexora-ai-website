@@ -1,0 +1,562 @@
+{
+  "page": "Service – AI Marketing Automation",
+  "order": 6,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "Services",
+      "text": "Services"
+    },
+    {
+      "original": "AI Marketing Automation",
+      "text": "AI Marketing Automation"
+    },
+    {
+      "original": "SERVICE 04 · AI MARKETING AUTOMATION",
+      "text": "SERVICE 04 · AI MARKETING AUTOMATION"
+    },
+    {
+      "original": "AI",
+      "text": "AI"
+    },
+    {
+      "original": "Marketing",
+      "text": "Marketing"
+    },
+    {
+      "original": "Automation.",
+      "text": "Automation."
+    },
+    {
+      "original": "Consistent Marketing.",
+      "text": "Consistent Marketing."
+    },
+    {
+      "original": "Without the Busywork.",
+      "text": "Without the Busywork."
+    },
+    {
+      "original": "Nexora Studios helps small businesses plan, create, schedule and follow up with less manual effort — combining AI-assisted content workflows, lead nurturing and reporting, with people approving what goes out.",
+      "text": "Nexora Studios helps small businesses plan, create, schedule and follow up with less manual effort — combining AI-assisted content workflows, lead nurturing and reporting, with people approving what goes out."
+    },
+    {
+      "original": "Book Your AI Discovery Call",
+      "text": "Book Your AI Discovery Call"
+    },
+    {
+      "original": "See How It Works",
+      "text": "See How It Works"
+    },
+    {
+      "original": "You approve every post",
+      "text": "You approve every post"
+    },
+    {
+      "original": "Works with your existing platforms",
+      "text": "Works with your existing platforms"
+    },
+    {
+      "original": "Your brand voice, not generic copy",
+      "text": "Your brand voice, not generic copy"
+    },
+    {
+      "original": "CONTENT",
+      "text": "CONTENT"
+    },
+    {
+      "original": "NURTURE PIPELINE",
+      "text": "NURTURE PIPELINE"
+    },
+    {
+      "original": "ILLUSTRATIVE",
+      "text": "ILLUSTRATIVE"
+    },
+    {
+      "original": "This week · content calendar",
+      "text": "This week · content calendar"
+    },
+    {
+      "original": "■ APPROVED",
+      "text": "■ APPROVED"
+    },
+    {
+      "original": "■ IN REVIEW",
+      "text": "■ IN REVIEW"
+    },
+    {
+      "original": "MON",
+      "text": "MON"
+    },
+    {
+      "original": "LinkedIn",
+      "text": "LinkedIn"
+    },
+    {
+      "original": "TUE",
+      "text": "TUE"
+    },
+    {
+      "original": "Email",
+      "text": "Email"
+    },
+    {
+      "original": "Instagram",
+      "text": "Instagram"
+    },
+    {
+      "original": "WED",
+      "text": "WED"
+    },
+    {
+      "original": "Blog",
+      "text": "Blog"
+    },
+    {
+      "original": "THU",
+      "text": "THU"
+    },
+    {
+      "original": "FRI",
+      "text": "FRI"
+    },
+    {
+      "original": "LEAD NURTURE · NEW ENQUIRY",
+      "text": "LEAD NURTURE · NEW ENQUIRY"
+    },
+    {
+      "original": "Day 0",
+      "text": "Day 0"
+    },
+    {
+      "original": "Welcome email",
+      "text": "Welcome email"
+    },
+    {
+      "original": "SENT",
+      "text": "SENT"
+    },
+    {
+      "original": "Day 2",
+      "text": "Day 2"
+    },
+    {
+      "original": "Helpful guide",
+      "text": "Helpful guide"
+    },
+    {
+      "original": "Day 5",
+      "text": "Day 5"
+    },
+    {
+      "original": "Personal check-in",
+      "text": "Personal check-in"
+    },
+    {
+      "original": "SCHEDULED",
+      "text": "SCHEDULED"
+    },
+    {
+      "original": "Day 9",
+      "text": "Day 9"
+    },
+    {
+      "original": "Booking reminder",
+      "text": "Booking reminder"
+    },
+    {
+      "original": "QUEUED",
+      "text": "QUEUED"
+    },
+    {
+      "original": "Approval before publishing",
+      "text": "Approval before publishing"
+    },
+    {
+      "original": "Sequence stops when a lead replies",
+      "text": "Sequence stops when a lead replies"
+    },
+    {
+      "original": "Example only · not a client account",
+      "text": "Example only · not a client account"
+    },
+    {
+      "original": "THE CHALLENGE",
+      "text": "THE CHALLENGE"
+    },
+    {
+      "original": "Marketing takes time",
+      "text": "Marketing takes time"
+    },
+    {
+      "original": "small teams don't have.",
+      "text": "small teams don't have."
+    },
+    {
+      "original": "Most owners know they should post more, follow up faster and track results — but marketing keeps slipping behind client work.",
+      "text": "Most owners know they should post more, follow up faster and track results — but marketing keeps slipping behind client work."
+    },
+    {
+      "original": "Inconsistent Posting",
+      "text": "Inconsistent Posting"
+    },
+    {
+      "original": "Content goes out in bursts, then stops when the team gets busy.",
+      "text": "Content goes out in bursts, then stops when the team gets busy."
+    },
+    {
+      "original": "Leads Gone Cold",
+      "text": "Leads Gone Cold"
+    },
+    {
+      "original": "Enquiries that aren't followed up quickly lose interest.",
+      "text": "Enquiries that aren't followed up quickly lose interest."
+    },
+    {
+      "original": "Content Bottleneck",
+      "text": "Content Bottleneck"
+    },
+    {
+      "original": "Every post, email and caption starts from a blank page.",
+      "text": "Every post, email and caption starts from a blank page."
+    },
+    {
+      "original": "Unclear Results",
+      "text": "Unclear Results"
+    },
+    {
+      "original": "Data sits in different platforms, so it's hard to see what's working.",
+      "text": "Data sits in different platforms, so it's hard to see what's working."
+    },
+    {
+      "original": "CAPABILITIES",
+      "text": "CAPABILITIES"
+    },
+    {
+      "original": "What our AI marketing automation",
+      "text": "What our AI marketing automation"
+    },
+    {
+      "original": "services include.",
+      "text": "services include."
+    },
+    {
+      "original": "AI-assisted marketing workflows built around your brand, your channels and the platforms you already use.",
+      "text": "AI-assisted marketing workflows built around your brand, your channels and the platforms you already use."
+    },
+    {
+      "original": "Content Workflows",
+      "text": "Content Workflows"
+    },
+    {
+      "original": "AI-assisted drafting, repurposing and approval workflows that keep content moving.",
+      "text": "AI-assisted drafting, repurposing and approval workflows that keep content moving."
+    },
+    {
+      "original": "Social Media Scheduling",
+      "text": "Social Media Scheduling"
+    },
+    {
+      "original": "Plan and schedule approved posts across your channels from one workflow.",
+      "text": "Plan and schedule approved posts across your channels from one workflow."
+    },
+    {
+      "original": "Email and Lead Nurturing",
+      "text": "Email and Lead Nurturing"
+    },
+    {
+      "original": "Automated sequences that follow up with new leads based on rules you approve.",
+      "text": "Automated sequences that follow up with new leads based on rules you approve."
+    },
+    {
+      "original": "Marketing Lead Management",
+      "text": "Marketing Lead Management"
+    },
+    {
+      "original": "Capture, tag and route marketing leads so none are forgotten.",
+      "text": "Capture, tag and route marketing leads so none are forgotten."
+    },
+    {
+      "original": "Campaign Reporting",
+      "text": "Campaign Reporting"
+    },
+    {
+      "original": "Automatically pull results from your platforms into simple, regular reports.",
+      "text": "Automatically pull results from your platforms into simple, regular reports."
+    },
+    {
+      "original": "Brand Voice Guidelines",
+      "text": "Brand Voice Guidelines"
+    },
+    {
+      "original": "Prompts and guidelines that keep AI-assisted content consistent with your brand.",
+      "text": "Prompts and guidelines that keep AI-assisted content consistent with your brand."
+    },
+    {
+      "original": "OUR APPROACH",
+      "text": "OUR APPROACH"
+    },
+    {
+      "original": "How we automate your marketing,",
+      "text": "How we automate your marketing,"
+    },
+    {
+      "original": "step by step.",
+      "text": "step by step."
+    },
+    {
+      "original": "STEP 01",
+      "text": "STEP 01"
+    },
+    {
+      "original": "Marketing Review",
+      "text": "Marketing Review"
+    },
+    {
+      "original": "We look at your channels, content, lead sources and where marketing time goes each week.",
+      "text": "We look at your channels, content, lead sources and where marketing time goes each week."
+    },
+    {
+      "original": "STEP 02",
+      "text": "STEP 02"
+    },
+    {
+      "original": "Workflow Design",
+      "text": "Workflow Design"
+    },
+    {
+      "original": "We map the content and follow-up workflows, approval steps and platform connections.",
+      "text": "We map the content and follow-up workflows, approval steps and platform connections."
+    },
+    {
+      "original": "STEP 03",
+      "text": "STEP 03"
+    },
+    {
+      "original": "Build and Calibrate",
+      "text": "Build and Calibrate"
+    },
+    {
+      "original": "We set up the automations, tune the AI prompts to your brand voice and test them.",
+      "text": "We set up the automations, tune the AI prompts to your brand voice and test them."
+    },
+    {
+      "original": "STEP 04",
+      "text": "STEP 04"
+    },
+    {
+      "original": "Review and Optimize",
+      "text": "Review and Optimize"
+    },
+    {
+      "original": "Where included in your support plan, we review results and refine workflows over time.",
+      "text": "Where included in your support plan, we review results and refine workflows over time."
+    },
+    {
+      "original": "Every Nexora project follows the same four phases.",
+      "text": "Every Nexora project follows the same four phases."
+    },
+    {
+      "original": "See how we work in detail",
+      "text": "See how we work in detail"
+    },
+    {
+      "original": "WHAT YOU CAN EXPECT",
+      "text": "WHAT YOU CAN EXPECT"
+    },
+    {
+      "original": "What changes when marketing",
+      "text": "What changes when marketing"
+    },
+    {
+      "original": "runs on a system.",
+      "text": "runs on a system."
+    },
+    {
+      "original": "A More Consistent Presence",
+      "text": "A More Consistent Presence"
+    },
+    {
+      "original": "A steady flow of approved content instead of occasional bursts.",
+      "text": "A steady flow of approved content instead of occasional bursts."
+    },
+    {
+      "original": "Faster Lead Follow-up",
+      "text": "Faster Lead Follow-up"
+    },
+    {
+      "original": "New leads get a timely, relevant response automatically.",
+      "text": "New leads get a timely, relevant response automatically."
+    },
+    {
+      "original": "Less Time on Repetitive Tasks",
+      "text": "Less Time on Repetitive Tasks"
+    },
+    {
+      "original": "Drafting, scheduling and reporting take up less of your week.",
+      "text": "Drafting, scheduling and reporting take up less of your week."
+    },
+    {
+      "original": "A Clearer View of Results",
+      "text": "A Clearer View of Results"
+    },
+    {
+      "original": "See what's working across channels in one place.",
+      "text": "See what's working across channels in one place."
+    },
+    {
+      "original": "Results vary. Actual outcomes depend on your business, workflow complexity, implementation quality and existing systems.",
+      "text": "Results vary. Actual outcomes depend on your business, workflow complexity, implementation quality and existing systems."
+    },
+    {
+      "original": "IN SHORT",
+      "text": "IN SHORT"
+    },
+    {
+      "original": "What is AI marketing automation?",
+      "text": "What is AI marketing automation?"
+    },
+    {
+      "original": "AI marketing automation combines traditional marketing automation — scheduled posts, email sequences and lead follow-ups — with AI that helps draft content, personalize messages and summarize results, while people approve what gets published.",
+      "text": "AI marketing automation combines traditional marketing automation — scheduled posts, email sequences and lead follow-ups — with AI that helps draft content, personalize messages and summarize results, while people approve what gets published."
+    },
+    {
+      "original": "For small businesses, it means staying consistent without hiring a bigger team. Rules decide when things happen, such as sending a welcome email when someone downloads a guide. AI helps with what gets said, such as drafting a post from a blog article or adapting a message for a different audience. Human review keeps the voice on-brand and the claims accurate.",
+      "text": "For small businesses, it means staying consistent without hiring a bigger team. Rules decide when things happen, such as sending a welcome email when someone downloads a guide. AI helps with what gets said, such as drafting a post from a blog article or adapting a message for a different audience. Human review keeps the voice on-brand and the claims accurate."
+    },
+    {
+      "original": "Marketing automation works best alongside the rest of your systems: the",
+      "text": "Marketing automation works best alongside the rest of your systems: the"
+    },
+    {
+      "original": "AI creative studio",
+      "text": "AI creative studio"
+    },
+    {
+      "original": "produces visuals for your campaigns,",
+      "text": "produces visuals for your campaigns,"
+    },
+    {
+      "original": "AI chatbots",
+      "text": "AI chatbots"
+    },
+    {
+      "original": "capture leads on your website, and",
+      "text": "capture leads on your website, and"
+    },
+    {
+      "original": "AI dashboards",
+      "text": "AI dashboards"
+    },
+    {
+      "original": "bring your marketing results into one view.",
+      "text": "bring your marketing results into one view."
+    },
+    {
+      "original": "FAQ",
+      "text": "FAQ"
+    },
+    {
+      "original": "AI marketing automation questions,",
+      "text": "AI marketing automation questions,"
+    },
+    {
+      "original": "answered.",
+      "text": "answered."
+    },
+    {
+      "original": "Something else on your mind?",
+      "text": "Something else on your mind?"
+    },
+    {
+      "original": "Ask us directly",
+      "text": "Ask us directly"
+    },
+    {
+      "original": "RELATED SERVICES",
+      "text": "RELATED SERVICES"
+    },
+    {
+      "original": "Works even better",
+      "text": "Works even better"
+    },
+    {
+      "original": "together.",
+      "text": "together."
+    },
+    {
+      "original": "View all AI services",
+      "text": "View all AI services"
+    },
+    {
+      "original": "CREATIVE",
+      "text": "CREATIVE"
+    },
+    {
+      "original": "AI Creative Studio",
+      "text": "AI Creative Studio"
+    },
+    {
+      "original": "AI-assisted visuals, ad creatives and short videos in your brand style, reviewed by people.",
+      "text": "AI-assisted visuals, ad creatives and short videos in your brand style, reviewed by people."
+    },
+    {
+      "original": "Explore",
+      "text": "Explore"
+    },
+    {
+      "original": "CUSTOMER ENGAGEMENT",
+      "text": "CUSTOMER ENGAGEMENT"
+    },
+    {
+      "original": "AI Chatbots",
+      "text": "AI Chatbots"
+    },
+    {
+      "original": "Support",
+      "text": "Support"
+    },
+    {
+      "original": "Customer assistants that answer questions, capture enquiries and qualify leads.",
+      "text": "Customer assistants that answer questions, capture enquiries and qualify leads."
+    },
+    {
+      "original": "BUSINESS INTELLIGENCE",
+      "text": "BUSINESS INTELLIGENCE"
+    },
+    {
+      "original": "AI Dashboards",
+      "text": "AI Dashboards"
+    },
+    {
+      "original": "Intelligence",
+      "text": "Intelligence"
+    },
+    {
+      "original": "Connected dashboards, automated reports and AI-assisted insights in one place.",
+      "text": "Connected dashboards, automated reports and AI-assisted insights in one place."
+    },
+    {
+      "original": "MARKET CONSISTENTLY",
+      "text": "MARKET CONSISTENTLY"
+    },
+    {
+      "original": "Ready to market consistently",
+      "text": "Ready to market consistently"
+    },
+    {
+      "original": "without the busywork?",
+      "text": "without the busywork?"
+    },
+    {
+      "original": "Tell us about your channels, your leads and how much time marketing takes today. We'll show you which parts can be automated — and which should stay personal.",
+      "text": "Tell us about your channels, your leads and how much time marketing takes today. We'll show you which parts can be automated — and which should stay personal."
+    },
+    {
+      "original": "Explore Industry Solutions",
+      "text": "Explore Industry Solutions"
+    }
+  ]
+}

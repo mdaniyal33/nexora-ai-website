@@ -1,0 +1,562 @@
+{
+  "page": "About",
+  "order": 12,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "About",
+      "text": "About"
+    },
+    {
+      "original": "ABOUT NEXORA STUDIOS",
+      "text": "ABOUT NEXORA STUDIOS"
+    },
+    {
+      "original": "Practical",
+      "text": "Practical"
+    },
+    {
+      "original": "AI.",
+      "text": "AI."
+    },
+    {
+      "original": "Built for the way businesses work.",
+      "text": "Built for the way businesses work."
+    },
+    {
+      "original": "Nexora Studios helps businesses put AI and automation to practical use through intelligent workflows, customer engagement systems and connected business solutions.",
+      "text": "Nexora Studios helps businesses put AI and automation to practical use through intelligent workflows, customer engagement systems and connected business solutions."
+    },
+    {
+      "original": "Explore Our Services",
+      "text": "Explore Our Services"
+    },
+    {
+      "original": "See How We Work",
+      "text": "See How We Work"
+    },
+    {
+      "original": "OUR MISSION",
+      "text": "OUR MISSION"
+    },
+    {
+      "original": "“Make practical AI",
+      "text": "“Make practical AI"
+    },
+    {
+      "original": "useful, understandable",
+      "text": "useful, understandable"
+    },
+    {
+      "original": "and within reach for",
+      "text": "and within reach for"
+    },
+    {
+      "original": "businesses of every size",
+      "text": "businesses of every size"
+    },
+    {
+      "original": "WE SERVE",
+      "text": "WE SERVE"
+    },
+    {
+      "original": "Small",
+      "text": "Small"
+    },
+    {
+      "original": "mid-sized businesses",
+      "text": "mid-sized businesses"
+    },
+    {
+      "original": "WE BUILD",
+      "text": "WE BUILD"
+    },
+    {
+      "original": "Connected AI systems",
+      "text": "Connected AI systems"
+    },
+    {
+      "original": "WE AVOID",
+      "text": "WE AVOID"
+    },
+    {
+      "original": "AI for AI's sake",
+      "text": "AI for AI's sake"
+    },
+    {
+      "original": "HOW WE APPROACH IT",
+      "text": "HOW WE APPROACH IT"
+    },
+    {
+      "original": "ILLUSTRATIVE",
+      "text": "ILLUSTRATIVE"
+    },
+    {
+      "original": "Understand",
+      "text": "Understand"
+    },
+    {
+      "original": "Prioritize",
+      "text": "Prioritize"
+    },
+    {
+      "original": "Build",
+      "text": "Build"
+    },
+    {
+      "original": "Improve",
+      "text": "Improve"
+    },
+    {
+      "original": "WHY WE EXIST",
+      "text": "WHY WE EXIST"
+    },
+    {
+      "original": "Useful AI shouldn't need",
+      "text": "Useful AI shouldn't need"
+    },
+    {
+      "original": "an in-house AI team.",
+      "text": "an in-house AI team."
+    },
+    {
+      "original": "Larger companies can hire specialists to work out where AI fits. Most small and mid-sized businesses are left with a stream of new tools, plenty of advice, and very little time to make any of it work.",
+      "text": "Larger companies can hire specialists to work out where AI fits. Most small and mid-sized businesses are left with a stream of new tools, plenty of advice, and very little time to make any of it work."
+    },
+    {
+      "original": "More tools rarely fix the problem. Another subscription that doesn't talk to your CRM, inbox or booking system usually adds a step instead of removing one. The value comes from",
+      "text": "More tools rarely fix the problem. Another subscription that doesn't talk to your CRM, inbox or booking system usually adds a step instead of removing one. The value comes from"
+    },
+    {
+      "original": "implementation",
+      "text": "implementation"
+    },
+    {
+      "original": ": understanding how your work actually flows, then connecting the right tools to it.",
+      "text": ": understanding how your work actually flows, then connecting the right tools to it."
+    },
+    {
+      "original": "That is the work Nexora Studios does. We look at your processes first, recommend only what is worth doing, then",
+      "text": "That is the work Nexora Studios does. We look at your processes first, recommend only what is worth doing, then"
+    },
+    {
+      "original": "build it, test it and keep improving it",
+      "text": "build it, test it and keep improving it"
+    },
+    {
+      "original": "with you.",
+      "text": "with you."
+    },
+    {
+      "original": "WHAT WE BELIEVE",
+      "text": "WHAT WE BELIEVE"
+    },
+    {
+      "original": "Four values behind",
+      "text": "Four values behind"
+    },
+    {
+      "original": "every system we build.",
+      "text": "every system we build."
+    },
+    {
+      "original": "Practical Over Hype",
+      "text": "Practical Over Hype"
+    },
+    {
+      "original": "We focus on useful business applications, not AI trends that don't solve real problems.",
+      "text": "We focus on useful business applications, not AI trends that don't solve real problems."
+    },
+    {
+      "original": "Clarity by Default",
+      "text": "Clarity by Default"
+    },
+    {
+      "original": "We explain what we're building, how it works and what you can expect from it.",
+      "text": "We explain what we're building, how it works and what you can expect from it."
+    },
+    {
+      "original": "Human in the Loop",
+      "text": "Human in the Loop"
+    },
+    {
+      "original": "Automation should support people, with human oversight wherever decisions or customer conversations need it.",
+      "text": "Automation should support people, with human oversight wherever decisions or customer conversations need it."
+    },
+    {
+      "original": "Built to Evolve",
+      "text": "Built to Evolve"
+    },
+    {
+      "original": "Business needs change. We build systems that can be improved and extended as you grow.",
+      "text": "Business needs change. We build systems that can be improved and extended as you grow."
+    },
+    {
+      "original": "HOW WE'RE DIFFERENT",
+      "text": "HOW WE'RE DIFFERENT"
+    },
+    {
+      "original": "A partner,",
+      "text": "A partner,"
+    },
+    {
+      "original": "not another app.",
+      "text": "not another app."
+    },
+    {
+      "original": "Off-the-shelf tools are often the right choice, and we use many of them. The difference is how they are chosen, connected and looked after.",
+      "text": "Off-the-shelf tools are often the right choice, and we use many of them. The difference is how they are chosen, connected and looked after."
+    },
+    {
+      "original": "Adding another software tool compared with a connected Nexora solution",
+      "text": "Adding another software tool compared with a connected Nexora solution"
+    },
+    {
+      "original": "AREA",
+      "text": "AREA"
+    },
+    {
+      "original": "ADDING ANOTHER TOOL",
+      "text": "ADDING ANOTHER TOOL"
+    },
+    {
+      "original": "THE NEXORA APPROACH",
+      "text": "THE NEXORA APPROACH"
+    },
+    {
+      "original": "Starting point",
+      "text": "Starting point"
+    },
+    {
+      "original": "Pick a tool, then look for a use for it",
+      "text": "Pick a tool, then look for a use for it"
+    },
+    {
+      "original": "Start from your workflow and your goals",
+      "text": "Start from your workflow and your goals"
+    },
+    {
+      "original": "Setup",
+      "text": "Setup"
+    },
+    {
+      "original": "Your team configures it alone",
+      "text": "Your team configures it alone"
+    },
+    {
+      "original": "We design, build and test it with you",
+      "text": "We design, build and test it with you"
+    },
+    {
+      "original": "Connections",
+      "text": "Connections"
+    },
+    {
+      "original": "Often a separate app with its own data",
+      "text": "Often a separate app with its own data"
+    },
+    {
+      "original": "Connected to your existing tools, where they allow it",
+      "text": "Connected to your existing tools, where they allow it"
+    },
+    {
+      "original": "Daily workflow",
+      "text": "Daily workflow"
+    },
+    {
+      "original": "People move information between apps by hand",
+      "text": "People move information between apps by hand"
+    },
+    {
+      "original": "Information moves automatically; people approve key steps",
+      "text": "Information moves automatically; people approve key steps"
+    },
+    {
+      "original": "Support",
+      "text": "Support"
+    },
+    {
+      "original": "Help articles and support tickets",
+      "text": "Help articles and support tickets"
+    },
+    {
+      "original": "Direct contact with the people who built it",
+      "text": "Direct contact with the people who built it"
+    },
+    {
+      "original": "Improvement",
+      "text": "Improvement"
+    },
+    {
+      "original": "Follows the vendor's roadmap",
+      "text": "Follows the vendor's roadmap"
+    },
+    {
+      "original": "Reviewed and refined around how your business works",
+      "text": "Reviewed and refined around how your business works"
+    },
+    {
+      "original": "WHAT WE DO",
+      "text": "WHAT WE DO"
+    },
+    {
+      "original": "Three ways we help",
+      "text": "Three ways we help"
+    },
+    {
+      "original": "businesses work smarter.",
+      "text": "businesses work smarter."
+    },
+    {
+      "original": "See all AI automation services",
+      "text": "See all AI automation services"
+    },
+    {
+      "original": "OPPORTUNITY REVIEW · EXAMPLE",
+      "text": "OPPORTUNITY REVIEW · EXAMPLE"
+    },
+    {
+      "original": "Lead follow-up emails",
+      "text": "Lead follow-up emails"
+    },
+    {
+      "original": "Weekly sales report",
+      "text": "Weekly sales report"
+    },
+    {
+      "original": "Invoice data entry",
+      "text": "Invoice data entry"
+    },
+    {
+      "original": "Custom AI model",
+      "text": "Custom AI model"
+    },
+    {
+      "original": "VALUE VS EFFORT · START WITH THE TOP",
+      "text": "VALUE VS EFFORT · START WITH THE TOP"
+    },
+    {
+      "original": "Strategy and Consulting",
+      "text": "Strategy and Consulting"
+    },
+    {
+      "original": "We learn how your business runs, identify where AI genuinely fits, and recommend practical, prioritized solutions.",
+      "text": "We learn how your business runs, identify where AI genuinely fits, and recommend practical, prioritized solutions."
+    },
+    {
+      "original": "Explore AI consulting services",
+      "text": "Explore AI consulting services"
+    },
+    {
+      "original": "WORKFLOW · EXAMPLE",
+      "text": "WORKFLOW · EXAMPLE"
+    },
+    {
+      "original": "New form submission",
+      "text": "New form submission"
+    },
+    {
+      "original": "AI sorts and fills the CRM",
+      "text": "AI sorts and fills the CRM"
+    },
+    {
+      "original": "Team notified to approve",
+      "text": "Team notified to approve"
+    },
+    {
+      "original": "Automation and Intelligent Workflows",
+      "text": "Automation and Intelligent Workflows"
+    },
+    {
+      "original": "We connect your business tools, automate repetitive processes and build workflows that cut manual work.",
+      "text": "We connect your business tools, automate repetitive processes and build workflows that cut manual work."
+    },
+    {
+      "original": "Explore business process automation",
+      "text": "Explore business process automation"
+    },
+    {
+      "original": "CUSTOMER ASSISTANT · EXAMPLE",
+      "text": "CUSTOMER ASSISTANT · EXAMPLE"
+    },
+    {
+      "original": "Do you have anything free on Friday?",
+      "text": "Do you have anything free on Friday?"
+    },
+    {
+      "original": "Yes, 10:00 or 14:30. Shall I book one?",
+      "text": "Yes, 10:00 or 14:30. Shall I book one?"
+    },
+    {
+      "original": "✓ LEAD SAVED TO CRM",
+      "text": "✓ LEAD SAVED TO CRM"
+    },
+    {
+      "original": "Customer Experience and Growth",
+      "text": "Customer Experience and Growth"
+    },
+    {
+      "original": "AI-powered customer assistants, lead management and marketing workflows that improve how you engage with customers.",
+      "text": "AI-powered customer assistants, lead management and marketing workflows that improve how you engage with customers."
+    },
+    {
+      "original": "AI chatbots for business",
+      "text": "AI chatbots for business"
+    },
+    {
+      "original": "AI marketing automation",
+      "text": "AI marketing automation"
+    },
+    {
+      "original": "Previews are illustrative examples, not client work.",
+      "text": "Previews are illustrative examples, not client work."
+    },
+    {
+      "original": "OUR COMMITMENTS",
+      "text": "OUR COMMITMENTS"
+    },
+    {
+      "original": "What you can",
+      "text": "What you can"
+    },
+    {
+      "original": "hold us to.",
+      "text": "hold us to."
+    },
+    {
+      "original": "No Fabricated Results",
+      "text": "No Fabricated Results"
+    },
+    {
+      "original": "We're honest about what we can do, how a project is going and what it achieved. No invented numbers or testimonials.",
+      "text": "We're honest about what we can do, how a project is going and what it achieved. No invented numbers or testimonials."
+    },
+    {
+      "original": "You Own Your Data",
+      "text": "You Own Your Data"
+    },
+    {
+      "original": "Your data and accounts stay yours. We use only the access a system needs and explain where your information goes.",
+      "text": "Your data and accounts stay yours. We use only the access a system needs and explain where your information goes."
+    },
+    {
+      "original": "Clear Communication",
+      "text": "Clear Communication"
+    },
+    {
+      "original": "You'll always know what is being built, why, and what happens next — in plain language.",
+      "text": "You'll always know what is being built, why, and what happens next — in plain language."
+    },
+    {
+      "original": "Clear Scope Before Work",
+      "text": "Clear Scope Before Work"
+    },
+    {
+      "original": "We agree on deliverables, responsibilities and expectations before any implementation starts.",
+      "text": "We agree on deliverables, responsibilities and expectations before any implementation starts."
+    },
+    {
+      "original": "See exactly",
+      "text": "See exactly"
+    },
+    {
+      "original": "how we work, step by step",
+      "text": "how we work, step by step"
+    },
+    {
+      "original": ", or read",
+      "text": ", or read"
+    },
+    {
+      "original": "common questions about AI automation",
+      "text": "common questions about AI automation"
+    },
+    {
+      "original": "IN SHORT",
+      "text": "IN SHORT"
+    },
+    {
+      "original": "Who is Nexora Studios?",
+      "text": "Who is Nexora Studios?"
+    },
+    {
+      "original": "Nexora Studios is an AI automation agency that helps small and medium-sized businesses use artificial intelligence in practical ways. We design and build connected systems — business process automation, AI chatbots, marketing workflows and business dashboards — that work with the tools a business already uses.",
+      "text": "Nexora Studios is an AI automation agency that helps small and medium-sized businesses use artificial intelligence in practical ways. We design and build connected systems — business process automation, AI chatbots, marketing workflows and business dashboards — that work with the tools a business already uses."
+    },
+    {
+      "original": "We exist because most businesses don't need more AI tools; they need someone to work out which ones are worth using and make them work together. Nexora works remotely with businesses in the United States, the United Kingdom and other international markets — from professional and local services to e-commerce, agencies and clinics.",
+      "text": "We exist because most businesses don't need more AI tools; they need someone to work out which ones are worth using and make them work together. Nexora works remotely with businesses in the United States, the United Kingdom and other international markets — from professional and local services to e-commerce, agencies and clinics."
+    },
+    {
+      "original": "Every project starts with",
+      "text": "Every project starts with"
+    },
+    {
+      "original": "AI consulting",
+      "text": "AI consulting"
+    },
+    {
+      "original": "to understand the business, moves to a clear plan, and ends with a working system that people stay in control of.",
+      "text": "to understand the business, moves to a clear plan, and ends with a working system that people stay in control of."
+    },
+    {
+      "original": "Our AI automation services ›",
+      "text": "Our AI automation services ›"
+    },
+    {
+      "original": "How we work ›",
+      "text": "How we work ›"
+    },
+    {
+      "original": "AI solutions by industry ›",
+      "text": "AI solutions by industry ›"
+    },
+    {
+      "original": "FAQ",
+      "text": "FAQ"
+    },
+    {
+      "original": "About Nexora Studios,",
+      "text": "About Nexora Studios,"
+    },
+    {
+      "original": "answered.",
+      "text": "answered."
+    },
+    {
+      "original": "Have a different question?",
+      "text": "Have a different question?"
+    },
+    {
+      "original": "Ask us directly",
+      "text": "Ask us directly"
+    },
+    {
+      "original": "— we're happy to help.",
+      "text": "— we're happy to help."
+    },
+    {
+      "original": "START A CONVERSATION",
+      "text": "START A CONVERSATION"
+    },
+    {
+      "original": "Let's build a smarter",
+      "text": "Let's build a smarter"
+    },
+    {
+      "original": "way to work.",
+      "text": "way to work."
+    },
+    {
+      "original": "Tell us about your business, your challenges and where you'd like to use AI. Let's explore what practical solutions could look like.",
+      "text": "Tell us about your business, your challenges and where you'd like to use AI. Let's explore what practical solutions could look like."
+    },
+    {
+      "original": "Book Your AI Discovery Call",
+      "text": "Book Your AI Discovery Call"
+    }
+  ]
+}

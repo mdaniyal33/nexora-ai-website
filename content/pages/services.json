@@ -1,0 +1,470 @@
+{
+  "page": "Services",
+  "order": 2,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "Services",
+      "text": "Services"
+    },
+    {
+      "original": "OUR AI SERVICES",
+      "text": "OUR AI SERVICES"
+    },
+    {
+      "original": "AI Consulting",
+      "text": "AI Consulting"
+    },
+    {
+      "original": "Automation Services.",
+      "text": "Automation Services."
+    },
+    {
+      "original": "Built for Modern Businesses.",
+      "text": "Built for Modern Businesses."
+    },
+    {
+      "original": "From intelligent business automation and AI-powered marketing to customer chatbots, business dashboards and custom integrations, Nexora Studios helps businesses explore and implement practical AI solutions designed around the way they work.",
+      "text": "From intelligent business automation and AI-powered marketing to customer chatbots, business dashboards and custom integrations, Nexora Studios helps businesses explore and implement practical AI solutions designed around the way they work."
+    },
+    {
+      "original": "Book Your AI Discovery Call",
+      "text": "Book Your AI Discovery Call"
+    },
+    {
+      "original": "Explore Our Services",
+      "text": "Explore Our Services"
+    },
+    {
+      "original": "7 SERVICES",
+      "text": "7 SERVICES"
+    },
+    {
+      "original": "Business Automation",
+      "text": "Business Automation"
+    },
+    {
+      "original": "AI Chatbots",
+      "text": "AI Chatbots"
+    },
+    {
+      "original": "Marketing Automation",
+      "text": "Marketing Automation"
+    },
+    {
+      "original": "Creative Studio",
+      "text": "Creative Studio"
+    },
+    {
+      "original": "Business Intelligence",
+      "text": "Business Intelligence"
+    },
+    {
+      "original": "Custom Integrations",
+      "text": "Custom Integrations"
+    },
+    {
+      "original": "WHAT WE DO",
+      "text": "WHAT WE DO"
+    },
+    {
+      "original": "AI services built around",
+      "text": "AI services built around"
+    },
+    {
+      "original": "real business needs.",
+      "text": "real business needs."
+    },
+    {
+      "original": "Every business has different challenges, workflows and goals. Explore our AI services and see where intelligent automation could make a meaningful difference.",
+      "text": "Every business has different challenges, workflows and goals. Explore our AI services and see where intelligent automation could make a meaningful difference."
+    },
+    {
+      "original": "Implementation",
+      "text": "Implementation"
+    },
+    {
+      "original": "Identify practical AI opportunities, evaluate suitable technologies and build an implementation plan aligned with your business goals — then put it into action.",
+      "text": "Identify practical AI opportunities, evaluate suitable technologies and build an implementation plan aligned with your business goals — then put it into action."
+    },
+    {
+      "original": "AI Opportunity Assessment",
+      "text": "AI Opportunity Assessment"
+    },
+    {
+      "original": "AI Strategy",
+      "text": "AI Strategy"
+    },
+    {
+      "original": "Implementation Planning",
+      "text": "Implementation Planning"
+    },
+    {
+      "original": "Explore",
+      "text": "Explore"
+    },
+    {
+      "original": "AI Business Automation",
+      "text": "AI Business Automation"
+    },
+    {
+      "original": "Connect your business tools, streamline repetitive tasks and build intelligent workflows that reduce unnecessary manual work.",
+      "text": "Connect your business tools, streamline repetitive tasks and build intelligent workflows that reduce unnecessary manual work."
+    },
+    {
+      "original": "Workflow Automation",
+      "text": "Workflow Automation"
+    },
+    {
+      "original": "Lead Management",
+      "text": "Lead Management"
+    },
+    {
+      "original": "Process Automation",
+      "text": "Process Automation"
+    },
+    {
+      "original": "CRM Integration",
+      "text": "CRM Integration"
+    },
+    {
+      "original": "Support",
+      "text": "Support"
+    },
+    {
+      "original": "Customer assistants that answer common questions, capture enquiries, qualify leads and connect customers with the right people on your team.",
+      "text": "Customer assistants that answer common questions, capture enquiries, qualify leads and connect customers with the right people on your team."
+    },
+    {
+      "original": "Website Chatbots",
+      "text": "Website Chatbots"
+    },
+    {
+      "original": "Lead Qualification",
+      "text": "Lead Qualification"
+    },
+    {
+      "original": "Customer Support",
+      "text": "Customer Support"
+    },
+    {
+      "original": "Human Handoff",
+      "text": "Human Handoff"
+    },
+    {
+      "original": "AI Marketing Automation",
+      "text": "AI Marketing Automation"
+    },
+    {
+      "original": "Streamline marketing operations with AI-assisted content workflows, campaign automation, lead nurturing and performance reporting.",
+      "text": "Streamline marketing operations with AI-assisted content workflows, campaign automation, lead nurturing and performance reporting."
+    },
+    {
+      "original": "Marketing Workflows",
+      "text": "Marketing Workflows"
+    },
+    {
+      "original": "Content Automation",
+      "text": "Content Automation"
+    },
+    {
+      "original": "Lead Nurturing",
+      "text": "Lead Nurturing"
+    },
+    {
+      "original": "Campaign Reporting",
+      "text": "Campaign Reporting"
+    },
+    {
+      "original": "AI Creative Studio",
+      "text": "AI Creative Studio"
+    },
+    {
+      "original": "AI-assisted visuals, marketing assets and creative workflows that support your brand, with human review on every piece.",
+      "text": "AI-assisted visuals, marketing assets and creative workflows that support your brand, with human review on every piece."
+    },
+    {
+      "original": "AI Image Creation",
+      "text": "AI Image Creation"
+    },
+    {
+      "original": "AI Video Content",
+      "text": "AI Video Content"
+    },
+    {
+      "original": "Marketing Creatives",
+      "text": "Marketing Creatives"
+    },
+    {
+      "original": "Content Repurposing",
+      "text": "Content Repurposing"
+    },
+    {
+      "original": "AI Dashboards",
+      "text": "AI Dashboards"
+    },
+    {
+      "original": "Intelligence",
+      "text": "Intelligence"
+    },
+    {
+      "original": "Bring your business information together through connected dashboards, automated reporting and AI-assisted insights.",
+      "text": "Bring your business information together through connected dashboards, automated reporting and AI-assisted insights."
+    },
+    {
+      "original": "Business Dashboards",
+      "text": "Business Dashboards"
+    },
+    {
+      "original": "Automated Reporting",
+      "text": "Automated Reporting"
+    },
+    {
+      "original": "Data Visualization",
+      "text": "Data Visualization"
+    },
+    {
+      "original": "Performance Insights",
+      "text": "Performance Insights"
+    },
+    {
+      "original": "Custom AI Integrations",
+      "text": "Custom AI Integrations"
+    },
+    {
+      "original": "Tailored AI integrations and connected workflows designed around your existing business applications and operational requirements.",
+      "text": "Tailored AI integrations and connected workflows designed around your existing business applications and operational requirements."
+    },
+    {
+      "original": "API Integrations",
+      "text": "API Integrations"
+    },
+    {
+      "original": "Connected Systems",
+      "text": "Connected Systems"
+    },
+    {
+      "original": "Custom Workflows",
+      "text": "Custom Workflows"
+    },
+    {
+      "original": "AI Tool Integration",
+      "text": "AI Tool Integration"
+    },
+    {
+      "original": "HOW TO START",
+      "text": "HOW TO START"
+    },
+    {
+      "original": "Start small.",
+      "text": "Start small."
+    },
+    {
+      "original": "Scale what works.",
+      "text": "Scale what works."
+    },
+    {
+      "original": "STAGE 01",
+      "text": "STAGE 01"
+    },
+    {
+      "original": "AI Discovery Call",
+      "text": "AI Discovery Call"
+    },
+    {
+      "original": "We learn about your business, discuss your challenges and explore where AI and automation could genuinely help.",
+      "text": "We learn about your business, discuss your challenges and explore where AI and automation could genuinely help."
+    },
+    {
+      "original": "STAGE 02",
+      "text": "STAGE 02"
+    },
+    {
+      "original": "Pilot Project",
+      "text": "Pilot Project"
+    },
+    {
+      "original": "We start with one clearly defined, manageable AI or automation project, so you can judge its usefulness before expanding.",
+      "text": "We start with one clearly defined, manageable AI or automation project, so you can judge its usefulness before expanding."
+    },
+    {
+      "original": "STAGE 03",
+      "text": "STAGE 03"
+    },
+    {
+      "original": "Ongoing Partnership",
+      "text": "Ongoing Partnership"
+    },
+    {
+      "original": "Where it makes sense, we keep improving workflows, maintain your systems and explore new opportunities through an agreed support arrangement.",
+      "text": "Where it makes sense, we keep improving workflows, maintain your systems and explore new opportunities through an agreed support arrangement."
+    },
+    {
+      "original": "Want the detail? See",
+      "text": "Want the detail? See"
+    },
+    {
+      "original": "how we work, phase by phase",
+      "text": "how we work, phase by phase"
+    },
+    {
+      "original": "— from discovery to ongoing optimization.",
+      "text": "— from discovery to ongoing optimization."
+    },
+    {
+      "original": "IN SHORT",
+      "text": "IN SHORT"
+    },
+    {
+      "original": "What do AI consulting and automation services include?",
+      "text": "What do AI consulting and automation services include?"
+    },
+    {
+      "original": "AI consulting and automation services take a business from planning to working systems. The consulting side covers a",
+      "text": "AI consulting and automation services take a business from planning to working systems. The consulting side covers a"
+    },
+    {
+      "original": "business process assessment",
+      "text": "business process assessment"
+    },
+    {
+      "original": "AI opportunity identification",
+      "text": "AI opportunity identification"
+    },
+    {
+      "original": ", and",
+      "text": ", and"
+    },
+    {
+      "original": "AI strategy and implementation planning",
+      "text": "AI strategy and implementation planning"
+    },
+    {
+      "original": ". The implementation side puts that plan to work through",
+      "text": ". The implementation side puts that plan to work through"
+    },
+    {
+      "original": "workflow automation",
+      "text": "workflow automation"
+    },
+    {
+      "original": "customer support automation",
+      "text": "customer support automation"
+    },
+    {
+      "original": "AI-powered marketing",
+      "text": "AI-powered marketing"
+    },
+    {
+      "original": "business dashboards and reporting",
+      "text": "business dashboards and reporting"
+    },
+    {
+      "original": "integration with your existing tools",
+      "text": "integration with your existing tools"
+    },
+    {
+      "original": "— followed by",
+      "text": "— followed by"
+    },
+    {
+      "original": "testing, documentation and ongoing optimization",
+      "text": "testing, documentation and ongoing optimization"
+    },
+    {
+      "original": "where agreed.",
+      "text": "where agreed."
+    },
+    {
+      "original": "Good consulting helps you avoid buying tools you don't need. At Nexora Studios, it starts with",
+      "text": "Good consulting helps you avoid buying tools you don't need. At Nexora Studios, it starts with"
+    },
+    {
+      "original": "AI consulting and implementation",
+      "text": "AI consulting and implementation"
+    },
+    {
+      "original": "to find the right first step, then moves into building —",
+      "text": "to find the right first step, then moves into building —"
+    },
+    {
+      "original": "business process automation",
+      "text": "business process automation"
+    },
+    {
+      "original": "AI chatbots",
+      "text": "AI chatbots"
+    },
+    {
+      "original": "AI marketing automation",
+      "text": "AI marketing automation"
+    },
+    {
+      "original": "AI dashboards",
+      "text": "AI dashboards"
+    },
+    {
+      "original": "or",
+      "text": "or"
+    },
+    {
+      "original": "custom AI integrations",
+      "text": "custom AI integrations"
+    },
+    {
+      "original": "Our implementation process ›",
+      "text": "Our implementation process ›"
+    },
+    {
+      "original": "AI solutions by industry ›",
+      "text": "AI solutions by industry ›"
+    },
+    {
+      "original": "About Nexora Studios ›",
+      "text": "About Nexora Studios ›"
+    },
+    {
+      "original": "FAQ",
+      "text": "FAQ"
+    },
+    {
+      "original": "AI services questions,",
+      "text": "AI services questions,"
+    },
+    {
+      "original": "answered.",
+      "text": "answered."
+    },
+    {
+      "original": "Something else on your mind?",
+      "text": "Something else on your mind?"
+    },
+    {
+      "original": "Ask us directly",
+      "text": "Ask us directly"
+    },
+    {
+      "original": "FIND YOUR STARTING POINT",
+      "text": "FIND YOUR STARTING POINT"
+    },
+    {
+      "original": "Not sure which AI solution",
+      "text": "Not sure which AI solution"
+    },
+    {
+      "original": "fits your business?",
+      "text": "fits your business?"
+    },
+    {
+      "original": "Tell us about your business, your challenges and what you'd like to improve. Let's explore the most practical starting point for your AI journey.",
+      "text": "Tell us about your business, your challenges and what you'd like to improve. Let's explore the most practical starting point for your AI journey."
+    },
+    {
+      "original": "Explore Industry Solutions",
+      "text": "Explore Industry Solutions"
+    }
+  ]
+}

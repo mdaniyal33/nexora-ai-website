@@ -1,0 +1,298 @@
+{
+  "page": "Contact",
+  "order": 16,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "Contact",
+      "text": "Contact"
+    },
+    {
+      "original": "CONTACT",
+      "text": "CONTACT"
+    },
+    {
+      "original": "CONSULTATION",
+      "text": "CONSULTATION"
+    },
+    {
+      "original": "Book Your",
+      "text": "Book Your"
+    },
+    {
+      "original": "AI Discovery Call",
+      "text": "AI Discovery Call"
+    },
+    {
+      "original": "Let's talk about how your business operates today, where manual work slows you down and how AI could help. A practical conversation focused on your business challenges, goals and opportunities.",
+      "text": "Let's talk about how your business operates today, where manual work slows you down and how AI could help. A practical conversation focused on your business challenges, goals and opportunities."
+    },
+    {
+      "original": "ON THE CALL, WE WILL",
+      "text": "ON THE CALL, WE WILL"
+    },
+    {
+      "original": "Understand Your Business",
+      "text": "Understand Your Business"
+    },
+    {
+      "original": "Discuss your current workflows, business tools, operational challenges and goals.",
+      "text": "Discuss your current workflows, business tools, operational challenges and goals."
+    },
+    {
+      "original": "Identify Practical AI Opportunities",
+      "text": "Identify Practical AI Opportunities"
+    },
+    {
+      "original": "Explore where AI and automation could help reduce manual work, improve customer experiences and support business growth.",
+      "text": "Explore where AI and automation could help reduce manual work, improve customer experiences and support business growth."
+    },
+    {
+      "original": "Define the Right Next Step",
+      "text": "Define the Right Next Step"
+    },
+    {
+      "original": "Identify a practical starting point, whether that's a small automation project, further assessment or a tailored implementation proposal.",
+      "text": "Identify a practical starting point, whether that's a small automation project, further assessment or a tailored implementation proposal."
+    },
+    {
+      "original": "Email",
+      "text": "Email"
+    },
+    {
+      "original": "hello@nexorastudios.me",
+      "text": "hello@nexorastudios.me"
+    },
+    {
+      "original": "Consultation format",
+      "text": "Consultation format"
+    },
+    {
+      "original": "Online video call",
+      "text": "Online video call"
+    },
+    {
+      "original": "Call duration",
+      "text": "Call duration"
+    },
+    {
+      "original": "30 minutes",
+      "text": "30 minutes"
+    },
+    {
+      "original": "Serving",
+      "text": "Serving"
+    },
+    {
+      "original": "Businesses across the United States and internationally",
+      "text": "Businesses across the United States and internationally"
+    },
+    {
+      "original": "Not ready to book a call?",
+      "text": "Not ready to book a call?"
+    },
+    {
+      "original": "Take our free 2-minute AI Readiness Assessment",
+      "text": "Take our free 2-minute AI Readiness Assessment"
+    },
+    {
+      "original": "first.",
+      "text": "first."
+    },
+    {
+      "original": "Send a Message",
+      "text": "Send a Message"
+    },
+    {
+      "original": "Pick a Time",
+      "text": "Pick a Time"
+    },
+    {
+      "original": "Leave this field empty",
+      "text": "Leave this field empty"
+    },
+    {
+      "original": "Full name",
+      "text": "Full name"
+    },
+    {
+      "original": "(required)",
+      "text": "(required)"
+    },
+    {
+      "original": "Work email",
+      "text": "Work email"
+    },
+    {
+      "original": "Company name",
+      "text": "Company name"
+    },
+    {
+      "original": "(optional)",
+      "text": "(optional)"
+    },
+    {
+      "original": "Website URL",
+      "text": "Website URL"
+    },
+    {
+      "original": "Business type",
+      "text": "Business type"
+    },
+    {
+      "original": "Select your industry",
+      "text": "Select your industry"
+    },
+    {
+      "original": "Home Services",
+      "text": "Home Services"
+    },
+    {
+      "original": "Contractors",
+      "text": "Contractors"
+    },
+    {
+      "original": "Real Estate",
+      "text": "Real Estate"
+    },
+    {
+      "original": "Dental",
+      "text": "Dental"
+    },
+    {
+      "original": "Professional Practices",
+      "text": "Professional Practices"
+    },
+    {
+      "original": "Ecommerce",
+      "text": "Ecommerce"
+    },
+    {
+      "original": "Retail",
+      "text": "Retail"
+    },
+    {
+      "original": "Marketing Agencies",
+      "text": "Marketing Agencies"
+    },
+    {
+      "original": "Consulting",
+      "text": "Consulting"
+    },
+    {
+      "original": "Business Coaching",
+      "text": "Business Coaching"
+    },
+    {
+      "original": "Restaurants",
+      "text": "Restaurants"
+    },
+    {
+      "original": "Hospitality",
+      "text": "Hospitality"
+    },
+    {
+      "original": "Local Service Businesses",
+      "text": "Local Service Businesses"
+    },
+    {
+      "original": "Other",
+      "text": "Other"
+    },
+    {
+      "original": "Services of interest",
+      "text": "Services of interest"
+    },
+    {
+      "original": "(choose any)",
+      "text": "(choose any)"
+    },
+    {
+      "original": "AI Consulting",
+      "text": "AI Consulting"
+    },
+    {
+      "original": "Implementation",
+      "text": "Implementation"
+    },
+    {
+      "original": "AI Business Automation",
+      "text": "AI Business Automation"
+    },
+    {
+      "original": "AI Chatbots",
+      "text": "AI Chatbots"
+    },
+    {
+      "original": "Support",
+      "text": "Support"
+    },
+    {
+      "original": "AI Marketing Automation",
+      "text": "AI Marketing Automation"
+    },
+    {
+      "original": "AI Creative Studio",
+      "text": "AI Creative Studio"
+    },
+    {
+      "original": "AI Dashboards",
+      "text": "AI Dashboards"
+    },
+    {
+      "original": "Intelligence",
+      "text": "Intelligence"
+    },
+    {
+      "original": "Custom AI Integrations",
+      "text": "Custom AI Integrations"
+    },
+    {
+      "original": "Not Sure Yet",
+      "text": "Not Sure Yet"
+    },
+    {
+      "original": "How can we help?",
+      "text": "How can we help?"
+    },
+    {
+      "original": "I agree that Nexora Studios may contact me regarding this request. See our",
+      "text": "I agree that Nexora Studios may contact me regarding this request. See our"
+    },
+    {
+      "original": "Privacy Policy",
+      "text": "Privacy Policy"
+    },
+    {
+      "original": "Request My AI Discovery Call",
+      "text": "Request My AI Discovery Call"
+    },
+    {
+      "original": "Fields marked * are required. We use your details only to respond to this request; nothing here signs you up for marketing emails.",
+      "text": "Fields marked * are required. We use your details only to respond to this request; nothing here signs you up for marketing emails."
+    },
+    {
+      "original": "FAQ",
+      "text": "FAQ"
+    },
+    {
+      "original": "Before you",
+      "text": "Before you"
+    },
+    {
+      "original": "book.",
+      "text": "book."
+    },
+    {
+      "original": "Want to understand our complete process? Explore",
+      "text": "Want to understand our complete process? Explore"
+    },
+    {
+      "original": "how we work",
+      "text": "how we work"
+    }
+  ]
+}

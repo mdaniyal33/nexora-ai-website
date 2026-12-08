@@ -1,0 +1,470 @@
+{
+  "page": "Case Studies",
+  "order": 13,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "Case Studies",
+      "text": "Case Studies"
+    },
+    {
+      "original": "AI SOLUTIONS IN PRACTICE",
+      "text": "AI SOLUTIONS IN PRACTICE"
+    },
+    {
+      "original": "AI",
+      "text": "AI"
+    },
+    {
+      "original": "Case Studies.",
+      "text": "Case Studies."
+    },
+    {
+      "original": "Practical Workflows, Real Business Challenges.",
+      "text": "Practical Workflows, Real Business Challenges."
+    },
+    {
+      "original": "Explore how AI and automation can address everyday business challenges, streamline operations and improve customer experiences through practical, business-focused workflows.",
+      "text": "Explore how AI and automation can address everyday business challenges, streamline operations and improve customer experiences through practical, business-focused workflows."
+    },
+    {
+      "original": "i",
+      "text": "i"
+    },
+    {
+      "original": "TRANSPARENCY NOTICE",
+      "text": "TRANSPARENCY NOTICE"
+    },
+    {
+      "original": "A Note on Our Examples",
+      "text": "A Note on Our Examples"
+    },
+    {
+      "original": "The projects below illustrate how AI and automation can address real-world business challenges. They do not represent completed client engagements. Verified client results and measured outcomes will be published only when available and with appropriate permission.",
+      "text": "The projects below illustrate how AI and automation can address real-world business challenges. They do not represent completed client engagements. Verified client results and measured outcomes will be published only when available and with appropriate permission."
+    },
+    {
+      "original": "No fabricated results",
+      "text": "No fabricated results"
+    },
+    {
+      "original": "Practical workflows",
+      "text": "Practical workflows"
+    },
+    {
+      "original": "Verified outcomes only",
+      "text": "Verified outcomes only"
+    },
+    {
+      "original": "Illustrative Use Case",
+      "text": "Illustrative Use Case"
+    },
+    {
+      "original": "Real Estate",
+      "text": "Real Estate"
+    },
+    {
+      "original": "Automated lead management for a real estate agency",
+      "text": "Automated lead management for a real estate agency"
+    },
+    {
+      "original": "THE CHALLENGE",
+      "text": "THE CHALLENGE"
+    },
+    {
+      "original": "Real estate businesses often receive inquiries from several channels, enter lead details by hand, struggle to follow up on time and lose track of potential buyers.",
+      "text": "Real estate businesses often receive inquiries from several channels, enter lead details by hand, struggle to follow up on time and lose track of potential buyers."
+    },
+    {
+      "original": "THE PROPOSED SOLUTION",
+      "text": "THE PROPOSED SOLUTION"
+    },
+    {
+      "original": "An automated lead management workflow that captures inquiries, organizes lead information, connects to a CRM and supports timely follow-up.",
+      "text": "An automated lead management workflow that captures inquiries, organizes lead information, connects to a CRM and supports timely follow-up."
+    },
+    {
+      "original": "POTENTIAL TECHNOLOGIES AND INTEGRATIONS",
+      "text": "POTENTIAL TECHNOLOGIES AND INTEGRATIONS"
+    },
+    {
+      "original": "n8n",
+      "text": "n8n"
+    },
+    {
+      "original": "CRM integration",
+      "text": "CRM integration"
+    },
+    {
+      "original": "Website forms",
+      "text": "Website forms"
+    },
+    {
+      "original": "Email automation",
+      "text": "Email automation"
+    },
+    {
+      "original": "AI-assisted lead qualification",
+      "text": "AI-assisted lead qualification"
+    },
+    {
+      "original": "BEFORE · MANUAL WORKFLOW",
+      "text": "BEFORE · MANUAL WORKFLOW"
+    },
+    {
+      "original": "A potential buyer submits an inquiry",
+      "text": "A potential buyer submits an inquiry"
+    },
+    {
+      "original": "Manual",
+      "text": "Manual"
+    },
+    {
+      "original": "An agent checks incoming messages by hand",
+      "text": "An agent checks incoming messages by hand"
+    },
+    {
+      "original": "Lead details are typed into the CRM",
+      "text": "Lead details are typed into the CRM"
+    },
+    {
+      "original": "Follow-up is delayed or forgotten",
+      "text": "Follow-up is delayed or forgotten"
+    },
+    {
+      "original": "Delay",
+      "text": "Delay"
+    },
+    {
+      "original": "Business opportunities are missed",
+      "text": "Business opportunities are missed"
+    },
+    {
+      "original": "Missed",
+      "text": "Missed"
+    },
+    {
+      "original": "AFTER · PROPOSED AI-ASSISTED WORKFLOW",
+      "text": "AFTER · PROPOSED AI-ASSISTED WORKFLOW"
+    },
+    {
+      "original": "The new inquiry is captured automatically",
+      "text": "The new inquiry is captured automatically"
+    },
+    {
+      "original": "Auto",
+      "text": "Auto"
+    },
+    {
+      "original": "Lead details are organized and qualified",
+      "text": "Lead details are organized and qualified"
+    },
+    {
+      "original": "CRM records are created or updated",
+      "text": "CRM records are created or updated"
+    },
+    {
+      "original": "The right team members are notified",
+      "text": "The right team members are notified"
+    },
+    {
+      "original": "Team",
+      "text": "Team"
+    },
+    {
+      "original": "Automated follow-up sequences start",
+      "text": "Automated follow-up sequences start"
+    },
+    {
+      "original": "Step labels: Auto = automated step · AI = AI-assisted step · Team = a person reviews or acts.",
+      "text": "Step labels: Auto = automated step · AI = AI-assisted step · Team = a person reviews or acts."
+    },
+    {
+      "original": "METRICS TO MEASURE",
+      "text": "METRICS TO MEASURE"
+    },
+    {
+      "original": "Average lead response time",
+      "text": "Average lead response time"
+    },
+    {
+      "original": "Result: measured after implementation",
+      "text": "Result: measured after implementation"
+    },
+    {
+      "original": "Lead follow-up completion rate",
+      "text": "Lead follow-up completion rate"
+    },
+    {
+      "original": "Time spent on manual data entry",
+      "text": "Time spent on manual data entry"
+    },
+    {
+      "original": "Related service:",
+      "text": "Related service:"
+    },
+    {
+      "original": "AI Business Automation ›",
+      "text": "AI Business Automation ›"
+    },
+    {
+      "original": "Discuss a Similar Project",
+      "text": "Discuss a Similar Project"
+    },
+    {
+      "original": "Ecommerce",
+      "text": "Ecommerce"
+    },
+    {
+      "original": "Retail",
+      "text": "Retail"
+    },
+    {
+      "original": "AI customer support for an ecommerce store",
+      "text": "AI customer support for an ecommerce store"
+    },
+    {
+      "original": "Online stores receive the same questions about products, shipping, returns and store policies again and again, which adds to the support team's workload.",
+      "text": "Online stores receive the same questions about products, shipping, returns and store policies again and again, which adds to the support team's workload."
+    },
+    {
+      "original": "An AI-assisted support system that answers common questions from approved business information and passes complex inquiries to a person.",
+      "text": "An AI-assisted support system that answers common questions from approved business information and passes complex inquiries to a person."
+    },
+    {
+      "original": "AI chatbot",
+      "text": "AI chatbot"
+    },
+    {
+      "original": "Website integration",
+      "text": "Website integration"
+    },
+    {
+      "original": "Product knowledge base",
+      "text": "Product knowledge base"
+    },
+    {
+      "original": "AI language model",
+      "text": "AI language model"
+    },
+    {
+      "original": "Human handoff workflow",
+      "text": "Human handoff workflow"
+    },
+    {
+      "original": "A customer submits a product or support question",
+      "text": "A customer submits a product or support question"
+    },
+    {
+      "original": "The customer waits for a team member to reply",
+      "text": "The customer waits for a team member to reply"
+    },
+    {
+      "original": "Staff answer the same questions repeatedly",
+      "text": "Staff answer the same questions repeatedly"
+    },
+    {
+      "original": "Complex inquiries are handled by hand",
+      "text": "Complex inquiries are handled by hand"
+    },
+    {
+      "original": "Requests pile up during busy periods",
+      "text": "Requests pile up during busy periods"
+    },
+    {
+      "original": "The customer asks a question on the website",
+      "text": "The customer asks a question on the website"
+    },
+    {
+      "original": "The AI assistant identifies the request",
+      "text": "The AI assistant identifies the request"
+    },
+    {
+      "original": "Answers are drawn from approved sources",
+      "text": "Answers are drawn from approved sources"
+    },
+    {
+      "original": "Common questions get an immediate reply",
+      "text": "Common questions get an immediate reply"
+    },
+    {
+      "original": "Complex or sensitive inquiries go to a person",
+      "text": "Complex or sensitive inquiries go to a person"
+    },
+    {
+      "original": "Average first response time",
+      "text": "Average first response time"
+    },
+    {
+      "original": "Common inquiries resolved without staff",
+      "text": "Common inquiries resolved without staff"
+    },
+    {
+      "original": "Customer support workload",
+      "text": "Customer support workload"
+    },
+    {
+      "original": "AI Chatbots",
+      "text": "AI Chatbots"
+    },
+    {
+      "original": "Support ›",
+      "text": "Support ›"
+    },
+    {
+      "original": "Small Business Marketing",
+      "text": "Small Business Marketing"
+    },
+    {
+      "original": "An AI marketing workflow for a small business",
+      "text": "An AI marketing workflow for a small business"
+    },
+    {
+      "original": "Small business owners spend considerable time planning content, writing marketing materials, managing approvals and preparing performance reports.",
+      "text": "Small business owners spend considerable time planning content, writing marketing materials, managing approvals and preparing performance reports."
+    },
+    {
+      "original": "An AI-assisted marketing workflow that supports content planning, first drafts, human approval and marketing reporting.",
+      "text": "An AI-assisted marketing workflow that supports content planning, first drafts, human approval and marketing reporting."
+    },
+    {
+      "original": "AI content generation",
+      "text": "AI content generation"
+    },
+    {
+      "original": "Google Workspace",
+      "text": "Google Workspace"
+    },
+    {
+      "original": "Content management tools",
+      "text": "Content management tools"
+    },
+    {
+      "original": "Marketing analytics platforms",
+      "text": "Marketing analytics platforms"
+    },
+    {
+      "original": "The owner researches content ideas by hand",
+      "text": "The owner researches content ideas by hand"
+    },
+    {
+      "original": "Marketing content is written from scratch",
+      "text": "Marketing content is written from scratch"
+    },
+    {
+      "original": "Drafts are shared for approval by email",
+      "text": "Drafts are shared for approval by email"
+    },
+    {
+      "original": "Approved content is prepared for publishing",
+      "text": "Approved content is prepared for publishing"
+    },
+    {
+      "original": "Performance reports are compiled by hand",
+      "text": "Performance reports are compiled by hand"
+    },
+    {
+      "original": "Content ideas are organized around business goals",
+      "text": "Content ideas are organized around business goals"
+    },
+    {
+      "original": "AI helps create first drafts",
+      "text": "AI helps create first drafts"
+    },
+    {
+      "original": "Drafts are routed to a person for approval",
+      "text": "Drafts are routed to a person for approval"
+    },
+    {
+      "original": "Performance data is organized for reporting",
+      "text": "Performance data is organized for reporting"
+    },
+    {
+      "original": "Time spent preparing content",
+      "text": "Time spent preparing content"
+    },
+    {
+      "original": "Content approval turnaround time",
+      "text": "Content approval turnaround time"
+    },
+    {
+      "original": "Time spent preparing marketing reports",
+      "text": "Time spent preparing marketing reports"
+    },
+    {
+      "original": "AI Marketing Automation ›",
+      "text": "AI Marketing Automation ›"
+    },
+    {
+      "original": "OUR REPORTING STANDARDS",
+      "text": "OUR REPORTING STANDARDS"
+    },
+    {
+      "original": "Every case study should",
+      "text": "Every case study should"
+    },
+    {
+      "original": "show its work.",
+      "text": "show its work."
+    },
+    {
+      "original": "We believe meaningful results should be supported by transparent reporting, measurable outcomes and a clear understanding of what was implemented. Every client case study we publish in future will include these six elements.",
+      "text": "We believe meaningful results should be supported by transparent reporting, measurable outcomes and a clear understanding of what was implemented. Every client case study we publish in future will include these six elements."
+    },
+    {
+      "original": "See how we measure progress in",
+      "text": "See how we measure progress in"
+    },
+    {
+      "original": "how we work",
+      "text": "how we work"
+    },
+    {
+      "original": "Client industry and business size",
+      "text": "Client industry and business size"
+    },
+    {
+      "original": "The business challenge",
+      "text": "The business challenge"
+    },
+    {
+      "original": "Solution implemented",
+      "text": "Solution implemented"
+    },
+    {
+      "original": "Technologies and integrations",
+      "text": "Technologies and integrations"
+    },
+    {
+      "original": "Verified, measurable outcomes",
+      "text": "Verified, measurable outcomes"
+    },
+    {
+      "original": "Before-and-after workflows",
+      "text": "Before-and-after workflows"
+    },
+    {
+      "original": "Your business could be",
+      "text": "Your business could be"
+    },
+    {
+      "original": "our next case study.",
+      "text": "our next case study."
+    },
+    {
+      "original": "Start with one business challenge. Together, we can identify practical AI opportunities, explore the right solution and establish meaningful ways to measure progress.",
+      "text": "Start with one business challenge. Together, we can identify practical AI opportunities, explore the right solution and establish meaningful ways to measure progress."
+    },
+    {
+      "original": "Book Your AI Discovery Call",
+      "text": "Book Your AI Discovery Call"
+    },
+    {
+      "original": "Take the AI Readiness Assessment",
+      "text": "Take the AI Readiness Assessment"
+    }
+  ]
+}

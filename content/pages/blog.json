@@ -1,0 +1,78 @@
+{
+  "page": "Blog",
+  "order": 15,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "Blog",
+      "text": "Blog"
+    },
+    {
+      "original": "INSIGHTS",
+      "text": "INSIGHTS"
+    },
+    {
+      "original": "The Nexora Journal:",
+      "text": "The Nexora Journal:"
+    },
+    {
+      "original": "AI for Business, Explained.",
+      "text": "AI for Business, Explained."
+    },
+    {
+      "original": "Honest opinions on AI, Claude and automation — written for business owners, not engineers.",
+      "text": "Honest opinions on AI, Claude and automation — written for business owners, not engineers."
+    },
+    {
+      "original": "All",
+      "text": "All"
+    },
+    {
+      "original": "Claude",
+      "text": "Claude"
+    },
+    {
+      "original": "AI Automation",
+      "text": "AI Automation"
+    },
+    {
+      "original": "AI for Business",
+      "text": "AI for Business"
+    },
+    {
+      "original": "Tools",
+      "text": "Tools"
+    },
+    {
+      "original": "Workflows",
+      "text": "Workflows"
+    },
+    {
+      "original": "NEWSLETTER",
+      "text": "NEWSLETTER"
+    },
+    {
+      "original": "Practical AI ideas,",
+      "text": "Practical AI ideas,"
+    },
+    {
+      "original": "in your inbox.",
+      "text": "in your inbox."
+    },
+    {
+      "original": "One useful email [every two weeks]. No spam, unsubscribe anytime.",
+      "text": "One useful email [every two weeks]. No spam, unsubscribe anytime."
+    },
+    {
+      "original": "Email address",
+      "text": "Email address"
+    },
+    {
+      "original": "Subscribe",
+      "text": "Subscribe"
+    }
+  ]
+}

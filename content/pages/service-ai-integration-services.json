@@ -1,0 +1,522 @@
+{
+  "page": "Service – AI Integration Services",
+  "order": 9,
+  "texts": [
+    {
+      "original": "Home",
+      "text": "Home"
+    },
+    {
+      "original": "Services",
+      "text": "Services"
+    },
+    {
+      "original": "Custom AI Integrations",
+      "text": "Custom AI Integrations"
+    },
+    {
+      "original": "SERVICE 07 · CUSTOM AI INTEGRATIONS",
+      "text": "SERVICE 07 · CUSTOM AI INTEGRATIONS"
+    },
+    {
+      "original": "AI",
+      "text": "AI"
+    },
+    {
+      "original": "Integration",
+      "text": "Integration"
+    },
+    {
+      "original": "Services.",
+      "text": "Services."
+    },
+    {
+      "original": "Built Around Your Systems.",
+      "text": "Built Around Your Systems."
+    },
+    {
+      "original": "Not the Other Way Around.",
+      "text": "Not the Other Way Around."
+    },
+    {
+      "original": "When off-the-shelf tools fall short, Nexora Studios designs custom and generative AI integrations, AI assistants and connected workflows that fit the way your business works — linking AI models to your existing applications through APIs and webhooks.",
+      "text": "When off-the-shelf tools fall short, Nexora Studios designs custom and generative AI integrations, AI assistants and connected workflows that fit the way your business works — linking AI models to your existing applications through APIs and webhooks."
+    },
+    {
+      "original": "Book Your AI Discovery Call",
+      "text": "Book Your AI Discovery Call"
+    },
+    {
+      "original": "See How It Works",
+      "text": "See How It Works"
+    },
+    {
+      "original": "Works with your existing apps",
+      "text": "Works with your existing apps"
+    },
+    {
+      "original": "Human approval where it matters",
+      "text": "Human approval where it matters"
+    },
+    {
+      "original": "Documented and maintainable",
+      "text": "Documented and maintainable"
+    },
+    {
+      "original": "INTEGRATION MAP",
+      "text": "INTEGRATION MAP"
+    },
+    {
+      "original": "ILLUSTRATIVE",
+      "text": "ILLUSTRATIVE"
+    },
+    {
+      "original": "Request handling · example integration",
+      "text": "Request handling · example integration"
+    },
+    {
+      "original": "4 SYSTEMS",
+      "text": "4 SYSTEMS"
+    },
+    {
+      "original": "CRM",
+      "text": "CRM"
+    },
+    {
+      "original": "Inbox",
+      "text": "Inbox"
+    },
+    {
+      "original": "Documents",
+      "text": "Documents"
+    },
+    {
+      "original": "Accounting",
+      "text": "Accounting"
+    },
+    {
+      "original": "AI assistant",
+      "text": "AI assistant"
+    },
+    {
+      "original": "ACTIVITY LOG",
+      "text": "ACTIVITY LOG"
+    },
+    {
+      "original": "POST /webhook/new-request",
+      "text": "POST /webhook/new-request"
+    },
+    {
+      "original": "AI · classify request → support",
+      "text": "AI · classify request → support"
+    },
+    {
+      "original": "OK",
+      "text": "OK"
+    },
+    {
+      "original": "CRM · update contact record",
+      "text": "CRM · update contact record"
+    },
+    {
+      "original": "Notify · #operations channel",
+      "text": "Notify · #operations channel"
+    },
+    {
+      "original": "Invoice match · confidence low",
+      "text": "Invoice match · confidence low"
+    },
+    {
+      "original": "REVIEW",
+      "text": "REVIEW"
+    },
+    {
+      "original": "Minimum permissions",
+      "text": "Minimum permissions"
+    },
+    {
+      "original": "Exceptions flagged for review",
+      "text": "Exceptions flagged for review"
+    },
+    {
+      "original": "Example only · not a client system",
+      "text": "Example only · not a client system"
+    },
+    {
+      "original": "THE CHALLENGE",
+      "text": "THE CHALLENGE"
+    },
+    {
+      "original": "Your business doesn't fit",
+      "text": "Your business doesn't fit"
+    },
+    {
+      "original": "a one-size-fits-all tool.",
+      "text": "a one-size-fits-all tool."
+    },
+    {
+      "original": "Standard apps cover standard work. The processes that make your business different often fall between them.",
+      "text": "Standard apps cover standard work. The processes that make your business different often fall between them."
+    },
+    {
+      "original": "Disconnected Systems",
+      "text": "Disconnected Systems"
+    },
+    {
+      "original": "Key apps don't talk to each other, so people move data by hand.",
+      "text": "Key apps don't talk to each other, so people move data by hand."
+    },
+    {
+      "original": "Off-the-Shelf Limits",
+      "text": "Off-the-Shelf Limits"
+    },
+    {
+      "original": "Existing tools don't support the way your team actually works.",
+      "text": "Existing tools don't support the way your team actually works."
+    },
+    {
+      "original": "Knowledge Locked in Documents",
+      "text": "Knowledge Locked in Documents"
+    },
+    {
+      "original": "Answers sit in files and inboxes that are hard to search.",
+      "text": "Answers sit in files and inboxes that are hard to search."
+    },
+    {
+      "original": "No Ready-Made Connector",
+      "text": "No Ready-Made Connector"
+    },
+    {
+      "original": "Some tools have no standard integration for what you need.",
+      "text": "Some tools have no standard integration for what you need."
+    },
+    {
+      "original": "CAPABILITIES",
+      "text": "CAPABILITIES"
+    },
+    {
+      "original": "What our custom AI integration",
+      "text": "What our custom AI integration"
+    },
+    {
+      "original": "services include.",
+      "text": "services include."
+    },
+    {
+      "original": "Tailored AI solutions designed around your applications, data and operational requirements.",
+      "text": "Tailored AI solutions designed around your applications, data and operational requirements."
+    },
+    {
+      "original": "API Integrations",
+      "text": "API Integrations"
+    },
+    {
+      "original": "Connect applications through their APIs to move data and trigger actions automatically.",
+      "text": "Connect applications through their APIs to move data and trigger actions automatically."
+    },
+    {
+      "original": "Custom AI Assistants",
+      "text": "Custom AI Assistants"
+    },
+    {
+      "original": "Internal assistants that answer questions using your own documents and approved knowledge.",
+      "text": "Internal assistants that answer questions using your own documents and approved knowledge."
+    },
+    {
+      "original": "Webhooks and Event Workflows",
+      "text": "Webhooks and Event Workflows"
+    },
+    {
+      "original": "Respond the moment something happens — a new order, a form submission or a status change.",
+      "text": "Respond the moment something happens — a new order, a form submission or a status change."
+    },
+    {
+      "original": "AI Model Integration",
+      "text": "AI Model Integration"
+    },
+    {
+      "original": "Add models such as Claude or OpenAI's to your tools for classifying, summarizing and drafting.",
+      "text": "Add models such as Claude or OpenAI's to your tools for classifying, summarizing and drafting."
+    },
+    {
+      "original": "Document and Knowledge Search",
+      "text": "Document and Knowledge Search"
+    },
+    {
+      "original": "Make policies, manuals and past work searchable in plain language.",
+      "text": "Make policies, manuals and past work searchable in plain language."
+    },
+    {
+      "original": "Monitoring and Documentation",
+      "text": "Monitoring and Documentation"
+    },
+    {
+      "original": "Logging, error alerts and clear documentation, so the system stays maintainable.",
+      "text": "Logging, error alerts and clear documentation, so the system stays maintainable."
+    },
+    {
+      "original": "OUR APPROACH",
+      "text": "OUR APPROACH"
+    },
+    {
+      "original": "How we build custom integrations,",
+      "text": "How we build custom integrations,"
+    },
+    {
+      "original": "step by step.",
+      "text": "step by step."
+    },
+    {
+      "original": "STEP 01",
+      "text": "STEP 01"
+    },
+    {
+      "original": "Requirements and Systems Review",
+      "text": "Requirements and Systems Review"
+    },
+    {
+      "original": "We document your requirements, the systems involved and how data needs to move.",
+      "text": "We document your requirements, the systems involved and how data needs to move."
+    },
+    {
+      "original": "STEP 02",
+      "text": "STEP 02"
+    },
+    {
+      "original": "Solution Architecture",
+      "text": "Solution Architecture"
+    },
+    {
+      "original": "We design the integration, choose the AI models and define security and approval points.",
+      "text": "We design the integration, choose the AI models and define security and approval points."
+    },
+    {
+      "original": "STEP 03",
+      "text": "STEP 03"
+    },
+    {
+      "original": "Build and Test",
+      "text": "Build and Test"
+    },
+    {
+      "original": "We develop the integration and test it with realistic data, edge cases and failure scenarios.",
+      "text": "We develop the integration and test it with realistic data, edge cases and failure scenarios."
+    },
+    {
+      "original": "STEP 04",
+      "text": "STEP 04"
+    },
+    {
+      "original": "Handover and Support",
+      "text": "Handover and Support"
+    },
+    {
+      "original": "You receive documentation and, where agreed, ongoing monitoring and improvements.",
+      "text": "You receive documentation and, where agreed, ongoing monitoring and improvements."
+    },
+    {
+      "original": "Every Nexora project follows the same four phases.",
+      "text": "Every Nexora project follows the same four phases."
+    },
+    {
+      "original": "See how we work in detail",
+      "text": "See how we work in detail"
+    },
+    {
+      "original": "WHAT YOU CAN EXPECT",
+      "text": "WHAT YOU CAN EXPECT"
+    },
+    {
+      "original": "What changes when your systems",
+      "text": "What changes when your systems"
+    },
+    {
+      "original": "work together.",
+      "text": "work together."
+    },
+    {
+      "original": "Connected Systems",
+      "text": "Connected Systems"
+    },
+    {
+      "original": "Information flows between your applications without manual transfer.",
+      "text": "Information flows between your applications without manual transfer."
+    },
+    {
+      "original": "Processes That Fit",
+      "text": "Processes That Fit"
+    },
+    {
+      "original": "Automation shaped around how your business actually works.",
+      "text": "Automation shaped around how your business actually works."
+    },
+    {
+      "original": "Knowledge on Tap",
+      "text": "Knowledge on Tap"
+    },
+    {
+      "original": "Your team finds answers faster in your own documents and data.",
+      "text": "Your team finds answers faster in your own documents and data."
+    },
+    {
+      "original": "Room to Grow",
+      "text": "Room to Grow"
+    },
+    {
+      "original": "A documented foundation you can extend as your needs change.",
+      "text": "A documented foundation you can extend as your needs change."
+    },
+    {
+      "original": "Results vary. Actual outcomes depend on your business, workflow complexity, implementation quality and existing systems.",
+      "text": "Results vary. Actual outcomes depend on your business, workflow complexity, implementation quality and existing systems."
+    },
+    {
+      "original": "IN SHORT",
+      "text": "IN SHORT"
+    },
+    {
+      "original": "What are AI integration services?",
+      "text": "What are AI integration services?"
+    },
+    {
+      "original": "AI integration services connect an AI model — such as Claude or OpenAI's models — to your own applications, data and processes through APIs and webhooks, so AI can work inside the tools your team already uses.",
+      "text": "AI integration services connect an AI model — such as Claude or OpenAI's models — to your own applications, data and processes through APIs and webhooks, so AI can work inside the tools your team already uses."
+    },
+    {
+      "original": "Implementing AI in a business often means more than signing up for a new app, which is where an AI integration company helps. Custom integrations make AI useful in context: classifying incoming requests, summarizing documents, drafting replies or answering staff questions from internal knowledge. Good integrations use limited permissions, clear logging, human approval for important actions and proper documentation, so they stay reliable and maintainable.",
+      "text": "Implementing AI in a business often means more than signing up for a new app, which is where an AI integration company helps. Custom integrations make AI useful in context: classifying incoming requests, summarizing documents, drafting replies or answering staff questions from internal knowledge. Good integrations use limited permissions, clear logging, human approval for important actions and proper documentation, so they stay reliable and maintainable."
+    },
+    {
+      "original": "Custom work usually starts with",
+      "text": "Custom work usually starts with"
+    },
+    {
+      "original": "AI consulting",
+      "text": "AI consulting"
+    },
+    {
+      "original": "to confirm it's the right approach, and often extends",
+      "text": "to confirm it's the right approach, and often extends"
+    },
+    {
+      "original": "business process automation",
+      "text": "business process automation"
+    },
+    {
+      "original": "or",
+      "text": "or"
+    },
+    {
+      "original": "AI chatbots",
+      "text": "AI chatbots"
+    },
+    {
+      "original": "beyond what standard tools can do.",
+      "text": "beyond what standard tools can do."
+    },
+    {
+      "original": "FAQ",
+      "text": "FAQ"
+    },
+    {
+      "original": "AI integration questions,",
+      "text": "AI integration questions,"
+    },
+    {
+      "original": "answered.",
+      "text": "answered."
+    },
+    {
+      "original": "Something else on your mind?",
+      "text": "Something else on your mind?"
+    },
+    {
+      "original": "Ask us directly",
+      "text": "Ask us directly"
+    },
+    {
+      "original": "RELATED SERVICES",
+      "text": "RELATED SERVICES"
+    },
+    {
+      "original": "Works even better",
+      "text": "Works even better"
+    },
+    {
+      "original": "together.",
+      "text": "together."
+    },
+    {
+      "original": "View all AI services",
+      "text": "View all AI services"
+    },
+    {
+      "original": "STRATEGY",
+      "text": "STRATEGY"
+    },
+    {
+      "original": "AI Consulting",
+      "text": "AI Consulting"
+    },
+    {
+      "original": "Implementation",
+      "text": "Implementation"
+    },
+    {
+      "original": "Find the right AI opportunities, plan the rollout and put it into practice.",
+      "text": "Find the right AI opportunities, plan the rollout and put it into practice."
+    },
+    {
+      "original": "Explore",
+      "text": "Explore"
+    },
+    {
+      "original": "OPERATIONS",
+      "text": "OPERATIONS"
+    },
+    {
+      "original": "AI Business Automation",
+      "text": "AI Business Automation"
+    },
+    {
+      "original": "Automate repetitive tasks, connect your tools and build workflows that cut manual work.",
+      "text": "Automate repetitive tasks, connect your tools and build workflows that cut manual work."
+    },
+    {
+      "original": "CUSTOMER ENGAGEMENT",
+      "text": "CUSTOMER ENGAGEMENT"
+    },
+    {
+      "original": "AI Chatbots",
+      "text": "AI Chatbots"
+    },
+    {
+      "original": "Support",
+      "text": "Support"
+    },
+    {
+      "original": "Customer assistants that answer questions, capture enquiries and qualify leads.",
+      "text": "Customer assistants that answer questions, capture enquiries and qualify leads."
+    },
+    {
+      "original": "BUILT AROUND YOU",
+      "text": "BUILT AROUND YOU"
+    },
+    {
+      "original": "Need AI that fits",
+      "text": "Need AI that fits"
+    },
+    {
+      "original": "the way you work?",
+      "text": "the way you work?"
+    },
+    {
+      "original": "Tell us about your systems, your processes and what you'd like AI to do. We'll explore whether a custom integration is the right fit — or whether a simpler option will do.",
+      "text": "Tell us about your systems, your processes and what you'd like AI to do. We'll explore whether a custom integration is the right fit — or whether a simpler option will do."
+    },
+    {
+      "original": "Explore Industry Solutions",
+      "text": "Explore Industry Solutions"
+    }
+  ]
+}
