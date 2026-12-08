@@ -1,0 +1,168 @@
+media:
+  input: content/media
+  output: /media
+
+content:
+  - name: blog
+    label: Blog posts
+    type: collection
+    path: content/blog
+    filename: "{fields.title}.md"
+    create:
+      label: New blog post
+    view:
+      primary: title
+      fields: [title, date, category, draft]
+      sort: date
+      order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Publish date
+        type: date
+        required: true
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values: [Claude, AI Automation, AI for Business, Tools & Workflows]
+      - name: excerpt
+        label: Short summary
+        description: One or two sentences shown on the blog page and under the headline.
+        type: text
+        required: true
+      - name: seo_description
+        label: Google description
+        description: What Google shows under your link. Aim for 140 to 155 characters. Leave empty to use the short summary.
+        type: text
+      - name: cover_label
+        label: Cover word
+        description: A short word or two shown large on the post's cover, for example "Claude" or "n8n".
+        type: string
+      - name: featured
+        label: Feature this post at the top of the blog page
+        type: boolean
+        default: false
+      - name: draft
+        label: Draft (hidden from the website)
+        description: Switch this off when the post is ready to go live.
+        type: boolean
+        default: true
+      - name: body
+        label: Article
+        type: rich-text
+
+  - name: page_text
+    label: Page text
+    type: collection
+    path: content/pages
+    format: json
+    operations: false
+    view:
+      primary: page
+      fields: [page]
+      sort: order
+      order: asc
+    fields:
+      - name: page
+        label: Page
+        type: string
+        readonly: true
+      - name: order
+        type: number
+        hidden: true
+      - name: texts
+        label: Text on this page
+        description: Each item is one piece of text, in the order it appears on the page. Change only the "Text on the website" box. The "Original wording" box is how the item is matched, so leave it as it is.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{text}"
+        fields:
+          - name: text
+            label: Text on the website
+            type: text
+          - name: original
+            label: Original wording (do not change)
+            type: text
+            readonly: true
+
+  - name: faqs
+    label: FAQs
+    type: collection
+    path: content/faqs
+    format: json
+    operations: false
+    view:
+      primary: page
+      fields: [page]
+      sort: order
+      order: asc
+    fields:
+      - name: page
+        label: Page
+        type: string
+        readonly: true
+      - name: order
+        type: number
+        hidden: true
+      - name: key
+        type: string
+        hidden: true
+      - name: faqs
+        label: Questions and answers
+        description: The first question opens automatically. Questions should end with a question mark so Google can read them as FAQs.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {question}"
+        fields:
+          - name: question
+            label: Question
+            type: string
+            required: true
+          - name: answer
+            label: Answer
+            type: text
+            required: true
+          - name: link_label
+            label: Optional link text
+            type: string
+          - name: link_url
+            label: Optional link address
+            description: For a page on this website use a path like /contact/
+            type: string
+
+  - name: settings
+    label: Site settings
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - name: contact_email
+        label: Contact email shown on the website
+        type: string
+        required: true
+      - name: booking_link
+        label: Booking calendar link
+        description: Your Cal.com or Calendly link for the 30-minute discovery call. It appears on the Contact page under "Pick a Time". Leave empty to hide the calendar.
+        type: string
+      - name: show_announcement
+        label: Show the announcement bar at the top of the homepage
+        type: boolean
+      - name: author_name
+        label: Blog author name
+        type: string
+      - name: author_role
+        label: Blog author role
+        type: string
+      - name: author_bio
+        label: Blog author bio
+        description: One or two sentences shown at the end of every blog post. Leave empty to hide it.
+        type: text
