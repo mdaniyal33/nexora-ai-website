@@ -13,8 +13,10 @@ content:
     view:
       primary: title
       fields: [title, date, category, draft]
-      sort: date
-      order: desc
+      sort: [date]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: Title
@@ -65,8 +67,10 @@ content:
     view:
       primary: page
       fields: [page]
-      sort: order
-      order: asc
+      sort: [order]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: page
         label: Page
@@ -101,8 +105,10 @@ content:
     view:
       primary: page
       fields: [page]
-      sort: order
-      order: asc
+      sort: [order]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: page
         label: Page
