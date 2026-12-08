@@ -1,0 +1,43 @@
+{
+  "page": "Service – AI Business Automation",
+  "order": 4,
+  "key": "ServiceDetail:automation",
+  "faqs": [
+    {
+      "question": "What is the difference between business process automation and AI automation?",
+      "answer": "Business process automation follows fixed rules: when a form is submitted, create a CRM contact and send a confirmation. AI automation adds the ability to handle unstructured information, such as reading an email, pulling details from an invoice or deciding which team an inquiry belongs to. Most effective workflows combine both: rules run the predictable steps, AI handles the reading and sorting, and anything the AI is unsure about is flagged for a person to review.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What business processes can be automated with AI?",
+      "answer": "The best candidates are tasks that happen often, follow a recognizable pattern and start from digital information. In sales, that includes lead capture, routing and follow-up. In operations, it covers data entry between apps, internal requests, approvals and onboarding checklists. In admin and finance, it means extracting details from documents, invoices and forms. Scheduled reports and team notifications can run automatically across every department.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Can AI automation work with my existing business software?",
+      "answer": "In most cases, yes. Workflow automation platforms such as n8n, Make and Zapier offer ready-made connectors for widely used CRMs, email platforms, spreadsheets, accounting software and project tools, and many other apps can connect through APIs or webhooks. We check every tool during the workflow assessment. If a system has no integration option, we explain the alternatives, such as file imports, email parsing or a custom integration.",
+      "link_label": "Custom AI integrations",
+      "link_url": "/services/ai-integration-services/"
+    },
+    {
+      "question": "How much do AI automation services cost?",
+      "answer": "AI automation costs fall into two parts: a one-time build and ongoing running costs. The build is priced from your workflow blueprint, based on the number of workflows, steps, integrations and AI tasks involved. Running costs include your automation platform subscription and AI usage fees, which grow with volume and are paid directly to those providers. We estimate both before any build work begins, so you can see the full cost of the automation.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    },
+    {
+      "question": "How long does an automation project take?",
+      "answer": "An automation project moves through four stages: workflow assessment, automation blueprint, build and test, then monitor and improve after launch. The time to launch depends on the number of steps and connected apps, how quickly account access is provided and how many real-world examples are needed for testing, including unusual cases and errors. A single workflow is usually the fastest project. You receive a written timeline with the blueprint, before any build work starts.",
+      "link_label": "See how we work",
+      "link_url": "/how-we-work/"
+    },
+    {
+      "question": "How do you handle business data and privacy?",
+      "answer": "Every workflow is designed to move as little data as possible. Each connection gets only the permissions it needs, credentials are stored in the automation platform rather than in shared documents, and only the information a task requires is sent to an AI model. We choose AI providers whose data-use terms fit your needs, keep logs of what each workflow does and add human approval before sensitive actions. Your accounts and data remain yours.",
+      "link_label": "Read our Privacy Policy",
+      "link_url": "/privacy-policy/"
+    }
+  ]
+}

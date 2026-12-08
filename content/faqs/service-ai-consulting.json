@@ -1,0 +1,43 @@
+{
+  "page": "Service – AI Consulting",
+  "order": 3,
+  "key": "ServiceDetail:consulting",
+  "faqs": [
+    {
+      "question": "What do AI consulting services include?",
+      "answer": "AI consulting services help a business decide where AI is worth using and how to adopt it safely. Our AI consulting covers an opportunity assessment of your current processes, a prioritized AI roadmap, tool and vendor recommendations, generative AI guidance, implementation planning and practical training for your team. The goal is a clear, realistic plan built around your business rather than a list of tools to try.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Is AI consulting worth it for a small business?",
+      "answer": "AI consulting is worth it for a small business when there is repetitive work to reduce, customer communication to improve or uncertainty about which AI tools to trust. A focused review helps you avoid paying for software that doesn't fit and points you toward the few changes most likely to save time. If AI isn't a good fit for your business yet, we'll tell you that directly.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What is generative AI consulting?",
+      "answer": "Generative AI consulting focuses on tools that create text, images, summaries or answers, such as Claude and ChatGPT. It covers where these tools can genuinely help your business, how to set them up with the right guidelines and prompts, what information should never be shared with them and where human review must stay in place. The result is responsible, practical use of generative AI across your team.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How do you help us choose the right AI tools?",
+      "answer": "We recommend AI tools based on fit, not trends. Each option is compared on how well it handles the task, how it connects to the software you already use, its ongoing cost and how it treats your business data. We explain the trade-offs in plain language, and when a tool you already pay for can do the job, we recommend using it before adding anything new.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What do we receive at the end of an AI consulting engagement?",
+      "answer": "At the end of an AI consulting engagement, you receive a prioritized AI roadmap that ranks opportunities by value, effort and risk, along with tool recommendations and a clearly scoped first project. The roadmap explains what to do now, what to plan for later and what isn't worth pursuing yet. If you choose to move ahead, the same plan becomes the brief for implementation.",
+      "link_label": "See how we work",
+      "link_url": "/how-we-work/"
+    },
+    {
+      "question": "How much do AI consulting services cost?",
+      "answer": "The cost of AI consulting services depends on how many processes and teams are reviewed, the depth of the analysis and whether implementation is included. A focused review of one area is a smaller engagement than a business-wide AI roadmap. You receive a written scope and price before any work begins, so you know exactly what the consulting engagement covers and what it will deliver.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}

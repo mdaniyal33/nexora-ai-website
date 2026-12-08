@@ -1,0 +1,43 @@
+{
+  "page": "Contact",
+  "order": 16,
+  "key": "Contact",
+  "faqs": [
+    {
+      "question": "How do I hire an AI consultant for my small business?",
+      "answer": "Start with a short conversation, not a contract. A good AI consultant should first understand how your business runs, then recommend a focused starting point with a clear scope and price before you commit to anything. To work with Nexora Studios, send a message or pick a time on this page and tell us a little about your business.",
+      "link_label": "Explore AI consulting services",
+      "link_url": "/services/ai-consulting/"
+    },
+    {
+      "question": "Is the AI discovery call free?",
+      "answer": "Yes. The AI discovery call is free. It is a conversation about your business, not a sales presentation, and you are under no obligation to buy anything afterward.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What happens during the AI discovery call?",
+      "answer": "We talk by video about how your business runs today, the tools you use and where time is being lost. We then share initial ideas for where AI and automation could help, and where they probably will not. You leave with a suggested next step, such as a small automation project, a deeper assessment or a written proposal.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What should I prepare before the discovery call?",
+      "answer": "Nothing formal is required. It helps to note the tasks your team repeats most often, the software you use day to day and one or two goals for the coming months. If you have taken our AI Readiness Assessment, bring your results.",
+      "link_label": "Take the AI Readiness Assessment",
+      "link_url": "/ai-readiness-assessment/"
+    },
+    {
+      "question": "Am I required to commit to a project after the call?",
+      "answer": "No. The discovery call carries no obligation. If there is a good fit, we send a written proposal with the scope, price and timeline, and work only begins if you approve it. If AI is not the right fit for your business yet, we will tell you.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Do you work with businesses outside the United States?",
+      "answer": "Yes. Nexora Studios works remotely with businesses in the United States, the United Kingdom and other international markets. All calls take place online, and we agree on meeting times that suit your time zone.",
+      "link_label": "",
+      "link_url": ""
+    }
+  ]
+}

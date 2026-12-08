@@ -1,0 +1,43 @@
+{
+  "page": "Service – AI Chatbots",
+  "order": 5,
+  "key": "ServiceDetail:chatbots",
+  "faqs": [
+    {
+      "question": "What can an AI chatbot do for my business?",
+      "answer": "An AI chatbot for business answers customer questions from your approved information, captures and qualifies new leads, helps visitors book appointments and passes conversations to your team when a person is needed. On a business website, it responds immediately at any hour. It can also send lead details and conversation summaries to your CRM or inbox, so your team has the full context before following up.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How is an AI chatbot different from a rule-based chatbot?",
+      "answer": "A rule-based chatbot follows fixed menus and keywords, so it struggles when customers phrase questions in their own words. An AI-powered chatbot understands everyday language and can answer questions it wasn't scripted for, while still being limited to the information you approve. Many effective chatbots use both: AI for understanding questions and fixed steps for actions like booking an appointment or collecting contact details.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How do you keep chatbot answers accurate?",
+      "answer": "Chatbot answers stay accurate when the assistant is limited to approved content. We build it from your website, service details and policies, test it with real customer questions before launch and review conversations after it goes live. When the chatbot doesn't have a reliable answer, it is designed to say so rather than guess. Updating your content keeps its answers current as your business changes.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Will customers know they're talking to AI, and can they reach a person?",
+      "answer": "Yes to both. We recommend clearly labeling the assistant as AI so customers know what they're using. Every chatbot includes a human handoff: when a question is complex, sensitive or outside the approved content, or when a customer simply asks for a person, the conversation is passed to your team with the details already collected, so customers don't have to repeat themselves.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How is customer conversation data handled?",
+      "answer": "Customer conversations are handled with the same care as any other customer record. We agree where conversation data is stored and for how long, limit who on your team can access it and explain how information moves between the chatbot, your CRM and other connected tools. We also design the chatbot to avoid collecting sensitive details it doesn't need, such as payment or medical information.",
+      "link_label": "Read our Privacy Policy",
+      "link_url": "/privacy-policy/"
+    },
+    {
+      "question": "How much does an AI chatbot for business cost?",
+      "answer": "The cost of an AI chatbot for business depends on the amount of content it needs to learn, the number of conversation flows, the integrations involved and the support you need. There is a one-time setup, plus ongoing platform and AI usage costs that grow with conversation volume. Many businesses start with a simple FAQ assistant, then add lead capture or booking later.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}

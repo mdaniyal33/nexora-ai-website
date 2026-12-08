@@ -1,0 +1,43 @@
+{
+  "page": "Service – AI Marketing Automation",
+  "order": 6,
+  "key": "ServiceDetail:marketing",
+  "faqs": [
+    {
+      "question": "How does AI marketing automation help a small business?",
+      "answer": "AI marketing automation helps a small business stay consistent without adding staff. It speeds up repetitive marketing work such as drafting and repurposing content, scheduling social media posts, sending follow-up emails, routing new leads and compiling campaign reports. AI handles the first drafts and routine steps, while your team keeps control of strategy, offers and final approval before anything is published or sent.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Will AI-written content sound like my brand?",
+      "answer": "AI-written content sounds like your brand when it is guided properly. We create brand voice guidelines and prompts based on your existing content, preferred wording and topics to avoid. Every draft is then reviewed and edited by a person before it goes out. Over time, feedback on what works is added to the guidelines, so the drafts need less editing.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Can marketing automation follow up with leads automatically?",
+      "answer": "Yes. Marketing automation can follow up with new leads automatically using sequences you approve, triggered by actions such as filling in a form, downloading a guide or attending an event. Messages are personalized with the details the lead provided, and the sequence stops when someone replies or books a call, so they aren't contacted unnecessarily. Your team sees each lead's activity in one place.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Is AI-assisted content bad for SEO?",
+      "answer": "AI-assisted content isn't bad for SEO by itself. Search engines focus on whether content is helpful, accurate and original, not on how the first draft was created. Problems arise when AI content is published without editing, fact-checking or real expertise. That is why we use AI as a drafting tool, with human editing, fact-checking and your input before anything is published.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Can AI marketing automation work with our existing marketing tools?",
+      "answer": "In most cases, yes. Widely used email marketing platforms, social media schedulers and CRMs offer integrations or APIs that automation workflows can connect to. During the marketing review, we check each tool you use, confirm what can be automated and recommend changes only when there is a clear reason, such as a tool that can't connect to the rest of your marketing system.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How much does AI marketing automation cost?",
+      "answer": "The cost of AI marketing automation depends on the number of channels, workflows and content types involved, plus any ongoing support. Setup is scoped and priced before work begins, and running costs, such as marketing platform subscriptions and AI usage fees, are explained upfront. Starting with one channel or one lead follow-up sequence keeps the first project focused and easy to measure.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}

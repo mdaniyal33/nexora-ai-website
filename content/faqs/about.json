@@ -1,0 +1,31 @@
+{
+  "page": "About",
+  "order": 12,
+  "key": "About",
+  "faqs": [
+    {
+      "question": "What does Nexora Studios do?",
+      "answer": "Nexora Studios is an AI automation agency for small and medium-sized businesses. We help companies find where AI and automation are worth using, then design, build and improve practical systems: automated workflows, AI chatbots for customer support, marketing automation, AI-assisted creative, business intelligence dashboards and custom AI integrations, all connected to the tools the business already uses.",
+      "link_label": "Explore our AI automation services",
+      "link_url": "/services/"
+    },
+    {
+      "question": "Who does Nexora Studios work with?",
+      "answer": "Nexora Studios works with small and medium-sized businesses, primarily in the United States, as well as the United Kingdom and other international markets. Typical clients include professional and local service providers, e-commerce stores, agencies, clinics and consultants who want to save time on repetitive work without hiring an in-house technical team. We work with clients remotely.",
+      "link_label": "Explore AI solutions by industry",
+      "link_url": "/solutions/"
+    },
+    {
+      "question": "How is Nexora Studios different from an AI software tool?",
+      "answer": "An AI software tool is a product you set up and manage yourself. Nexora Studios is a service partner: we start with your business processes, choose and connect the tools that fit, configure and test the system, show your team how it works and keep improving it after launch. Important decisions stay with your people, with AI handling the repetitive steps around them.",
+      "link_label": "See how we work",
+      "link_url": "/how-we-work/"
+    },
+    {
+      "question": "How do I start working with Nexora Studios?",
+      "answer": "Start by booking a free AI discovery call. We talk through how your business runs and where time is being lost, then review the processes involved and recommend a clear first step with an agreed scope and price. Work begins only after you approve that plan, so you know what will be built before anything starts.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}

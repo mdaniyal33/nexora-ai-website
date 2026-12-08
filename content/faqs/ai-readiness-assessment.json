@@ -1,0 +1,37 @@
+{
+  "page": "AI Readiness Assessment",
+  "order": 14,
+  "key": "Assessment",
+  "faqs": [
+    {
+      "question": "What is an AI readiness assessment?",
+      "answer": "An AI readiness assessment is a short review of where a business stands with AI today and where it could benefit most. This free online version asks six questions about your business, challenges, team, current AI use, goals and timing, then suggests a preliminary readiness stage and the Nexora Studios services most relevant to you. For a deeper review of your workflows, tools and data, explore our AI consulting service.",
+      "link_label": "Explore AI consulting services",
+      "link_url": "/services/ai-consulting/"
+    },
+    {
+      "question": "Is the Nexora Studios AI readiness assessment free?",
+      "answer": "Yes. The assessment is completely free, takes about two minutes and does not require sign-up or contact details. Your results appear immediately on this page. If you would like to discuss them, you can book a discovery call, but there is no obligation to do so.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Is this assessment a full technical audit?",
+      "answer": "No. The assessment uses simple, rule-based matching of your six answers to suggest a preliminary starting point. It does not review your actual systems, data or processes. A full review happens in the Discover phase of our process, where we look at how your business really works before recommending anything.",
+      "link_label": "See how we work",
+      "link_url": "/how-we-work/"
+    },
+    {
+      "question": "Do I need to share sensitive business information?",
+      "answer": "No. Every question is multiple choice, and none ask for personal, financial or login details. Your answers are used in your browser to show your results and are not sent to or stored by Nexora Studios. Refreshing or leaving the page clears them.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What should I do with my assessment results?",
+      "answer": "Use them as a starting point. Read about the recommended service, work through the practical next steps and share the results with your team. When you are ready, book a discovery call and we will review your situation in more detail and recommend a clearly scoped first project.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}

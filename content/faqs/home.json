@@ -1,0 +1,43 @@
+{
+  "page": "Home",
+  "order": 1,
+  "key": "Main",
+  "faqs": [
+    {
+      "question": "What does an AI automation agency do?",
+      "answer": "An AI automation agency designs, builds and maintains systems that take repetitive work off your team. At Nexora Studios, that means connecting the apps you already use with automation platforms such as n8n, Make or Zapier, and adding AI models like Claude or OpenAI’s models where a task needs judgment, such as sorting customer inquiries, drafting replies, following up with leads or summarizing reports.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How much do AI automation services cost for a small business?",
+      "answer": "The cost of AI automation for a small business depends on scope: how many workflows you need, how many apps must connect and whether ongoing support is included. A single workflow is a smaller project than a connected, multi-system setup. After a free discovery call, you receive a written scope and price before any work begins, along with any third-party software or AI usage fees you would pay separately.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What business processes can be automated with AI?",
+      "answer": "Most repetitive, rules-based tasks can be automated, and AI extends automation to work that involves reading or writing. Common examples for small businesses include lead capture and follow-up, answering customer questions, appointment booking, data entry between apps, invoice and document processing, social media scheduling and weekly performance reports. Tasks that need careful judgment can include a human approval step.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Can AI automation work with my existing business tools?",
+      "answer": "Yes, in most cases. Popular CRMs, email platforms, spreadsheets, accounting software, booking tools and e-commerce platforms can connect through built-in integrations, APIs or webhooks. We confirm compatibility during discovery, before anything is built. If a tool can’t connect directly, we explain the alternatives, such as a custom AI integration, so you can decide what makes sense for your business.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How long does AI implementation take?",
+      "answer": "AI implementation time depends on the number of workflows, the tools involved and how quickly access and feedback are provided. A single workflow is usually the quickest project; connecting several systems takes longer because each part is built, tested and reviewed with your team. You receive a written timeline after the discovery call, and larger projects can be delivered in phases so the first workflow goes live before the full project is finished.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Is my business data secure when using AI automation?",
+      "answer": "Security is part of how every system is designed. Each automation gets only the access it needs, login credentials are kept out of shared documents, important actions can require human approval, and we explain exactly which tools and AI providers will handle your data. No system is completely risk-free, so we also recommend keeping highly sensitive information out of AI tools unless it is genuinely needed. See our Privacy Policy for details.",
+      "link_label": "",
+      "link_url": ""
+    }
+  ]
+}

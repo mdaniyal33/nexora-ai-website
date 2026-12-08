@@ -1,0 +1,43 @@
+{
+  "page": "Service – AI Integration Services",
+  "order": 9,
+  "key": "ServiceDetail:custom",
+  "faqs": [
+    {
+      "question": "When do I need custom AI integration services instead of an off-the-shelf tool?",
+      "answer": "You need custom AI integration services when your tools don't connect natively, your process is specific to your business or AI needs to work with your own data inside the systems your team already uses. If an off-the-shelf tool or standard automation can do the job well, we'll recommend it, because it is usually quicker and cheaper. Custom work is reserved for genuine gaps.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Which AI models can you integrate into our business?",
+      "answer": "We integrate leading AI models, such as Claude and OpenAI's models, into business applications through their APIs. Each model is chosen for the specific task based on output quality, speed, cost and how your data must be handled. Integrations are designed so the model can be changed later if a better option becomes available, without rebuilding the whole system.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Can you build an AI assistant that uses our company documents?",
+      "answer": "Yes. A generative AI integration can let an assistant answer questions from your approved documents, such as policies, procedures, product information or internal guides. Access can be limited to the right people, and answers can reference the source document so they are easy to check. The assistant only works from the information you provide, and important decisions should still be confirmed by a person.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How do you keep AI integrations secure and reliable?",
+      "answer": "AI integrations are kept secure by giving each connection only the permissions it needs, storing credentials securely rather than in code or shared documents, logging what the integration does and requiring human approval before sensitive actions. Reliability comes from testing with real scenarios, handling errors so failures are visible rather than silent, and documenting how each part of the integration works.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What happens if an API or AI model changes?",
+      "answer": "APIs and AI models change over time, so every integration we build is documented and designed to make changes easier to manage. Monitoring helps identify problems such as failed requests or unexpected results quickly. Ongoing maintenance, including updates when a connected tool or model changes, can be included in your support plan, and anything covered is defined in your agreed scope.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How much do AI integration services cost?",
+      "answer": "The cost of AI integration services depends on the systems involved, the complexity of the logic, the amount of testing required and any hosting needs. Running costs, such as AI model usage fees, are separate and explained upfront. You receive a written scope and price before any work begins. A small proof of concept is a practical way to test an integration before investing further.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}

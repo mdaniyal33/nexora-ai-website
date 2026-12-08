@@ -1,0 +1,31 @@
+{
+  "page": "Solutions",
+  "order": 10,
+  "key": "Solutions",
+  "faqs": [
+    {
+      "question": "Can AI automation work for my industry?",
+      "answer": "In most cases, yes. AI automation works wherever a business repeats the same tasks, and nearly every industry does: answering customer inquiries, booking appointments, following up with leads, entering data and compiling reports. Home services, real estate, dental practices, e-commerce, agencies, consultants, restaurants and local businesses all share these patterns. A discovery call confirms which tasks in your business are genuinely worth automating.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    },
+    {
+      "question": "Are your AI solutions customized for my industry?",
+      "answer": "Yes. Every AI solution is built around your business, not copied from a template. The industry examples on this page show common starting points, but the final system is shaped by your own processes, customers, software and requirements. We design each workflow around the tools you already use and adjust the steps, messages and approval points to fit how your team actually works.",
+      "link_label": "See how we design each solution",
+      "link_url": "/how-we-work/"
+    },
+    {
+      "question": "Can AI automation be used in regulated industries?",
+      "answer": "Yes, with extra care. Businesses in healthcare, finance, legal and other regulated fields can use AI automation, but privacy, security and the rules that apply to them, such as HIPAA for patient information, must shape the design from the start. That means limiting what data AI tools can access, choosing providers whose terms fit your obligations, keeping human review on sensitive decisions and confirming requirements with your compliance advisor. Your business remains responsible for compliance.",
+      "link_label": "Read the dental practices example",
+      "link_url": "#dental-practices"
+    },
+    {
+      "question": "Which AI solution should my business start with?",
+      "answer": "Start with one high-volume, repetitive task that has a clear outcome and low risk if something needs correcting. For many small businesses, that is responding to new inquiries, following up with leads, booking appointments or producing a weekly report. A single focused workflow is quicker to launch, easier to measure and gives your team confidence before you expand into other areas of the business.",
+      "link_label": "Explore business process automation",
+      "link_url": "/services/ai-business-automation/"
+    }
+  ]
+}

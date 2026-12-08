@@ -1,0 +1,43 @@
+{
+  "page": "Service – AI Creative Studio",
+  "order": 7,
+  "key": "ServiceDetail:creative",
+  "faqs": [
+    {
+      "question": "What do AI content creation services include?",
+      "answer": "Our AI content creation services cover social media graphics, advertising creatives, product and promotional visuals, short-form video and motion content, repurposed content for different platforms and AI-assisted copywriting. Each asset is produced with AI tools, guided by your brand and reviewed by a person before delivery. The aim is a steady supply of on-brand content without the cost of producing every piece from scratch.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How do you keep AI-generated content on brand?",
+      "answer": "AI-generated content stays on brand when it starts from clear direction. We begin with your brand guidelines, colors, fonts and examples of content you like, then agree on a small sample set before producing more. Every asset is checked by a person for brand fit, accuracy and quality, and corrections are made by hand where AI tools fall short.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Is AI-generated content safe to use commercially?",
+      "answer": "AI-generated content can be used commercially when it is created responsibly. Usage rights depend on the tools used, so we work with tools whose terms allow commercial use and avoid imitating real people, existing brands or specific artists. A person reviews every asset before delivery. Because the rules around AI content are still evolving, we recommend reviewing important campaigns with your own advisors.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Can you create AI-generated ads for testing?",
+      "answer": "Yes. AI-generated ads are well suited to testing because several variations of an ad can be produced from one brief, with different headlines, visuals and formats for each platform. You can then compare how they perform in your own campaigns. Every ad is reviewed for brand fit and accuracy, and you remain responsible for checking claims and following each ad platform's policies.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How is an AI creative agency different from a traditional design agency?",
+      "answer": "An AI creative agency uses AI tools to explore ideas, generate variations and adapt designs to different formats faster than producing each piece manually. People still set the creative direction, select the best options, fix errors and review every asset. For small businesses, that combination makes regular, on-brand content easier to sustain, while complex brand identity work may still suit a traditional agency.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How much do AI content creation services cost?",
+      "answer": "The cost of AI content creation services depends on the formats, volume, turnaround time and number of revision rounds you need. You receive a written scope and price before any work begins, so it is clear what will be delivered. Starting with a small test batch is the easiest way to agree on style and quality before committing to regular content production.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}

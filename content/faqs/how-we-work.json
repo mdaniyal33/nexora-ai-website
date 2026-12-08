@@ -1,0 +1,37 @@
+{
+  "page": "How We Work",
+  "order": 11,
+  "key": "Process",
+  "faqs": [
+    {
+      "question": "How long does AI implementation take?",
+      "answer": "AI implementation time depends on scope: the number of workflows, how many tools need to connect and how quickly access and feedback are provided. A single, focused workflow is usually much quicker to deliver than a connected system across several tools. You receive a realistic, written timeline in the Design phase, before any build work begins, and larger projects can be delivered in stages.",
+      "link_label": "See what shapes the timeline",
+      "link_url": "#design"
+    },
+    {
+      "question": "Do I need technical knowledge to work with Nexora Studios?",
+      "answer": "No. You bring knowledge of your business and customers; Nexora Studios handles the technical work of designing, building, connecting and testing the system. We explain every step in plain language, show your team how the finished workflows run and make sure someone on your side knows how to review results and approve important actions.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What happens during the AI discovery call?",
+      "answer": "The AI discovery call is a conversation about how your business runs, where time is lost and what you want to improve. We ask about your current tools, repetitive tasks and goals, then share initial ideas for where AI and automation could help, along with an honest view of where they won’t. You decide afterward whether to move on to the Design phase.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    },
+    {
+      "question": "Will AI automation replace my employees?",
+      "answer": "That isn’t the goal of our approach. AI automation takes over repetitive, rules-based tasks such as data entry, routine replies and status updates, so your team can spend more time with customers and on work that needs human judgment. Every system we build keeps people in control of important decisions, with human review where the stakes are high.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "What happens after the AI solution is launched?",
+      "answer": "After launch, the Optimize phase begins: we review how the system performs with real data, fix issues that appear in everyday use and recommend refinements. What continues beyond the initial launch period, such as ongoing monitoring, updates and new improvements, is defined in your agreed project scope or support plan, so you know exactly what is included.",
+      "link_label": "See the Optimize phase",
+      "link_url": "#optimize"
+    }
+  ]
+}

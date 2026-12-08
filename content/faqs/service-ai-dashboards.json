@@ -1,0 +1,43 @@
+{
+  "page": "Service – AI Dashboards",
+  "order": 8,
+  "key": "ServiceDetail:dashboards",
+  "faqs": [
+    {
+      "question": "What is AI-powered analytics?",
+      "answer": "AI-powered analytics uses AI to help interpret business data, not just display it. On top of standard charts and reports, it can summarize trends in plain English, flag unusual changes and point out items that need attention, such as a drop in leads or overdue invoices. It is most useful when built on reliable data and clearly defined metrics, with people deciding what to act on.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Which data sources can a business intelligence dashboard connect to?",
+      "answer": "A business intelligence dashboard can usually connect to the tools a small business already uses, including CRMs, spreadsheets, accounting software, e-commerce platforms and marketing tools, through integrations, exports or APIs. During data mapping, we check each source, confirm what data can be pulled and how reliably, and use read-only access wherever possible, so the dashboard can view your data without changing it.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How often does dashboard data update?",
+      "answer": "Dashboard data updates as often as your data sources allow and your decisions require. Some sources support near real-time updates, while others refresh hourly or once a day. We agree on the right schedule for each metric during the metrics workshop. Automated reports can then be delivered on a set schedule, such as every Monday morning, without anyone compiling them by hand.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Are AI dashboard insights always accurate?",
+      "answer": "No, and they shouldn't be treated as final answers. AI summaries can misread incomplete or unusual data, so we design each insight to link back to the underlying numbers and test them against known results before launch. The most reliable approach is to use AI insights as prompts for review: they highlight what to look at, and people decide what it means.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "How is our business data kept secure in a dashboard?",
+      "answer": "Dashboard security starts with limiting access. We connect to data sources with read-only permissions wherever possible, restrict who can view each dashboard or report, explain where your data is stored and send only the summarized figures an AI insight needs to the AI model, rather than raw customer records. Your data sources and accounts remain under your control.",
+      "link_label": "Read our Privacy Policy",
+      "link_url": "/privacy-policy/"
+    },
+    {
+      "question": "How much does a business intelligence dashboard cost?",
+      "answer": "The cost of a business intelligence dashboard depends on the number of data sources, metrics, reports and users involved. There is a one-time build, plus any ongoing software fees for the dashboard platform, some of which charge per user, and AI usage costs for automated insights. You receive a scope and price first. Automating a single weekly report is a practical starting point.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}

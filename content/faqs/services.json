@@ -1,0 +1,43 @@
+{
+  "page": "Services",
+  "order": 2,
+  "key": "Services",
+  "faqs": [
+    {
+      "question": "What is the difference between AI consulting and AI automation services?",
+      "answer": "AI consulting decides what to build; AI automation services build it. Consulting reviews how your business runs, identifies where AI is worth using and turns that into a prioritized roadmap. Automation services then design, connect and test the actual systems, such as workflows, chatbots, marketing automation and dashboards. Many businesses start with consulting to avoid investing in the wrong tools, then move straight into implementation.",
+      "link_label": "Explore AI consulting services",
+      "link_url": "/services/ai-consulting/"
+    },
+    {
+      "question": "Do you provide AI implementation or only consulting?",
+      "answer": "Nexora Studios provides both AI consulting and implementation. After recommending what to build, we configure the tools, connect them to the software you already use, test each workflow with real scenarios and document how it runs. You can work with us for a consulting engagement only, for implementation of an agreed plan, or for both. Any support after launch is defined in your agreed scope.",
+      "link_label": "See how we work",
+      "link_url": "/how-we-work/"
+    },
+    {
+      "question": "How much do AI consulting and automation services cost?",
+      "answer": "The cost of AI consulting and automation services depends on scope: the number of workflows, how many tools need to connect, the complexity of the logic and whether ongoing support is included. Every project is quoted individually. You receive a written scope and price before any work begins, and third-party software or AI usage fees, which you pay directly to those providers, are explained upfront.",
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "question": "Can I combine multiple AI services?",
+      "answer": "Yes. The services are designed to work together as one connected system. For example, an AI chatbot can capture a new lead, an automation can add it to your CRM and send a follow-up, and a business dashboard can report how many leads converted. Most businesses add services one at a time, so each part is working well before the next is connected.",
+      "link_label": "View all AI services",
+      "link_url": "#our-services"
+    },
+    {
+      "question": "Can I start with a small AI automation project?",
+      "answer": "Yes, and it is often the best way to begin. A small pilot project automates one focused, repetitive task, such as replying to new inquiries or producing a weekly report. It is quicker to launch, easier to measure and keeps your investment manageable. Once the pilot is working, you can decide whether to expand the same approach to other parts of your business.",
+      "link_label": "Explore business process automation",
+      "link_url": "/services/ai-business-automation/"
+    },
+    {
+      "question": "Do you work with businesses in the United States?",
+      "answer": "Yes. Nexora Studios works remotely with small and medium-sized businesses in the United States, as well as the United Kingdom and other international markets. We don’t have a physical office in the U.S.; projects are delivered online through video calls, shared documents and regular progress updates, with meeting times agreed at the start. All of our services, from AI consulting to implementation, are available remotely.",
+      "link_label": "Book your AI discovery call",
+      "link_url": "/contact/"
+    }
+  ]
+}
