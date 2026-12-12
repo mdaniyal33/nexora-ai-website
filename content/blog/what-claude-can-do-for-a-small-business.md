@@ -5,8 +5,7 @@ category: Claude
 excerpt: A practical, no-hype guide to using Claude AI in a small business, covering where it saves real time, where it falls short, and how to start safely.
 seo_description: Claude AI for small business, explained plainly. Where it saves owners time, where it falls short, how your data is handled and how to start.
 cover_label: Claude
-featured: true
-draft: true
+updated: 2026-12-13
 ---
 
 Most small business owners don't need another article about how AI will change the world. They need to know whether a tool like Claude can take something off their plate this week. This guide gives you an honest answer, in plain language.
@@ -15,7 +14,7 @@ Most small business owners don't need another article about how AI will change t
 
 Claude is an AI assistant made by the company Anthropic. You type (or speak) a request in everyday language, and it writes, summarizes, analyzes and answers questions. You can use it on the web, on desktop and on your phone, and it can also work inside tools many businesses already use, such as Microsoft 365, Excel and Chrome.
 
-Think of it as a very fast assistant that is excellent at first drafts and reading large amounts of text, but that still needs you to check its work and make the decisions.
+Think of it as a very fast assistant that is excellent at first drafts and reading large amounts of text, but that still needs you to check its work and make the decisions. Claude is one of several kinds of AI tool a small business can use. For the wider picture, see our [guide to AI for small business](/blog/ai-for-small-business/).
 
 ## Seven practical ways a small business can use Claude AI
 
@@ -84,7 +83,7 @@ There are two very different ways a business can use Claude:
 1. **Using the Claude app.** Your team chats with Claude to draft, summarize and analyze. This is quick to start and needs no technical setup.
 2. **Building Claude into your workflows.** Claude runs behind the scenes, for example a website assistant that answers customer questions, or an automation that reads new enquiries, drafts a reply and logs the lead in your CRM for a person to approve.
 
-Most businesses should start with the first and move to the second once they know which tasks deserve automating. That second step is where [AI business automation](/services/ai-business-automation/), [custom AI integrations](/services/ai-integration-services/) and a [customer-facing AI chatbot](/services/ai-chatbots/) come in.
+Most businesses should start with the first and move to the second once they know which tasks deserve automating. That second step is where [AI business automation](/services/ai-business-automation/), [custom AI integrations](/services/ai-integration-services/) and a [customer-facing AI chatbot](/services/ai-chatbots/) come in. Two common examples are an [AI chatbot for your website](/blog/ai-chatbot-for-small-business/) and an [AI receptionist that answers your phone](/blog/ai-receptionist-for-small-business/).
 
 ## How to start in one week
 
