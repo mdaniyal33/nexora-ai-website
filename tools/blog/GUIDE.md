@@ -1,0 +1,80 @@
+# Nexora blog: writing and publishing guide (for the scheduled article task)
+
+Site: https://ai.nexorastudios.me/blog/ — audience: owners of small and medium US businesses (also UK),
+mostly non-technical. Nexora Studios is an AI automation agency. Goal: useful articles that earn search
+and AI-answer traffic and lead readers to a service page or a free discovery call.
+
+## The weekly rhythm (3 articles a week)
+
+| Day | Article type |
+|---|---|
+| Monday | Evergreen article from the backlog in PLAN.md |
+| Wednesday | Evergreen article from the backlog in PLAN.md |
+| Friday | "This Week in AI for Small Business" news roundup |
+
+## Publishing mode
+
+Read `publishing_mode` at the top of PLAN.md.
+- `review`: set `draft: true` in the front matter. The article is saved but NOT shown on the site until
+  Daniyal approves it (in Pages CMS he unticks Draft and saves).
+- `auto`: no draft field; the article goes live when pushed.
+If PLAN.md gives a date after which review ends, and today is after it, use `auto`.
+
+## Evergreen articles
+
+1. Take the first unused topic in the PLAN.md backlog. Check it does not target the same main keyword as a
+   published article (no two articles may compete for one keyword). If it does, skip to the next topic.
+2. Research before writing: official pages for any product, price, law or statistic, checked today.
+   Every number, price or factual claim needs a link to its source. If you cannot verify something, leave it out.
+3. Structure:
+   - Front matter: title, seo_title (under 60 characters; add it when the title is long), date (today),
+     category (one of: Claude, AI Automation, AI for Business, Tools & Workflows), excerpt (1–2 sentences),
+     seo_description (140–158 characters), cover_label (1–2 words), and draft: true in review mode.
+   - Open with `**The short answer:**` and 2–3 sentences that directly answer the search.
+   - Question-style `##` headings, at least one Markdown table where it helps, numbered steps for how-tos.
+   - `## Frequently asked questions` with 3–5 `###` questions (the site turns these into FAQ schema).
+   - End with `## Getting started`: link to the main guide (/blog/ai-for-small-business/), one service page and /contact/.
+   - 1,200–2,000 words. American English. Plain, friendly, practical; no hype.
+4. Links: the main guide, 1–2 related published articles, one service page. Then add a link TO the new
+   article from the most related existing article (one sentence, natural wording).
+5. First-hand experience where honest: Nexora runs its own AI receptionist (Ava, on Retell AI, about 12–13
+   cents a minute), a website assistant, Cal.com booking and automatic call alerts. Never invent clients,
+   results, testimonials or statistics.
+
+Service pages: /services/ai-business-automation/, /services/ai-chatbots/, /services/ai-marketing-automation/,
+/services/ai-creative-studio/, /services/ai-dashboards/, /services/ai-consulting/, /services/ai-integration-services/.
+Check the list against content/ and the live site before linking; only link to pages that exist.
+
+## Friday news roundup
+
+- Title: `This Week in AI for Small Business: <Month Day, Year>`; slug `ai-news-small-business-YYYY-MM-DD`;
+  category "AI for Business"; cover_label "AI news".
+- Find 4–6 developments from the past 7 days that matter to US small businesses: new features or prices from
+  major AI tools (Claude, ChatGPT, Gemini, Microsoft Copilot, Zapier, Make, n8n, HubSpot and similar), US
+  regulation or government guidance on AI, notable research or survey data about AI and small business.
+  Use original sources (company blogs, official announcements, government sites, reputable news outlets).
+- For each item: a `##` heading, 2–4 sentences in your own words saying what happened, then
+  "**What it means for your business:**" with one practical takeaway. Link the source. Never copy sentences
+  from articles; quote at most one short phrase per source.
+- Open with a 2–3 sentence summary of the week. End with FAQ (2–3 questions) and Getting started.
+- Images: a hero (labels = the week's topics) and, if a development has clear numbers, one stats or compare card.
+- If fewer than 3 relevant developments can be verified, write an evergreen article instead and say so in the report.
+
+## Images (required)
+
+Write a spec at tools/blog/specs/<slug>.json following SPEC.md (always a hero, an og share image, and 1–2
+diagrams or data cards), run the generator, look at every output image to check that nothing is cut off or
+overlapping, and paste the Markdown lines it prints into the article.
+
+## Checks before pushing
+
+- Build locally (see README.md in this folder) and confirm: the build succeeds, the article page renders,
+  all internal links return 200, images load, no text spills off the page at 390px wide.
+- The title is unique, the main keyword is new, every external link was opened today.
+- Then commit and push to `main`. The site deploys itself through GitHub Actions in about a minute.
+- Update PLAN.md: move the topic to Published (with date, slug, keyword and status: draft or live).
+
+## Reporting
+
+At the end, send Daniyal a short message: the title, the link (or "saved as a draft" with the approval steps),
+the main keyword, and anything that needs his attention. In review mode, also send a PDF preview of the article.
