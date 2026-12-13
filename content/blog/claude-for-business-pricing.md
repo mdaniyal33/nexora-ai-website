@@ -12,6 +12,8 @@ cover_label: Pricing
 
 Prices below were checked on December 13, 2026 on [Anthropic's Claude pricing page](https://claude.com/pricing). They exclude tax and can change, so confirm before you buy.
 
+![Overview of Claude plans for business: Free, Pro, Max, Ultra, Team and Enterprise](/media/blog/claude-for-business-pricing/hero.webp)
+
 ## Claude plans and prices at a glance
 
 | Plan | Price | Best for |
@@ -59,6 +61,8 @@ This is often the deciding factor for a business.
 Whichever plan you use, keep passwords, card numbers and highly sensitive customer details out of any AI tool. For what Claude can actually do day to day, see our guide to [Claude AI for small business](/blog/what-claude-can-do-for-a-small-business/).
 
 ## Which Claude plan should your business choose?
+
+![Example monthly Claude costs: $17 for one owner on Pro, $60 for three Team seats, $240 for a team of eight, $500 plus usage for 25 Enterprise seats](/media/blog/claude-for-business-pricing/example-costs.webp)
 
 | Your situation | Suggested plan | Approximate cost |
 |---|---|---|

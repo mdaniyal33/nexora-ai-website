@@ -12,6 +12,8 @@ cover_label: Comparison
 
 Prices in this guide were checked on December 13, 2026 from each company's own pricing page. They change often, so confirm before you buy.
 
+![Zapier, Make and n8n connecting a small business's website form, Google Sheets and email](/media/blog/zapier-vs-make-vs-n8n/hero.webp)
+
 ## Zapier vs Make vs n8n at a glance
 
 | | Zapier | Make | n8n |
@@ -35,6 +37,8 @@ This is the part most comparisons skip, and it decides what you actually pay.
 
 The result: Zapier gets more expensive as workflows get longer, Make sits in the middle, and n8n stays flat no matter how many steps you add.
 
+![Comparison of Zapier, Make and n8n free plans, entry prices and how each one counts usage](/media/blog/zapier-vs-make-vs-n8n/pricing-compare.webp "Entry pricing and how each tool counts usage, checked December 13, 2026.")
+
 ## A worked example: following up every new lead
 
 Imagine a simple lead follow-up workflow:
@@ -43,6 +47,8 @@ Imagine a simple lead follow-up workflow:
 2. Add the lead to a Google Sheet
 3. Send the lead a personal reply email
 4. Post a notification to your team chat
+
+![Lead follow-up workflow: website form enquiry, add to Google Sheet, reply email, team chat notification](/media/blog/zapier-vs-make-vs-n8n/lead-workflow.webp "The example workflow: Zapier counts 3 tasks per lead, Make about 4 credits, n8n 1 execution.")
 
 With 300 new leads a month, here is roughly what each tool would use:
 

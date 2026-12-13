@@ -12,11 +12,15 @@ cover_label: Chatbots
 
 Most people have used a bad chatbot that goes round in circles. This guide explains how to set one up so it helps customers instead of annoying them.
 
+![An AI website chatbot answering questions, capturing leads, qualifying, booking and handing off to a person](/media/blog/ai-chatbot-for-small-business/hero.webp)
+
 ## What is an AI chatbot?
 
 An AI chatbot is an assistant on your website or messaging channels that replies to typed questions in natural language. Older chatbots followed fixed scripts and buttons. Modern AI chatbots use a large language model, so they understand questions phrased in many different ways and can answer from your own content, such as your service pages, FAQs and policies.
 
 ## Five jobs an AI chatbot does well
+
+![Five jobs an AI chatbot does well: repeat questions, after-hours leads, qualifying, booking and signposting, plus hand-off to a person](/media/blog/ai-chatbot-for-small-business/five-jobs.webp)
 
 1. **Answering repeat questions.** Hours, service areas, what is included, how the process works and how to get started.
 2. **Capturing leads after hours.** Collecting a name, email and short description of what the visitor needs, so you can follow up in the morning.

@@ -11,6 +11,8 @@ cover_label: Voice AI
 
 We set up an AI receptionist for our own business line, so this guide is based on doing it, not just reading about it.
 
+![An AI receptionist handling an incoming call: greeting, answering questions, taking details, booking and emailing a summary](/media/blog/ai-receptionist-for-small-business/hero.webp)
+
 ## What is an AI receptionist?
 
 An AI receptionist is software that answers phone calls using speech recognition, a large language model and a natural-sounding synthetic voice. Unlike an old phone menu ("press 1 for sales"), callers simply speak, and the AI replies in real time.
@@ -37,11 +39,15 @@ To put that in perspective, here is what our setup would cost at different call 
 | 200 | 3 minutes | about $75 |
 | 500 | 3 minutes | about $188 |
 
+![Monthly AI receptionist usage cost at 50, 200 and 500 calls of 3 minutes each](/media/blog/ai-receptionist-for-small-business/cost-by-volume.webp "Approximate usage cost from our own setup; check current provider pricing before you commit.")
+
 These figures use 12.5 cents per minute and exclude any setup fees. Your costs will depend on the model, voice and features you choose, so check current pricing for whichever platform you use.
 
 ## What our AI receptionist does
 
 Our receptionist, Ava, answers our business line. Here is what we set her up to do, which is a good template for most service businesses:
+
+![AI receptionist call flow: disclose AI, answer from approved info, collect details, book a call or callback, email a summary](/media/blog/ai-receptionist-for-small-business/call-flow.webp)
 
 1. **Introduce herself honestly.** Her greeting says she is an AI assistant and that calls may be recorded.
 2. **Answer questions from approved information only.** She uses a short reference sheet about our services and process, and she never quotes prices.

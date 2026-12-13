@@ -10,6 +10,8 @@ updated: 2026-12-13
 
 Most small business owners don't need another article about how AI will change the world. They need to know whether a tool like Claude can take something off their plate this week. This guide gives you an honest answer, in plain language.
 
+![Claude AI helping a small business with customer replies, proposals, summaries, documents, spreadsheets and marketing](/media/blog/what-claude-can-do-for-a-small-business/hero.webp)
+
 ## What is Claude?
 
 Claude is an AI assistant made by the company Anthropic. You type (or speak) a request in everyday language, and it writes, summarizes, analyzes and answers questions. You can use it on the web, on desktop and on your phone, and it can also work inside tools many businesses already use, such as Microsoft 365, Excel and Chrome.
@@ -87,6 +89,8 @@ There are two very different ways a business can use Claude:
 Most businesses should start with the first and move to the second once they know which tasks deserve automating. That second step is where [AI business automation](/services/ai-business-automation/), [custom AI integrations](/services/ai-integration-services/) and a [customer-facing AI chatbot](/services/ai-chatbots/) come in. Two common examples are an [AI chatbot for your website](/blog/ai-chatbot-for-small-business/) and an [AI receptionist that answers your phone](/blog/ai-receptionist-for-small-business/).
 
 ## How to start in one week
+
+![One-week Claude trial: pick a task, document it, try it with Claude, measure time saved, keep a person in the loop](/media/blog/what-claude-can-do-for-a-small-business/start-in-one-week.webp)
 
 1. **Pick one repetitive task.** Choose something your team does every day that follows the same steps, such as replying to common enquiries.
 2. **Write down how you do it today.** Note the steps, the information needed and what a good result looks like.

@@ -13,6 +13,8 @@ featured: true
 
 This guide is for owners and managers, not engineers. It covers where AI actually helps, how to choose your first project, what it costs to run, and the mistakes we see most often.
 
+![AI connected to five areas of a small business: customer replies, lead follow-up, admin, marketing and reporting](/media/blog/ai-for-small-business/hero.webp)
+
 ## How many small businesses actually use AI?
 
 Fewer than the headlines suggest. The U.S. Census Bureau's Business Trends and Outlook Survey found that [between 17% and 20% of U.S. businesses used AI](https://www.census.gov/library/stories/2026/05/ai-use-businesses.html) in some business function between December 2025 and May 2026, with larger firms far more likely to use it than small ones.
@@ -73,6 +75,8 @@ There are usually three kinds of cost:
 To give you a real example from our own business: our AI phone receptionist runs on Retell AI, and its usage works out at roughly 12 to 13 cents per minute of call time, plus $2 a month for the phone number. A 3-minute call therefore costs well under 50 cents. Your figures will depend on the tools and settings you choose, so always check current pricing before you commit.
 
 ## How to roll out AI in 30 days
+
+![Four-week AI rollout plan: map one task, build a simple version, test with real examples, go live and measure](/media/blog/ai-for-small-business/rollout-30-days.webp "The same Discover, Design, Deploy and Optimize approach we use with clients.")
 
 1. **Week 1: Pick and map one task.** Write down every step as it happens today, including who does it and which apps are involved.
 2. **Week 2: Build a simple version.** Automate the main path only. Leave exceptions with a person for now.
