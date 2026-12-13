@@ -64,7 +64,7 @@ Being clear about the limits is what keeps AI useful instead of risky.
 This depends on which plan you use, so it is worth knowing before you start.
 
 - **Team and Enterprise plans** (Anthropic's business plans): Anthropic states that it does not use your conversations to train its models by default, and your organization controls its own data.
-- **Free, Pro and Max plans** (individual plans): you choose in your Privacy Settings whether your chats can be used to improve the models, and you can change that choice at any time.
+- **Free, Pro, Max and Ultra plans** (individual plans): you choose in your Privacy Settings whether your chats can be used to improve the models, and you can change that choice at any time.
 
 Whatever plan you use, follow one simple rule: never paste passwords, card numbers or highly sensitive customer details into any AI tool. Check [Anthropic's privacy information](https://privacy.claude.com/) for the full and current details.
 
@@ -72,6 +72,7 @@ Whatever plan you use, follow one simple rule: never paste passwords, card numbe
 
 - **Free** is fine for trying it out and occasional use.
 - **Pro** suits an owner or a single person who uses it most days.
+- **Max** and **Ultra** are higher-usage individual plans for people who rely on Claude heavily every day.
 - **Team** is designed for groups of people working together, with central billing, admin controls and business data terms.
 
 Plans and prices change, so check the [current Claude pricing page](https://claude.com/pricing) before you decide. A good approach is to start with one person on an individual plan, prove the value on a few tasks, then move to Team when more people need it.
