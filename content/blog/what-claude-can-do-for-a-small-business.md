@@ -75,7 +75,7 @@ Whatever plan you use, follow one simple rule: never paste passwords, card numbe
 - **Max** and **Ultra** are higher-usage individual plans for people who rely on Claude heavily every day.
 - **Team** is designed for groups of people working together, with central billing, admin controls and business data terms.
 
-Plans and prices change, so check the [current Claude pricing page](https://claude.com/pricing) before you decide. A good approach is to start with one person on an individual plan, prove the value on a few tasks, then move to Team when more people need it.
+For current prices and a plan-by-plan comparison, read our guide to [Claude for business pricing](/blog/claude-for-business-pricing/), and confirm on the [official Claude pricing page](https://claude.com/pricing) before you decide. A good approach is to start with one person on an individual plan, prove the value on a few tasks, then move to Team when more people need it.
 
 ## Using Claude vs. building with Claude
 

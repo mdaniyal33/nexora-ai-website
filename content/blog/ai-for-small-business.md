@@ -41,7 +41,7 @@ Many small businesses lose leads simply because nobody replied quickly. Automati
 
 ### 3. Admin and data entry
 
-Copying details from emails into spreadsheets, re-typing orders and chasing documents are perfect jobs for [business process automation](/services/ai-business-automation/). Tools such as Zapier, Make and n8n connect the apps you already use, and an AI step can read an email or document and pull out the details that matter.
+Copying details from emails into spreadsheets, re-typing orders and chasing documents are perfect jobs for [business process automation](/services/ai-business-automation/). Tools such as Zapier, Make and n8n connect the apps you already use, and an AI step can read an email or document and pull out the details that matter. Our [Zapier vs Make vs n8n comparison](/blog/zapier-vs-make-vs-n8n/) explains which one suits your business.
 
 ### 4. Marketing
 
