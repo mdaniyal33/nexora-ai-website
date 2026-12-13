@@ -20,6 +20,20 @@ Read `publishing_mode` at the top of PLAN.md.
 - `auto`: no draft field; the article goes live when pushed.
 If PLAN.md gives a date after which review ends, and today is after it, use `auto`.
 
+## Every article starts from this week's news
+
+Before writing ANY article (Monday, Wednesday or Friday), search the past 7 days of US tech and AI news
+(company announcements, official blogs, government sites, reputable outlets) for developments related to the
+article's topic. Then:
+- Open the article with a short, sourced news hook in the first 2–3 paragraphs (after the short answer):
+  what happened, and why it matters to a small business owner, linked to the original source.
+- Add a `## What's new in <Month Year>` section (3–6 sentences) when there is a relevant development,
+  so the page stays fresh. Update the `updated` date in front matter when you do this.
+- The news is the hook; the main keyword is still a business keyword from PLAN.md (something a business owner
+  searches for, such as "ai receptionist for law firms"), used in the title, the first 100 words, one `##`
+  heading, the image alt text and the meta description. Never chase a news keyword that has no lasting search demand.
+- If nothing relevant happened this week, skip the hook rather than forcing one.
+
 ## Evergreen articles
 
 1. Take the first unused topic in the PLAN.md backlog. Check it does not target the same main keyword as a
