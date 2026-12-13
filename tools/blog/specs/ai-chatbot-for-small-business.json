@@ -1,0 +1,57 @@
+{
+ "slug": "ai-chatbot-for-small-business",
+ "images": [
+  {
+   "type": "hero",
+   "file": "hero",
+   "eyebrow": "Chatbots",
+   "title": "A chatbot that <em>helps, not guesses</em>",
+   "subtitle": "What a small business chatbot should and shouldn't do.",
+   "center": "Website visitor",
+   "labels": [
+    "Answers FAQs",
+    "Captures leads",
+    "Qualifies",
+    "Books",
+    "Hands off",
+    "Links pages"
+   ],
+   "alt": "An AI website chatbot answering questions, capturing leads, qualifying, booking and handing off to a person",
+   "_before": "## What is an AI chatbot?"
+  },
+  {
+   "type": "steps",
+   "file": "five-jobs",
+   "eyebrow": "Five jobs",
+   "title": "Five jobs a chatbot <em>does well</em>",
+   "steps": [
+    {
+     "t": "Repeat questions",
+     "d": "Hours, service areas and how to get started."
+    },
+    {
+     "t": "After-hours leads",
+     "d": "Name, email and what they need."
+    },
+    {
+     "t": "Qualifying",
+     "d": "Two or three questions to spot good fits."
+    },
+    {
+     "t": "Booking",
+     "d": "Offers open times from your calendar."
+    },
+    {
+     "t": "Signposting",
+     "d": "Links to the right page or form."
+    },
+    {
+     "t": "Hand-off",
+     "d": "Passes tricky questions to a person."
+    }
+   ],
+   "alt": "Five jobs an AI chatbot does well: repeat questions, after-hours leads, qualifying, booking and signposting, plus hand-off to a person",
+   "_after": "## Five jobs an AI chatbot does well"
+  }
+ ]
+}

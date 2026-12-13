@@ -1,0 +1,50 @@
+{
+ "slug": "ai-for-small-business",
+ "images": [
+  {
+   "type": "hero",
+   "file": "hero",
+   "eyebrow": "Practical guide",
+   "title": "AI that does the <em>busywork</em>",
+   "subtitle": "Where AI actually helps a small business, and how to start.",
+   "center": "Your business",
+   "labels": [
+    "Customer replies",
+    "Lead follow-up",
+    "Admin",
+    "Marketing",
+    "Reporting",
+    "Bookings"
+   ],
+   "alt": "AI connected to five areas of a small business: customer replies, lead follow-up, admin, marketing and reporting",
+   "_before": "## How many small businesses actually use AI?"
+  },
+  {
+   "type": "steps",
+   "file": "rollout-30-days",
+   "eyebrow": "30-day rollout",
+   "title": "Roll out your first AI project <em>in four weeks</em>",
+   "steps": [
+    {
+     "t": "Week 1: Map one task",
+     "d": "Write down every step, who does it and which apps are involved."
+    },
+    {
+     "t": "Week 2: Build it simply",
+     "d": "Automate the main path. Leave exceptions with a person."
+    },
+    {
+     "t": "Week 3: Test it",
+     "d": "Run it alongside your current process and compare results."
+    },
+    {
+     "t": "Week 4: Go live",
+     "d": "Track time saved and errors for a month before adding more."
+    }
+   ],
+   "alt": "Four-week AI rollout plan: map one task, build a simple version, test with real examples, go live and measure",
+   "caption": "The same Discover, Design, Deploy and Optimize approach we use with clients.",
+   "_after": "## How to roll out AI in 30 days"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "slug": "what-claude-can-do-for-a-small-business",
+ "images": [
+  {
+   "type": "hero",
+   "file": "hero",
+   "eyebrow": "Claude AI",
+   "title": "Claude as your <em>everyday assistant</em>",
+   "subtitle": "Seven practical uses for a small business, and its limits.",
+   "center": "Claude",
+   "labels": [
+    "Customer replies",
+    "Proposals",
+    "Summaries",
+    "Your documents",
+    "Spreadsheets",
+    "Marketing"
+   ],
+   "alt": "Claude AI helping a small business with customer replies, proposals, summaries, documents, spreadsheets and marketing",
+   "_before": "## What is Claude?"
+  },
+  {
+   "type": "flow",
+   "file": "start-in-one-week",
+   "eyebrow": "One-week trial",
+   "title": "Try Claude on one task <em>in a week</em>",
+   "nodes": [
+    {
+     "t": "Pick one repetitive task",
+     "tag": "Step 1"
+    },
+    {
+     "t": "Write down how you do it today",
+     "tag": "Step 2"
+    },
+    {
+     "t": "Try it with Claude, review every result",
+     "tag": "Step 3"
+    },
+    {
+     "t": "Measure the time saved",
+     "tag": "Step 4"
+    },
+    {
+     "t": "Keep a person in the loop",
+     "tag": "Always"
+    }
+   ],
+   "alt": "One-week Claude trial: pick a task, document it, try it with Claude, measure time saved, keep a person in the loop",
+   "_after": "## How to start in one week"
+  }
+ ]
+}

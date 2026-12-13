@@ -1,0 +1,85 @@
+{
+ "slug": "ai-receptionist-for-small-business",
+ "images": [
+  {
+   "type": "hero",
+   "file": "hero",
+   "eyebrow": "Voice AI",
+   "title": "A receptionist that <em>never misses a call</em>",
+   "subtitle": "How an AI receptionist answers, books and follows up.",
+   "center": "Incoming call",
+   "labels": [
+    "Greets caller",
+    "Answers FAQs",
+    "Takes details",
+    "Books a call",
+    "Callback",
+    "Email summary"
+   ],
+   "alt": "An AI receptionist handling an incoming call: greeting, answering questions, taking details, booking and emailing a summary",
+   "_before": "## What is an AI receptionist?"
+  },
+  {
+   "type": "compare",
+   "file": "cost-by-volume",
+   "eyebrow": "Our real costs",
+   "title": "What our AI receptionist <em>costs per month</em>",
+   "columns": [
+    "Average call",
+    "Usage cost"
+   ],
+   "rows": [
+    [
+     "50 calls",
+     "3 minutes",
+     "about $19"
+    ],
+    [
+     "200 calls",
+     "3 minutes",
+     "about $75"
+    ],
+    [
+     "500 calls",
+     "3 minutes",
+     "about $188"
+    ]
+   ],
+   "source": "Nexora's own Retell AI setup, roughly 12 to 13 cents per minute in total, plus $2 a month for the phone number. Your costs will vary.",
+   "alt": "Monthly AI receptionist usage cost at 50, 200 and 500 calls of 3 minutes each",
+   "caption": "Approximate usage cost from our own setup; check current provider pricing before you commit.",
+   "_after": "| 500 | 3 minutes | about $188 |"
+  },
+  {
+   "type": "flow",
+   "file": "call-flow",
+   "eyebrow": "Call flow",
+   "title": "How Ava handles <em>a typical call</em>",
+   "nodes": [
+    {
+     "t": "Caller rings the business line",
+     "tag": "Call",
+     "d": "Ava says she is an AI assistant"
+    },
+    {
+     "t": "Answers from approved information only",
+     "tag": "Step 1"
+    },
+    {
+     "t": "Collects name, business and email",
+     "tag": "Step 2"
+    },
+    {
+     "t": "Books a discovery call or a callback",
+     "tag": "Step 3"
+    },
+    {
+     "t": "Emails the team a call summary",
+     "tag": "Step 4"
+    }
+   ],
+   "alt": "AI receptionist call flow: disclose AI, answer from approved info, collect details, book a call or callback, email a summary",
+   "_after": "Our receptionist, Ava, answers our business line. Here is what we set her up to do, which is a good template for most service businesses:"
+  }
+ ]
+}
