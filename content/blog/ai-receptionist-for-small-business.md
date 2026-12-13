@@ -11,7 +11,7 @@ cover_label: Voice AI
 
 We set up an AI receptionist for our own business line, so this guide is based on doing it, not just reading about it.
 
-![An AI receptionist handling an incoming call: greeting, answering questions, taking details, booking and emailing a summary](/media/blog/ai-receptionist-for-small-business/hero.webp)
+![An office receptionist answering a business phone call at her desk](/media/blog/ai-receptionist-for-small-business/photo.webp "Photo: Patrice_Audet / Pixabay")
 
 ## What is an AI receptionist?
 

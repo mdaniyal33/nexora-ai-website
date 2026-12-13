@@ -10,7 +10,7 @@ updated: 2026-12-13
 
 Most small business owners don't need another article about how AI will change the world. They need to know whether a tool like Claude can take something off their plate this week. This guide gives you an honest answer, in plain language.
 
-![Claude AI helping a small business with customer replies, proposals, summaries, documents, spreadsheets and marketing](/media/blog/what-claude-can-do-for-a-small-business/hero.webp)
+![A small business owner working on a laptop at a wooden desk](/media/blog/what-claude-can-do-for-a-small-business/photo.webp "Photo: VinzentWeinbeer / Pixabay")
 
 ## What is Claude?
 

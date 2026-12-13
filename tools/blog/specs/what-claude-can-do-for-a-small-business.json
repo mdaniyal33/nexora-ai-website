@@ -2,21 +2,11 @@
  "slug": "what-claude-can-do-for-a-small-business",
  "images": [
   {
-   "type": "hero",
-   "file": "hero",
-   "eyebrow": "Claude AI",
-   "title": "Claude as your <em>everyday assistant</em>",
-   "subtitle": "Seven practical uses for a small business, and its limits.",
-   "center": "Claude",
-   "labels": [
-    "Customer replies",
-    "Proposals",
-    "Summaries",
-    "Your documents",
-    "Spreadsheets",
-    "Marketing"
-   ],
-   "alt": "Claude AI helping a small business with customer replies, proposals, summaries, documents, spreadsheets and marketing",
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 5190484,
+   "focus_y": 0.55,
+   "alt": "A small business owner working on a laptop at a wooden desk",
    "_before": "## What is Claude?"
   },
   {

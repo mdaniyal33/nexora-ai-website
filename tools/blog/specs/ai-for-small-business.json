@@ -2,21 +2,11 @@
  "slug": "ai-for-small-business",
  "images": [
   {
-   "type": "hero",
-   "file": "hero",
-   "eyebrow": "Practical guide",
-   "title": "AI that does the <em>busywork</em>",
-   "subtitle": "Where AI actually helps a small business, and how to start.",
-   "center": "Your business",
-   "labels": [
-    "Customer replies",
-    "Lead follow-up",
-    "Admin",
-    "Marketing",
-    "Reporting",
-    "Bookings"
-   ],
-   "alt": "AI connected to five areas of a small business: customer replies, lead follow-up, admin, marketing and reporting",
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 5382501,
+   "focus_y": 0.5,
+   "alt": "A small business team reviewing charts and reports on laptops",
    "_before": "## How many small businesses actually use AI?"
   },
   {

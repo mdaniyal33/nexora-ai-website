@@ -13,7 +13,7 @@ featured: true
 
 This guide is for owners and managers, not engineers. It covers where AI actually helps, how to choose your first project, what it costs to run, and the mistakes we see most often.
 
-![AI connected to five areas of a small business: customer replies, lead follow-up, admin, marketing and reporting](/media/blog/ai-for-small-business/hero.webp)
+![A small business team reviewing charts and reports on laptops](/media/blog/ai-for-small-business/photo.webp "Photo: RonaldCandonga / Pixabay")
 
 ## How many small businesses actually use AI?
 

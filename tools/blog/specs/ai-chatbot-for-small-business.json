@@ -2,21 +2,11 @@
  "slug": "ai-chatbot-for-small-business",
  "images": [
   {
-   "type": "hero",
-   "file": "hero",
-   "eyebrow": "Chatbots",
-   "title": "A chatbot that <em>helps, not guesses</em>",
-   "subtitle": "What a small business chatbot should and shouldn't do.",
-   "center": "Website visitor",
-   "labels": [
-    "Answers FAQs",
-    "Captures leads",
-    "Qualifies",
-    "Books",
-    "Hands off",
-    "Links pages"
-   ],
-   "alt": "An AI website chatbot answering questions, capturing leads, qualifying, booking and handing off to a person",
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 6795505,
+   "focus_y": 0.5,
+   "alt": "A person typing on a laptop with a chat window open on screen",
    "_before": "## What is an AI chatbot?"
   },
   {

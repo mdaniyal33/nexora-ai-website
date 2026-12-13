@@ -12,7 +12,7 @@ cover_label: Chatbots
 
 Most people have used a bad chatbot that goes round in circles. This guide explains how to set one up so it helps customers instead of annoying them.
 
-![An AI website chatbot answering questions, capturing leads, qualifying, booking and handing off to a person](/media/blog/ai-chatbot-for-small-business/hero.webp)
+![A person typing on a laptop with a chat window open on screen](/media/blog/ai-chatbot-for-small-business/photo.webp "Photo: OleksandrPidvalnyi / Pixabay")
 
 ## What is an AI chatbot?
 

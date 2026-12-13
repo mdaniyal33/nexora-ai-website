@@ -9,7 +9,8 @@ The spec describes one article's images. It writes:
                                           diagrams also get <file>-m.webp, a narrow version the site shows on phones
 and prints the Markdown to paste into the article for each in-article image.
 
-Image types: hero, steps, flow, compare, stats (see SPEC.md beside this file).
+Image types: photo (real Pixabay photo), hero, steps, flow, compare, stats (see SPEC.md beside this file).
+Find photos first:  PIXABAY_KEY=... python3 tools/blog/blog_images.py --search "dentist reception desk" /tmp/sheet.png
 Every number shown in a compare/stats image must come from a cited source: put it in "source".
 """
 import html, json, os, sys
@@ -178,9 +179,61 @@ def stats(img):
     cards = ''.join(f"<div class='c'><div class='v'>{E(s['v'])}</div><div class='l'>{E(s['l'])}</div></div>" for s in items)
     return page(f"<div class='wrap'>{header(img.get('eyebrow','Key numbers'), img['title'])}<div class='g'>{cards}</div>{src_line(img)}</div>", css), None
 
+
+# ---------- real photos from Pixabay (free for commercial use; we credit Pixabay in the caption) ----------
+import urllib.request, urllib.parse, io
+def pixabay(params):
+    key = os.environ.get('PIXABAY_KEY')
+    if not key:
+        sys.exit('Set the PIXABAY_KEY environment variable (the key is kept in the scheduled task, never in this repo).')
+    q = urllib.parse.urlencode(dict(params, key=key))
+    return json.loads(fetch('https://pixabay.com/api/?' + q))
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={'User-Agent': 'curl/8.5.0', 'Accept': '*/*'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+def search_sheet(query, out_png, n=12):
+    """Contact sheet of the top Pixabay photos for a query, each labelled with its id, so a person (or Claude) can choose."""
+    res = pixabay({'q': query, 'image_type': 'photo', 'safesearch': 'true', 'orientation': 'horizontal', 'per_page': n, 'min_width': 1600})
+    hits = res.get('hits', [])
+    if not hits:
+        print('no results'); return
+    from PIL import ImageDraw
+    W, H, cols = 400, 250, 4
+    rows = (len(hits) + cols - 1) // cols
+    sheet = Image.new('RGB', (cols * W, rows * (H + 34)), (20, 20, 20))
+    d = ImageDraw.Draw(sheet)
+    for i, h in enumerate(hits):
+        im = Image.open(io.BytesIO(fetch(h['webformatURL']))).convert('RGB')
+        im.thumbnail((W, H))
+        x, y = (i % cols) * W, (i // cols) * (H + 34)
+        sheet.paste(im, (x + (W - im.width) // 2, y))
+        d.text((x + 8, y + H + 8), f"id {h['id']}  {h['tags'][:40]}", fill=(230, 230, 230))
+        print(h['id'], h['imageWidth'], 'x', h['imageHeight'], '|', h['tags'], '|', h['user'])
+    sheet.save(out_png)
+    print('contact sheet:', out_png)
+
+def photo(img, out_path):
+    """Download a chosen Pixabay photo (by id), crop to 16:9, save as WebP. Returns the credit text."""
+    res = pixabay({'id': img['pixabay_id']})
+    h = res['hits'][0]
+    im = Image.open(io.BytesIO(fetch(h['largeImageURL']))).convert('RGB')
+    tw, th = 1600, 900
+    r = max(tw / im.width, th / im.height)
+    im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
+    fy = img.get('focus_y', 0.5)  # 0 = keep top, 1 = keep bottom
+    left = (im.width - tw) // 2
+    top = round((im.height - th) * fy)
+    im.crop((left, top, left + tw, top + th)).save(out_path, 'WEBP', quality=78, method=6)
+    return f"Photo: {h['user']} / Pixabay"
+
 RENDER = {'hero': hero, 'steps': steps, 'flow': flow, 'compare': compare, 'stats': stats}
 
 def main():
+    if sys.argv[1] == '--search':
+        search_sheet(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else '/tmp/pixabay-sheet.png'); return
     spec = json.load(open(sys.argv[1]))
     root = sys.argv[2]
     slug = spec['slug']
@@ -199,6 +252,14 @@ def main():
             tmp = os.path.join(out_dir, '_og.png'); pg.screenshot(path=tmp); pg.close()
             Image.open(tmp).convert('RGB').save(os.path.join(og_dir, f'blog-{slug}.jpg'), quality=82, optimize=True); os.remove(tmp)
         for img in spec.get('images', []):
+            if img['type'] == 'photo':
+                dest = os.path.join(out_dir, img['file'] + '.webp')
+                credit = photo(img, dest)
+                print(f'wrote {dest} ({os.path.getsize(dest)//1024} KB)', file=sys.stderr)
+                alt = img['alt'].replace(']', '').replace('"', "'")
+                cap = (img.get('caption', '').rstrip('.') + '. ' if img.get('caption') else '') + credit
+                md.append(f'![{alt}](/media/blog/{slug}/{img["file"]}.webp "{cap.replace(chr(34), chr(39))}")')
+                continue
             variants = [(False, 1200, '')] + ([] if img['type'] == 'hero' else [(True, 640, '-m')])
             for mobile, W, suf in variants:
                 MODE['mobile'] = mobile

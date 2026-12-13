@@ -76,8 +76,8 @@ Check the list against content/ and the live site before linking; only link to p
 
 ## Images (required)
 
-Write a spec at tools/blog/specs/<slug>.json following SPEC.md (always a hero, an og share image, and 1–2
-diagrams or data cards), run the generator, look at every output image to check that nothing is cut off or
+Write a spec at tools/blog/specs/<slug>.json following SPEC.md (always a real Pixabay photo at the top, an og share
+image, and 1–2 diagrams or data cards), run the generator, look at every output image to check that nothing is cut off or
 overlapping, and paste the Markdown lines it prints into the article.
 
 ## Checks before pushing

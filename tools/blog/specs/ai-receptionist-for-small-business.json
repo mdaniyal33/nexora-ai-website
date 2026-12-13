@@ -2,21 +2,11 @@
  "slug": "ai-receptionist-for-small-business",
  "images": [
   {
-   "type": "hero",
-   "file": "hero",
-   "eyebrow": "Voice AI",
-   "title": "A receptionist that <em>never misses a call</em>",
-   "subtitle": "How an AI receptionist answers, books and follows up.",
-   "center": "Incoming call",
-   "labels": [
-    "Greets caller",
-    "Answers FAQs",
-    "Takes details",
-    "Books a call",
-    "Callback",
-    "Email summary"
-   ],
-   "alt": "An AI receptionist handling an incoming call: greeting, answering questions, taking details, booking and emailing a summary",
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 544180,
+   "focus_y": 0.35,
+   "alt": "An office receptionist answering a business phone call at her desk",
    "_before": "## What is an AI receptionist?"
   },
   {

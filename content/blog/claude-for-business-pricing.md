@@ -12,7 +12,7 @@ cover_label: Pricing
 
 Prices below were checked on December 13, 2026 on [Anthropic's Claude pricing page](https://claude.com/pricing). They exclude tax and can change, so confirm before you buy.
 
-![Overview of Claude plans for business: Free, Pro, Max, Ultra, Team and Enterprise](/media/blog/claude-for-business-pricing/hero.webp)
+![A calculator and paperwork on a desk while reviewing business costs](/media/blog/claude-for-business-pricing/photo.webp "Photo: iModDesign / Pixabay")
 
 ## Claude plans and prices at a glance
 

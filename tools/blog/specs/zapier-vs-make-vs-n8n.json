@@ -6,21 +6,11 @@
  },
  "images": [
   {
-   "type": "hero",
-   "file": "hero",
-   "eyebrow": "Automation tools",
-   "title": "Zapier, Make or <em>n8n?</em>",
-   "subtitle": "Three ways to connect your business apps, compared for small teams.",
-   "center": "Your apps",
-   "labels": [
-    "Zapier",
-    "Website form",
-    "Make",
-    "Google Sheets",
-    "n8n",
-    "Email"
-   ],
-   "alt": "Zapier, Make and n8n connecting a small business's website form, Google Sheets and email",
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 849812,
+   "focus_y": 0.4,
+   "alt": "A person mapping out a business workflow on a whiteboard",
    "_before": "## Zapier vs Make vs n8n at a glance"
   },
   {

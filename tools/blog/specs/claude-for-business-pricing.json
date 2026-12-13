@@ -2,21 +2,11 @@
  "slug": "claude-for-business-pricing",
  "images": [
   {
-   "type": "hero",
-   "file": "hero",
-   "eyebrow": "Pricing",
-   "title": "Which Claude plan <em>fits your team?</em>",
-   "subtitle": "Pro, Max, Ultra, Team and Enterprise explained.",
-   "center": "Claude plans",
-   "labels": [
-    "Free",
-    "Pro",
-    "Max",
-    "Ultra",
-    "Team",
-    "Enterprise"
-   ],
-   "alt": "Overview of Claude plans for business: Free, Pro, Max, Ultra, Team and Enterprise",
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 2700757,
+   "focus_y": 0.5,
+   "alt": "A calculator and paperwork on a desk while reviewing business costs",
    "_before": "## Claude plans and prices at a glance"
   },
   {
