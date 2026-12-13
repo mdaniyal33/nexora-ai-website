@@ -26,7 +26,7 @@ An AI chatbot is an assistant on your website or messaging channels that replies
 
 ## What a chatbot should never do
 
-The clearest warning comes from a 2024 case in Canada. Air Canada's website chatbot gave a customer incorrect information about bereavement fares, and a tribunal [held the airline responsible for what its chatbot said](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/), rejecting the argument that the chatbot was responsible for its own words.
+The clearest warning comes from a 2024 case in Canada. Air Canada's website chatbot gave a customer incorrect information about bereavement fares, and a tribunal [held the airline responsible for what its chatbot said](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do), rejecting the argument that the chatbot was responsible for its own words.
 
 For a small business, the lesson is simple: treat your chatbot's answers as your business's answers. Give it firm limits:
 
