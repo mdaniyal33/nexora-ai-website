@@ -33,3 +33,7 @@ and "People also ask"), pick keywords no published article targets, and add them
 | 2026-12-13 | Zapier vs Make vs n8n | zapier-vs-make-vs-n8n | zapier vs make vs n8n | live |
 | 2026-12-13 | Claude for Business Pricing | claude-for-business-pricing | claude for business pricing | live |
 | 2026-12-15 | ChatGPT for Small Business: Uses, Costs and Limits | chatgpt-for-small-business | chatgpt for small business | draft |
+
+## Pending links (add when the draft goes live)
+
+- chatgpt-for-small-business: in ai-for-small-business.md, after the Claude guide link in the marketing section, add ", or our guide to [ChatGPT for small business](/blog/chatgpt-for-small-business/)". Not added yet because a live page must not link to an unpublished draft.

@@ -55,7 +55,7 @@ Copying details from emails into spreadsheets, re-typing orders and chasing docu
 
 ### 4. Marketing
 
-AI assistants such as Claude and ChatGPT are very good at first drafts: social posts, newsletters, product descriptions and ad variations. The key word is *draft*. Someone who knows your business should always edit before anything is published. If you want to see what one of these assistants can do on its own, read our guide to [Claude AI for small business](/blog/what-claude-can-do-for-a-small-business/), or our guide to [ChatGPT for small business](/blog/chatgpt-for-small-business/).
+AI assistants such as Claude and ChatGPT are very good at first drafts: social posts, newsletters, product descriptions and ad variations. The key word is *draft*. Someone who knows your business should always edit before anything is published. If you want to see what one of these assistants can do on its own, read our guide to [Claude AI for small business](/blog/what-claude-can-do-for-a-small-business/).
 
 ### 5. Reporting
 
