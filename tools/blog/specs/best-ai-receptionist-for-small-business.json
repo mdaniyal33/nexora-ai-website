@@ -1,0 +1,44 @@
+{
+ "slug": "best-ai-receptionist-for-small-business",
+ "og": {"eyebrow": "Buyer's guide", "title": "Best AI receptionist for small business: <em>what to compare</em>"},
+ "images": [
+  {
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 5300447,
+   "focus_y": 0.4,
+   "alt": "A shop worker answering a customer phone call, the kind of call the best AI receptionist for small business would pick up"
+  },
+  {
+   "type": "compare",
+   "file": "entry-plans",
+   "eyebrow": "Entry plans compared",
+   "title": "Five AI receptionists, <em>four ways to bill</em>",
+   "columns": ["Entry price", "Billed by"],
+   "rows": [
+    ["Dialzara", "$29 a month, 60 minutes", "Minutes"],
+    ["Rosie", "$49 a month, 250 minutes", "Minutes"],
+    ["Smith.ai", "$50 a month, 25 calls", "Calls"],
+    ["Goodcall", "$79 a month, 100 customers", "Unique callers"],
+    ["Retell AI", "$0.07 to $0.31 a minute", "Pay as you go"]
+   ],
+   "source": "Each provider's official pricing page, checked Dec 15, 2026. Prices can change.",
+   "alt": "Entry plans for five AI receptionists: Dialzara $29 a month for 60 minutes, Rosie $49 for 250 minutes, Smith.ai $50 for 25 calls, Goodcall $79 for 100 unique customers, Retell AI pay as you go from $0.07 to $0.31 a minute"
+  },
+  {
+   "type": "steps",
+   "file": "checklist",
+   "eyebrow": "Before you buy",
+   "title": "Six things to compare <em>on every AI receptionist</em>",
+   "steps": [
+    {"t": "Billing unit", "d": "Minutes, calls or unique callers"},
+    {"t": "Call transfer", "d": "Which plan lets it pass calls to a person"},
+    {"t": "Booking", "d": "Does it book into the calendar you use"},
+    {"t": "Your apps", "d": "CRM, Zapier or Make connections"},
+    {"t": "Recordings", "d": "Transcripts, summaries and alerts"},
+    {"t": "Compliance", "d": "Recording notices, HIPAA if you need it"}
+   ],
+   "alt": "Six things to compare on every AI receptionist: billing unit, call transfer, booking, app connections, recordings and compliance"
+  }
+ ]
+}
