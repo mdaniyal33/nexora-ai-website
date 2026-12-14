@@ -32,6 +32,19 @@ content:
         required: true
         options:
           values: [Claude, AI Automation, AI for Business, Tools & Workflows]
+      - name: seo_title
+        label: Google title (optional)
+        description: Shorter title for Google, under 60 characters. Leave empty to use the main title.
+        type: string
+      - name: updated
+        label: Last updated
+        type: date
+      - name: service
+        label: Related service (optional)
+        description: Which service the article suggests. Leave empty to choose automatically.
+        type: select
+        options:
+          values: [ai-consulting, ai-business-automation, ai-chatbots, ai-integration-services, ai-marketing-automation, ai-dashboards, ai-creative-studio]
       - name: excerpt
         label: Short summary
         description: One or two sentences shown on the blog page and under the headline.
@@ -167,6 +180,14 @@ content:
         type: string
       - name: author_role
         label: Blog author role
+        type: string
+      - name: author_photo
+        label: Author headshot
+        description: A square professional photo (at least 400 x 400 pixels). Shown next to every article.
+        type: image
+      - name: author_linkedin
+        label: Author LinkedIn profile URL
+        description: For example https://www.linkedin.com/in/your-name/
         type: string
       - name: author_bio
         label: Blog author bio

@@ -11,6 +11,14 @@ featured: true
 
 **The short answer:** AI is most useful to a small business when it takes over a specific, repetitive job, such as answering common questions, following up with leads, drafting content or pulling together a weekly report, while a person stays in charge of decisions. Start with one task you do every week, measure the time it saves, and only then add more.
 
+## Key takeaways
+
+- Start with one specific, repetitive weekly task instead of a company-wide AI project.
+- The best first jobs are answering common questions, following up with leads, drafting content and pulling together reports.
+- Keep a person in charge of decisions, money and anything sent to customers until the results are proven.
+- Roll out in about four weeks: map one task, build a simple version, test it alongside your current process, then go live and measure.
+
+
 This guide is for owners and managers, not engineers. It covers where AI actually helps, how to choose your first project, what it costs to run, and the mistakes we see most often.
 
 ![A small business team reviewing charts and reports on laptops](/media/blog/ai-for-small-business/photo.webp "Photo: RonaldCandonga / Pixabay")

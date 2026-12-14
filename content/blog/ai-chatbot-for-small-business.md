@@ -10,6 +10,14 @@ cover_label: Chatbots
 
 **The short answer:** a good AI chatbot for a small business answers the questions customers ask every day, captures their details and books the next step, using only information you have approved. It should hand anything sensitive or complicated to a person, and it should never make promises your business has not made.
 
+## Key takeaways
+
+- A good chatbot answers everyday questions using only information you have approved.
+- Its most valuable jobs are repeat questions, after-hours lead capture, qualifying, booking and pointing people to the right page.
+- It should never invent prices, policies or promises, and it should hand sensitive or complicated issues to a person.
+- Measure questions answered without a hand-off, leads captured and wrong answers found in reviews, not just the number of chats.
+
+
 Most people have used a bad chatbot that goes round in circles. This guide explains how to set one up so it helps customers instead of annoying them.
 
 ![A person typing on a laptop with a chat window open on screen](/media/blog/ai-chatbot-for-small-business/photo.webp "Photo: OleksandrPidvalnyi / Pixabay")

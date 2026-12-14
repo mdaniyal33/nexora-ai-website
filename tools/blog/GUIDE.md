@@ -20,6 +20,13 @@ Read `publishing_mode` at the top of PLAN.md.
 - `auto`: no draft field; the article goes live when pushed.
 If PLAN.md gives a date after which review ends, and today is after it, use `auto`.
 
+## Article template (handled by the site, do not add these yourself)
+
+Breadcrumbs, category, author line with photo, published/updated dates, reading time, share buttons, the hero
+image, a sticky table of contents (collapsible on phones), the mid-article service suggestion, the "Book your AI
+discovery call" section, the author bio and the related-article cards are all added by the site template.
+Do not write your own author bio, CTA buttons or "related articles" lists in the article body.
+
 ## Every article starts from this week's news
 
 Before writing ANY article (Monday, Wednesday or Friday), search the past 7 days of US tech and AI news
@@ -44,7 +51,16 @@ article's topic. Then:
    - Front matter: title, seo_title (under 60 characters; add it when the title is long), date (today),
      category (one of: Claude, AI Automation, AI for Business, Tools & Workflows), excerpt (1–2 sentences),
      seo_description (140–158 characters), cover_label (1–2 words), and draft: true in review mode.
-   - Open with `**The short answer:**` and 2–3 sentences that directly answer the search.
+   - Open with `**The short answer:**` and 2–3 sentences that directly answer the search. The site shows this
+     in a highlighted "The short answer" box at the top (good for AI answers and featured snippets).
+   - Directly after it, add `## Key takeaways` followed by a list of 3–5 one-sentence takeaways. Each must restate
+     something the article itself says (no new facts). The site shows these in a "Key takeaways" box and leaves
+     them out of the table of contents.
+   - Put the top photo next (before the first other `##` heading). The site moves it into the branded hero
+     image slot under the author line automatically.
+   - Optional front matter `service:` (ai-consulting, ai-business-automation, ai-chatbots, ai-integration-services,
+     ai-marketing-automation, ai-dashboards, ai-creative-studio) picks the service suggested in the middle and at the
+     end of the article; leave it out to let the site choose from the title.
    - Question-style `##` headings, at least one Markdown table where it helps, numbered steps for how-tos.
    - `## Frequently asked questions` with 3–5 `###` questions (the site turns these into FAQ schema).
    - End with `## Getting started`: link to the main guide (/blog/ai-for-small-business/), one service page and /contact/.

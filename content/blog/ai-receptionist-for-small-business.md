@@ -9,6 +9,14 @@ cover_label: Voice AI
 
 **The short answer:** an AI receptionist is a voice agent that answers your business phone, talks naturally with callers, answers common questions, takes messages and can book appointments into your calendar. For a small business it works best as a reliable first line for routine calls, with clear hand-offs to a person for anything complex. Running costs are usually billed per minute of call time.
 
+## Key takeaways
+
+- An AI receptionist answers your business line, handles common questions, takes callers' details and can book appointments.
+- Running costs are mostly per minute of call time; our own setup works out at roughly 12 to 13 cents a minute.
+- It works best as a reliable first line for routine calls, with a clear hand-off to a person for anything complex.
+- Before going live, disclose that callers are speaking to an AI and check the call-recording consent rules where you operate.
+
+
 We set up an AI receptionist for our own business line, so this guide is based on doing it, not just reading about it.
 
 ![An office receptionist answering a business phone call at her desk](/media/blog/ai-receptionist-for-small-business/photo.webp "Photo: Patrice_Audet / Pixabay")

@@ -8,6 +8,15 @@ cover_label: Claude
 updated: 2026-12-13
 ---
 
+**The short answer:** Claude is an AI assistant from Anthropic that is excellent at drafting, summarizing and analyzing text for a small business, but it still needs a person to check its work. Start with one repetitive task on an individual plan, review every result, and connect it to your other tools only once you know it saves time.
+
+## Key takeaways
+
+- Claude is strongest at first drafts, summaries and answering questions from your own documents.
+- It can be confidently wrong, so a person should review anything involving money, legal commitments or customers.
+- On Team and Enterprise plans Anthropic does not train on your content by default; on individual plans you control this in your settings.
+- Start by using the Claude app for one task, and build it into your workflows once you know where it saves time.
+
 Most small business owners don't need another article about how AI will change the world. They need to know whether a tool like Claude can take something off their plate this week. This guide gives you an honest answer, in plain language.
 
 ![A small business owner working on a laptop at a wooden desk](/media/blog/what-claude-can-do-for-a-small-business/photo.webp "Photo: VinzentWeinbeer / Pixabay")

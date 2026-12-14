@@ -10,6 +10,14 @@ cover_label: Pricing
 
 **The short answer:** most small businesses should start with **Claude Pro** ($17 a month billed annually, or $20 monthly) for one person, then move to **Claude Team** ($20 per person a month billed annually, or $25 monthly) once two or more people use it for work. Team adds central billing, admin controls and business data terms, including no model training on your content by default. **Enterprise** is for organizations of 20 or more people with security or compliance needs.
 
+## Key takeaways
+
+- One person using Claude most days should start with Pro: $17 a month billed annually, or $20 monthly.
+- Once two or more people use it for work, Team (from $20 per seat a month, billed annually) adds central billing, admin controls and business data terms.
+- Enterprise has a 20-seat minimum and is mainly for organizations with security or compliance needs.
+- Subscriptions are for people using Claude's apps; automations that call Claude use the API, which is billed by usage.
+
+
 Prices below were checked on December 13, 2026 on [Anthropic's Claude pricing page](https://claude.com/pricing). They exclude tax and can change, so confirm before you buy.
 
 ![A calculator and paperwork on a desk while reviewing business costs](/media/blog/claude-for-business-pricing/photo.webp "Photo: iModDesign / Pixabay")
