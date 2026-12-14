@@ -2,6 +2,12 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2026-12-15: fixes applied (after the baseline audit)
+- Fixed: Google Fonts merged into one request per page; skip-link target now built into every page design (0 pages missing it); article photos get an 800 px version via srcset and card thumbnails use it; grey label colour #6F7D77 raised to #7D8B85 for contrast (axe: no WCAG A/AA violations on 8 sampled pages); About page scroll table keyboard-focusable; /solutions/ and /services/ai-business-automation/ titles shortened to 60 and 56 characters.
+- Added: "Guides on <service>" section with 3 article cards on every service page (built automatically from each article's topic); founder section and Person schema (with LinkedIn sameAs, alumniOf) on About; Organization founder now points to the About Person by @id.
+- Internal links to articles after the change: main guide 14 (was 7), chatbot 13, receptionist 11, pricing 7, Claude article 5 (was 4), Zapier 4 (was 3).
+- Open issues: indexing requested again for /blog/ai-for-small-business/ and /blog/what-claude-can-do-for-a-small-business/ (check status); no outside mentions or backlinks yet (needs Daniyal: LinkedIn company page, Clutch, Google Business Profile, directories); home page mobile LCP to re-measure after the font fix; no HSTS header (GitHub Pages limitation, optional Cloudflare).
+
 ## 2026-12-15: baseline full audit
 - SEO health score: 82/100 (see audit doc in the Nexora Studios project).
 - Google Search Console (last 3 months): 33 impressions, 0 clicks, average position 36.2. 18 pages indexed, 2 "crawled, currently not indexed": /blog/ai-for-small-business/ and /blog/what-claude-can-do-for-a-small-business/.

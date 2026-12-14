@@ -227,6 +227,8 @@ def photo(img, out_path):
     left = (im.width - tw) // 2
     top = round((im.height - th) * fy)
     im.crop((left, top, left + tw, top + th)).save(out_path, 'WEBP', quality=78, method=6)
+    # smaller copy for phones and card thumbnails (the site uses it automatically through srcset)
+    small = Image.open(out_path); small.resize((800, 450), Image.LANCZOS).save(out_path.replace('.webp', '-800.webp'), 'WEBP', quality=78, method=6)
     return f"Photo: {h['user']} / Pixabay"
 
 RENDER = {'hero': hero, 'steps': steps, 'flow': flow, 'compare': compare, 'stats': stats}
