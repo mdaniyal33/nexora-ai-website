@@ -18,4 +18,5 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 ## 2026-12-15: self-hosted fonts
 - GSC "page resources couldn't be loaded" on indexed articles were all Google Fonts files (fonts.gstatic.com, "Other error"), which Googlebot often skips. Harmless for indexing, but PageSpeed also flagged the Google Fonts CSS as render-blocking (~750 ms).
 - Fix: fonts now self-hosted under /assets/fonts (latin, variable weight, OFL), two preloaded, Google Fonts links and CSP hosts removed (incl. 404 page).
-- Before (home, mobile): Perf 93, A11y 100 (after earlier fixes), LCP 3.2 s, TBT 0 ms. Re-measure on next monitor run.
+- PageSpeed home (mobile) before: 93 / 100 / 100 / 100, FCP 1.7 s, LCP 3.2 s. After (commit 50c1089): 98 / 100 / 100 / 100, FCP 1.3 s, LCP 2.2 s, TBT 0 ms, CLS 0.
+- Scheduled task "Nexora SEO fixer (every 4th day)" created; runs ~1 hour after the monitor on the same day.
