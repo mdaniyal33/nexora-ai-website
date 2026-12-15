@@ -2,13 +2,18 @@
 title: "ChatGPT for Small Business: Uses, Costs and Limits"
 date: 2026-12-15
 category: AI for Business
-excerpt: "A plain-English guide to ChatGPT for small business: where it saves time, what each plan costs, how your data is handled and where it falls short."
-seo_description: "ChatGPT for small business, explained plainly: practical uses, what each plan costs, how business data is handled, its limits and how to start in a week."
-cover_label: ChatGPT
+updated: 2026-12-15
 service: ai-consulting
-draft: true
+excerpt: >-
+  A plain-English guide to ChatGPT for small business: where it saves time, what
+  each plan costs, how your data is handled and where it falls short.
+seo_description: >-
+  ChatGPT for small business, explained plainly: practical uses, what each plan
+  costs, how business data is handled, its limits and how to start in a week.
+cover_label: ChatGPT
+featured: false
+draft: false
 ---
-
 **The short answer:** ChatGPT for small business works best as a fast first-draft and research assistant: replying to customers, writing marketing copy, summarizing documents and making sense of spreadsheets. One owner can start on Plus ($20 a month); once two or more people use it for work, ChatGPT Business ($20 per user a month billed annually, or $25 monthly) adds admin controls and keeps your business data out of model training by default. A person should still check everything it produces.
 
 ## Key takeaways
