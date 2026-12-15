@@ -2,13 +2,19 @@
 title: "Best AI Receptionist for Small Business: What to Compare"
 date: 2026-12-15
 category: AI Automation
-excerpt: "How to choose the best AI receptionist for your small business: the billing models, features and checks that matter, with five popular options and their current prices."
-seo_description: "How to pick the best AI receptionist for small business: compare billing, call transfer, booking, integrations and compliance, with five options priced."
-cover_label: Voice AI
+updated: 2026-12-15
 service: ai-chatbots
-draft: true
+excerpt: >-
+  How to choose the best AI receptionist for your small business: the billing
+  models, features and checks that matter, with five popular options and their
+  current prices.
+seo_description: >-
+  How to pick the best AI receptionist for small business: compare billing, call
+  transfer, booking, integrations and compliance, with five options priced.
+cover_label: Voice AI
+featured: false
+draft: false
 ---
-
 **The short answer:** the best AI receptionist for small business is the one whose billing model fits your call pattern and whose cheapest plan already includes the features you need, usually call transfer to a person and calendar booking. Entry prices for popular options run from about $29 to $79 a month, but they bill by minutes, calls or unique callers, so compare them on a realistic month of your own calls, not on the headline price.
 
 ## Key takeaways
