@@ -1,0 +1,28 @@
+{
+ "slug": "ai-receptionist-for-law-firms",
+ "og": {"eyebrow": "Law firms", "title": "AI receptionist for law firms: <em>costs, intake and ethics</em>"},
+ "images": [
+  {"type": "photo", "file": "photo", "pixabay_id": 7236482, "focus_y": 0.35,
+   "alt": "An attorney taking notes during a phone call at her desk, the kind of call an AI receptionist for law firms can answer after hours"},
+  {"type": "compare", "file": "cost-100-calls", "eyebrow": "Worked example",
+   "title": "What 100 calls <em>could cost a month</em>",
+   "columns": ["Billed by", "Monthly cost"],
+   "rows": [
+    ["Upfirst Premium", "Calls", "about $70"],
+    ["Clio Grow AI", "Clients hired (4 here)", "$100 + Clio Grow"],
+    ["Abby, AI only", "Minutes", "$329"],
+    ["Abby, people only", "Minutes", "$599"]
+   ],
+   "source": "Upfirst and Abby pricing pages and LawSites (Clio), checked Dec 16, 2026. Assumes 2-minute calls.",
+   "alt": "Approximate monthly cost of 100 two-minute calls: Upfirst about $70, Clio Grow AI $100 plus the Clio Grow subscription, Abby AI only $329, Abby people only $599"},
+  {"type": "flow", "file": "intake-flow", "eyebrow": "Intake flow", "title": "A safer AI intake call <em>for a law firm</em>",
+   "nodes": [
+    {"t": "Caller rings the firm", "tag": "Call", "d": "Told it is an AI, not a lawyer"},
+    {"t": "AI collects basic details only", "tag": "Step 1", "d": "Name, matter type, other party"},
+    {"t": "Urgent calls go to a person", "tag": "Step 2", "d": "For example, a court date soon"},
+    {"t": "A person reviews conflicts", "tag": "Step 3", "d": "The AI can flag, not decide"},
+    {"t": "Consultation goes ahead", "tag": "Step 4", "d": "A lawyer takes it from here"}
+   ],
+   "alt": "AI intake call flow for a law firm: disclose the AI, collect basic details, check for urgency, a person reviews conflicts, then the consultation goes ahead"}
+ ]
+}

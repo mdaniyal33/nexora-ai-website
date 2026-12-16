@@ -68,7 +68,7 @@ Our receptionist, Ava, answers our business line. Here is what we set her up to 
 
 1. **List your top 10 caller questions.** Listen to recent calls or ask whoever answers the phone. These become the AI's reference information.
 2. **Decide what the AI should never do.** For example: never quote prices, never promise refunds, never give medical or legal advice.
-3. **Choose a platform and voice.** Test a few voices with real people before you decide.
+3. **Choose a platform and voice.** Test a few voices with real people before you decide. Our guide to the [best AI receptionist for small business](/blog/best-ai-receptionist-for-small-business/) compares prices and features.
 4. **Write the greeting and call flow.** Keep the greeting short, disclose that it is an AI, and plan what happens when a caller wants a person.
 5. **Connect your calendar and notifications.** Booking and call summaries are where most of the value comes from.
 6. **Test with friends and colleagues.** Try difficult accents, interruptions, background noise and people who hang up suddenly.
