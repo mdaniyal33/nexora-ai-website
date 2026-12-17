@@ -2,16 +2,18 @@
 title: "AI Receptionist for Law Firms: Costs, Intake and Ethics"
 date: 2026-12-16
 category: AI Automation
+updated: 2026-12-17
 service: ai-chatbots
 excerpt: >-
   What an AI receptionist can safely do for a small law firm, what it costs in
   December 2026, and the ethics and confidentiality checks to make first.
 seo_description: >-
   AI receptionist for law firms: what it can safely handle, what it costs in
-  December 2026, and the intake, confidentiality and ethics checks to make first.
+  December 2026, and the intake, confidentiality and ethics checks to make
+  first.
 cover_label: Voice AI
 featured: false
-draft: true
+draft: false
 ---
 **The short answer:** an AI receptionist for law firms answers calls around the clock, collects basic intake details and books consultations, so fewer potential clients reach voicemail. It should never give legal advice, decide whether you take a case or clear a conflict on its own. Published plans start at about $25 a month, but the setup matters more than the price: callers must know they are talking to an AI, and your firm stays responsible for what it says.
 
