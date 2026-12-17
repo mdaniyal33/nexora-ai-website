@@ -66,7 +66,7 @@ This is often the deciding factor for a business.
 - **Team and Enterprise:** Anthropic does not train its models on your content by default.
 - **Free, Pro, Max and Ultra:** you control whether your chats can be used to improve the models through a setting in your account, and you can opt out.
 
-Whichever plan you use, keep passwords, card numbers and highly sensitive customer details out of any AI tool. For what Claude can actually do day to day, see our guide to [Claude AI for small business](/blog/what-claude-can-do-for-a-small-business/).
+Whichever plan you use, keep passwords, card numbers and highly sensitive customer details out of any AI tool. For what Claude can actually do day to day, see our guide to [Claude AI for small business](/blog/what-claude-can-do-for-a-small-business/). If you are weighing up both assistants, our guide to [ChatGPT for small business](/blog/chatgpt-for-small-business/) covers its plans and limits.
 
 ## Which Claude plan should your business choose?
 

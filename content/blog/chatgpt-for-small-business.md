@@ -102,7 +102,7 @@ A practical test: give both the same three tasks from your week, with the same i
 4. **Measure the time saved.** A rough before-and-after estimate is enough to tell you whether it is worth continuing.
 5. **Then decide.** Keep it as is, move the team to Business, or automate the task so it runs without copy and paste.
 
-That last step is where tools such as Zapier, Make and n8n come in: they can pass new enquiries to an AI model and put the draft where your team will review it. Our comparison of [Zapier vs Make vs n8n](/blog/zapier-vs-make-vs-n8n/) explains the differences. A common next step is a [website AI chatbot](/blog/ai-chatbot-for-small-business/) that answers routine customer questions around the clock.
+That last step is where tools such as Zapier, Make and n8n come in: they can pass new enquiries to an AI model and put the draft where your team will review it. Our comparison of [Zapier vs Make vs n8n](/blog/zapier-vs-make-vs-n8n/) explains the differences. A common next step is a [website AI chatbot](/blog/ai-chatbot-for-small-business/) that answers routine customer questions around the clock, or an [AI receptionist](/blog/ai-receptionist-for-small-business/) if most of your customers call.
 
 ## Frequently asked questions
 

@@ -12,9 +12,9 @@ Competitor tracked: enterprise47.com.
 | claude ai for small business | /blog/what-claude-can-do-for-a-small-business/ |
 | zapier vs make vs n8n | /blog/zapier-vs-make-vs-n8n/ |
 | claude for business pricing | /blog/claude-for-business-pricing/ |
-| chatgpt for small business | /blog/chatgpt-for-small-business/ (draft) |
-| best ai receptionist for small business | /blog/best-ai-receptionist-for-small-business/ (draft) |
-| ai receptionist for law firms | (planned article) |
+| chatgpt for small business | /blog/chatgpt-for-small-business/ |
+| best ai receptionist for small business | /blog/best-ai-receptionist-for-small-business/ |
+| ai receptionist for law firms | /blog/ai-receptionist-for-law-firms/ (draft) |
 | ai agents for small business | (planned article) |
 | best ai tools for small business | (planned article) |
 | dental ai receptionist | (planned article) |

@@ -76,11 +76,11 @@ A good first project usually saves two or more hours a week, can be live within 
 
 There are usually three kinds of cost:
 
-- **Subscriptions** for the AI assistant or automation tool, typically billed per user or per number of tasks.
+- **Subscriptions** for the AI assistant or automation tool, typically billed per user or per number of tasks. As an example, see our breakdown of [Claude for business pricing](/blog/claude-for-business-pricing/).
 - **Usage fees** for things billed by volume, such as phone minutes or messages handled by an AI agent.
 - **Setup time**, either your own or a specialist's, to connect everything and test it properly.
 
-To give you a real example from our own business: our AI phone receptionist runs on Retell AI, and its usage works out at roughly 12 to 13 cents per minute of call time, plus $2 a month for the phone number. A 3-minute call therefore costs well under 50 cents. Your figures will depend on the tools and settings you choose, so always check current pricing before you commit.
+To give you a real example from our own business: our [AI phone receptionist](/blog/ai-receptionist-for-small-business/) runs on Retell AI, and its usage works out at roughly 12 to 13 cents per minute of call time, plus $2 a month for the phone number. A 3-minute call therefore costs well under 50 cents. Your figures will depend on the tools and settings you choose, so always check current pricing before you commit.
 
 ## How to roll out AI in 30 days
 

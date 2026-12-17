@@ -81,7 +81,7 @@ If a chatbot is not reducing repeat questions or capturing more leads after a mo
 
 ## Chatbot or AI receptionist?
 
-A chatbot handles typed conversations. An AI receptionist answers phone calls by voice. If most of your enquiries arrive by phone, a voice assistant may matter more. Our guide to the [AI receptionist for small business](/blog/ai-receptionist-for-small-business/) covers costs, setup and the legal checks for phone calls.
+A chatbot handles typed conversations. An AI receptionist answers phone calls by voice. If most of your enquiries arrive by phone, a voice assistant may matter more. Our guide to the [AI receptionist for small business](/blog/ai-receptionist-for-small-business/) covers costs, setup and the legal checks for phone calls. If you are ready to compare services, see our guide to the [best AI receptionist for small business](/blog/best-ai-receptionist-for-small-business/).
 
 ## Frequently asked questions
 
