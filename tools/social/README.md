@@ -52,9 +52,14 @@ The procedure the weekly social agent follows. Daniyal (founder) approved the pl
   Record the Pixabay id and page URL in the posts file.
 - Overlay: tools/social/make_photo_post.py <photo> <out.jpg> "<line 1>" "<line 2>" "<benefit · benefit · benefit>"
   --orange "<word>" (fix any "text too wide" warning). Open the result and check it before using it.
-- Special creatives with Google Flow (AI photos/videos in Daniyal's Chrome) are made in chat on request, not by the
-  weekly task (a task that requires the computer loses repo access).
-- If no photo passes the rules for a slot, make the same layout with the brand gradient instead of a photo and say so in the report.
+- Source priority (Daniyal, 2026-12-19): quality, authenticity, relevance, originality and brand consistency matter
+  more than the source. 1) Pixabay when a photo passes every selection rule and truly fits the topic (no generic,
+  posed-looking stock). 2) Otherwise an AI image generator, if one is available in the run (check your tools for an
+  image-generation tool or connector; Google Flow needs Daniyal's Chrome, which the cloud task does not have).
+  Prompt it for photorealistic 4:5 lifestyle photography, no text/logos, then check it like a photo (hands, faces,
+  fake text). 3) If neither gives a good image, do not post a weak one: keep the slot "Planned", tell Daniyal in the
+  report, and he will have it made in Google Flow via chat. Every final creative uses make_photo_post.py and follows
+  these guidelines.
 
 ## Caption guidelines (approved 2026-12-19; apply to every post)
 
