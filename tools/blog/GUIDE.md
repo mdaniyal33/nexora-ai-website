@@ -87,13 +87,14 @@ Check the list against content/ and the live site before linking; only link to p
   "**What it means for your business:**" with one practical takeaway. Link the source. Never copy sentences
   from articles; quote at most one short phrase per source.
 - Open with a 2–3 sentence summary of the week. End with FAQ (2–3 questions) and Getting started.
-- Images: a hero (labels = the week's topics) and, if a development has clear numbers, one stats or compare card.
+- Images: a branded `cover` as the top image (eyebrow "This week in AI", short title, chips = the week's topics) and, if a development has clear numbers, one stats or compare card.
 - If fewer than 3 relevant developments can be verified, write an evergreen article instead and say so in the report.
 
 ## Images (required)
 
-Write a spec at tools/blog/specs/<slug>.json following SPEC.md (always a real Pixabay photo at the top, an og share
-image, and 1–2 diagrams or data cards), run the generator, look at every output image to check that nothing is cut off or
+Write a spec at tools/blog/specs/<slug>.json following SPEC.md and its "Visual guidelines" (a topic-specific top image:
+an authentic photo for practical/industry topics or a branded cover for news, pricing, comparisons and technical topics;
+an og share image; and 1–2 diagrams or data cards), run the generator, look at every output image to check that nothing is cut off or
 overlapping, and paste the Markdown lines it prints into the article.
 
 ## Checks before pushing

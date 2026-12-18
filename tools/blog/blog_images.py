@@ -9,7 +9,7 @@ The spec describes one article's images. It writes:
                                           diagrams also get <file>-m.webp, a narrow version the site shows on phones
 and prints the Markdown to paste into the article for each in-article image.
 
-Image types: photo (real Pixabay photo), hero, steps, flow, compare, stats (see SPEC.md beside this file).
+Image types: photo (real Pixabay photo), cover (branded 16:9 top image), hero, steps, flow, compare, stats (see SPEC.md beside this file).
 Find photos first:  PIXABAY_KEY=... python3 tools/blog/blog_images.py --search "dentist reception desk" /tmp/sheet.png
 Every number shown in a compare/stats image must come from a cited source: put it in "source".
 """
@@ -231,6 +231,54 @@ def photo(img, out_path):
     small = Image.open(out_path); small.resize((800, 450), Image.LANCZOS).save(out_path.replace('.webp', '-800.webp'), 'WEBP', quality=78, method=6)
     return f"Photo: {h['user']} / Pixabay"
 
+
+def cover(img, out_path, b):
+    """Branded 16:9 cover (1600x900 + 800x450). Background: a Pixabay photo (pixabay_id), a local image (bg_file,
+    e.g. an AI-generated photo), or none (brand gradient). Optional minimal overlay: eyebrow + title (+ chips)."""
+    import base64, tempfile
+    bg_css = ''
+    if img.get('pixabay_id') or img.get('bg_file'):
+        if img.get('pixabay_id'):
+            h = pixabay({'id': img['pixabay_id']})['hits'][0]
+            raw = fetch(h['largeImageURL']); credit = f"Photo: {h['user']} / Pixabay"
+        else:
+            raw = open(img['bg_file'], 'rb').read(); credit = img.get('credit', '')
+        im = Image.open(io.BytesIO(raw)).convert('RGB')
+        r = max(1600 / im.width, 900 / im.height)
+        im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
+        fy = img.get('focus_y', 0.5); left = (im.width - 1600) // 2; top = round((im.height - 900) * fy)
+        buf = io.BytesIO(); im.crop((left, top, left + 1600, top + 900)).save(buf, 'JPEG', quality=90)
+        bg_css = f"background:#0B1A14 url(data:image/jpeg;base64,{base64.b64encode(buf.getvalue()).decode()}) center/cover no-repeat;"
+    else:
+        credit = ''
+        bg_css = ("background:radial-gradient(70% 90% at 100% 100%,rgba(255,106,43,.30),rgba(255,106,43,0) 60%),"
+                  "radial-gradient(70% 90% at 0% 0%,rgba(22,110,78,.60),rgba(22,110,78,0) 62%),linear-gradient(135deg,#0B1A14 0%,#08110D 55%,#0C0A08 100%);")
+    title = img.get('title', ''); has_text = bool(title)
+    shade = ("linear-gradient(90deg,rgba(6,16,12,.86) 0%,rgba(6,16,12,.55) 42%,rgba(6,16,12,0) 72%)" if has_text and (img.get('pixabay_id') or img.get('bg_file'))
+             else "linear-gradient(180deg,rgba(6,16,12,0) 60%,rgba(6,16,12,.35) 100%)")
+    chips = ''.join(f"<span class='chip'>{E(c)}</span>" for c in img.get('chips', [])[:5])
+    doc = f"""<!doctype html><html><head><meta charset='utf-8'><style>
+*{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:1600px;height:900px;overflow:hidden}}
+body{{position:relative;font-family:Inter,sans-serif;color:#fff;{bg_css}}}
+.sh{{position:absolute;inset:0;background:{shade}}}
+.brand{{position:absolute;left:84px;top:72px;display:flex;align-items:center;gap:16px;font-family:'Inter Display',Inter;font-weight:700;font-size:30px}}
+.brand img{{width:58px;height:58px;border-radius:50%}} .brand b{{color:#8EF0C5;font-weight:500}}
+.copy{{position:absolute;left:84px;bottom:96px;width:{img.get('text_width', 860)}px}}
+.eb{{font-size:24px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8EF0C5}}
+h1{{margin-top:20px;font-family:'Inter Display',Inter;font-weight:800;font-size:84px;line-height:1.02;letter-spacing:-.035em;text-shadow:0 2px 30px rgba(0,0,0,.35)}}
+h1 em{{font-style:normal;color:#FF7A3D}}
+.chips{{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}}
+.chip{{padding:12px 22px;border-radius:999px;border:1.5px solid rgba(142,240,197,.45);background:rgba(10,24,18,.7);font-size:26px;font-weight:600;color:#E8EFEB}}
+</style></head><body><div class='sh'></div>""" + (f"<div class='brand'><img src='data:image/png;base64,{LOGO}'>Nexora <b>Studios</b></div><div class='copy'>"
+        + (f"<div class='eb'>{E(img.get('eyebrow',''))}</div>" if img.get('eyebrow') else '') + f"<h1>{title}</h1>"
+        + (f"<div class='chips'>{chips}</div>" if chips else '') + "</div>" if has_text else '') + """<script>
+const h=document.querySelector('h1');let s=84;while(h&&h.getBoundingClientRect().height>3*s*1.03&&s>52){s-=2;h.style.fontSize=s+'px'}</script></body></html>"""
+    pg = b.new_page(viewport={'width': 1600, 'height': 900}); pg.set_content(doc); pg.wait_for_timeout(350)
+    tmp = out_path + '.png'; pg.screenshot(path=tmp); pg.close()
+    Image.open(tmp).convert('RGB').save(out_path, 'WEBP', quality=80, method=6); os.remove(tmp)
+    Image.open(out_path).resize((800, 450), Image.LANCZOS).save(out_path.replace('.webp', '-800.webp'), 'WEBP', quality=80, method=6)
+    return credit
+
 RENDER = {'hero': hero, 'steps': steps, 'flow': flow, 'compare': compare, 'stats': stats}
 
 def main():
@@ -254,13 +302,14 @@ def main():
             tmp = os.path.join(out_dir, '_og.png'); pg.screenshot(path=tmp); pg.close()
             Image.open(tmp).convert('RGB').save(os.path.join(og_dir, f'blog-{slug}.jpg'), quality=82, optimize=True); os.remove(tmp)
         for img in spec.get('images', []):
-            if img['type'] == 'photo':
+            if img['type'] in ('photo', 'cover'):
                 dest = os.path.join(out_dir, img['file'] + '.webp')
-                credit = photo(img, dest)
+                credit = photo(img, dest) if img['type'] == 'photo' else cover(img, dest, b)
                 print(f'wrote {dest} ({os.path.getsize(dest)//1024} KB)', file=sys.stderr)
                 alt = img['alt'].replace(']', '').replace('"', "'")
-                cap = (img.get('caption', '').rstrip('.') + '. ' if img.get('caption') else '') + credit
-                md.append(f'![{alt}](/media/blog/{slug}/{img["file"]}.webp "{cap.replace(chr(34), chr(39))}")')
+                cap = ((img.get('caption', '').rstrip('.') + '. ') if img.get('caption') else '') + credit
+                cap = cap.strip()
+                md.append(f'![{alt}](/media/blog/{slug}/{img["file"]}.webp' + (f' "{cap.replace(chr(34), chr(39))}"' if cap else '') + ')')
                 continue
             variants = [(False, 1200, '')] + ([] if img['type'] == 'hero' else [(True, 640, '-m')])
             for mobile, W, suf in variants:
