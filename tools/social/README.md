@@ -38,14 +38,23 @@ The procedure the weekly social agent follows. Daniyal (founder) approved the pl
 - Inspiration: Enterprise 47's social creatives (visual hierarchy, photography, composition). Never copy their designs or wording.
 - Variety: change the business type, setting, people, time of day and composition from post to post so the feed
   never repeats, while the logo, colors, typography and layout stay consistent.
-- Tool: the most suitable available image generator. First choice is Google Flow (flow.google.com, Nano Banana model)
-  in Daniyal's Chrome: one photo per post, prompt for "photorealistic lifestyle advertising photography, 4:5,
-  no text, no logos, no signs with writing". Download the 2K version, then add the overlay with
-  tools/social/make_photo_post.py (edit headline/bottom text; it renders 1080x1350 with Playwright).
-  Look at every generated photo before using it: reject warped hands/faces, extra fingers, readable fake text or logos.
-  Only spend Flow credits on images (and video only when a slot is a video); never buy credits or upgrade.
-- If Flow is not available in a run (computer off, Chrome closed), make the best non-photo graphic in the same
-  layout (photo area replaced with a brand gradient) and say so in the report, or leave the slot for the next run.
+- Photo source for the weekly task (runs in the cloud): Pixabay (free, commercial use, no attribution needed).
+  The API key is in the scheduled task's prompt as the environment variable PIXABAY_KEY; never write it into any file,
+  commit or message. Search https://pixabay.com/api/?key=$PIXABAY_KEY&q=<terms>&image_type=photo&orientation=vertical
+  &safesearch=true&per_page=30&min_width=1600 (also try orientation=all and crop), run 3-5 different searches per slot,
+  build a contact sheet of the candidates and LOOK at it before choosing. Download the full-size version
+  (largeImageURL, or webformatURL only if nothing larger exists).
+- Photo selection rules (reject anything that fails one): sharp and well exposed (no heavy grain, blur or dark muddy
+  frames); warm, natural light; people clearly adults (never anyone who might be under 18); real small-business or
+  office/clinic/shop/trades setting that fits the topic; natural expressions, ideally owner + customer interaction;
+  no visible brand logos, readable signs, famous people, or AI-looking artifacts; calm space at the top for the headline;
+  not used in an earlier post (check tools/social/assets/ and the posts files, which record each photo's Pixabay id).
+  Record the Pixabay id and page URL in the posts file.
+- Overlay: tools/social/make_photo_post.py <photo> <out.jpg> "<line 1>" "<line 2>" "<benefit · benefit · benefit>"
+  --orange "<word>" (fix any "text too wide" warning). Open the result and check it before using it.
+- Special creatives with Google Flow (AI photos/videos in Daniyal's Chrome) are made in chat on request, not by the
+  weekly task (a task that requires the computer loses repo access).
+- If no photo passes the rules for a slot, make the same layout with the brand gradient instead of a photo and say so in the report.
 
 ## Caption guidelines (approved 2026-12-19; apply to every post)
 
