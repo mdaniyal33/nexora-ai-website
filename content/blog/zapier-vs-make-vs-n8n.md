@@ -20,7 +20,7 @@ cover_label: Comparison
 
 Prices in this guide were checked on December 13, 2026 from each company's own pricing page. They change often, so confirm before you buy.
 
-![A person mapping out a business workflow on a whiteboard](/media/blog/zapier-vs-make-vs-n8n/photo.webp "Photo: StartupStockPhotos / Pixabay")
+![Nexora Studios comparison cover for Zapier vs Make vs n8n, the three workflow automation tools for small businesses](/media/blog/zapier-vs-make-vs-n8n/photo.webp)
 
 ## Zapier vs Make vs n8n at a glance
 

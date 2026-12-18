@@ -1,40 +1,39 @@
 {
- "slug": "ai-for-small-business",
- "images": [
-  {
-   "type": "photo",
-   "file": "photo",
-   "pixabay_id": 5382501,
-   "focus_y": 0.5,
-   "alt": "A small business team reviewing charts and reports on laptops",
-   "_before": "## How many small businesses actually use AI?"
-  },
-  {
-   "type": "steps",
-   "file": "rollout-30-days",
-   "eyebrow": "30-day rollout",
-   "title": "Roll out your first AI project <em>in four weeks</em>",
-   "steps": [
+  "slug": "ai-for-small-business",
+  "images": [
     {
-     "t": "Week 1: Map one task",
-     "d": "Write down every step, who does it and which apps are involved."
+      "type": "photo",
+      "file": "photo",
+      "pixabay_id": 10436141,
+      "focus_y": 0.4,
+      "alt": "A smiling bakery owner holding a fresh loaf in her small shop, the kind of small business that can use AI to save time on admin"
     },
     {
-     "t": "Week 2: Build it simply",
-     "d": "Automate the main path. Leave exceptions with a person."
-    },
-    {
-     "t": "Week 3: Test it",
-     "d": "Run it alongside your current process and compare results."
-    },
-    {
-     "t": "Week 4: Go live",
-     "d": "Track time saved and errors for a month before adding more."
+      "type": "steps",
+      "file": "rollout-30-days",
+      "eyebrow": "30-day rollout",
+      "title": "Roll out your first AI project <em>in four weeks</em>",
+      "steps": [
+        {
+          "t": "Week 1: Map one task",
+          "d": "Write down every step, who does it and which apps are involved."
+        },
+        {
+          "t": "Week 2: Build it simply",
+          "d": "Automate the main path. Leave exceptions with a person."
+        },
+        {
+          "t": "Week 3: Test it",
+          "d": "Run it alongside your current process and compare results."
+        },
+        {
+          "t": "Week 4: Go live",
+          "d": "Track time saved and errors for a month before adding more."
+        }
+      ],
+      "alt": "Four-week AI rollout plan: map one task, build a simple version, test with real examples, go live and measure",
+      "caption": "The same Discover, Design, Deploy and Optimize approach we use with clients.",
+      "_after": "## How to roll out AI in 30 days"
     }
-   ],
-   "alt": "Four-week AI rollout plan: map one task, build a simple version, test with real examples, go live and measure",
-   "caption": "The same Discover, Design, Deploy and Optimize approach we use with clients.",
-   "_after": "## How to roll out AI in 30 days"
-  }
- ]
+  ]
 }

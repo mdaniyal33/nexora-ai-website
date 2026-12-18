@@ -268,8 +268,12 @@ body{{position:relative;font-family:Inter,sans-serif;color:#fff;{bg_css}}}
 h1{{margin-top:20px;font-family:'Inter Display',Inter;font-weight:800;font-size:84px;line-height:1.02;letter-spacing:-.035em;text-shadow:0 2px 30px rgba(0,0,0,.35)}}
 h1 em{{font-style:normal;color:#FF7A3D}}
 .chips{{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}}
+.mark{{position:absolute;right:70px;top:50%;transform:translateY(-52%);font-family:'Inter Display',Inter;font-weight:800;font-size:{img.get('mark_size',460)}px;line-height:1;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:2.5px rgba(142,240,197,.42);text-shadow:0 0 80px rgba(142,240,197,.10)}}
+.mark em{{font-style:normal;-webkit-text-stroke:2.5px rgba(255,122,61,.65)}}
+.ring{{position:absolute;right:-180px;top:50%;width:900px;height:900px;transform:translateY(-50%);border-radius:50%;border:1.5px solid rgba(142,240,197,.10)}}
+.ring.b{{width:640px;height:640px;right:-50px;border-color:rgba(255,122,61,.12)}}
 .chip{{padding:12px 22px;border-radius:999px;border:1.5px solid rgba(142,240,197,.45);background:rgba(10,24,18,.7);font-size:26px;font-weight:600;color:#E8EFEB}}
-</style></head><body><div class='sh'></div>""" + (f"<div class='brand'><img src='data:image/png;base64,{LOGO}'>Nexora <b>Studios</b></div><div class='copy'>"
+</style></head><body><div class='sh'></div>""" + (("<div class='ring'></div><div class='ring b'></div><div class='mark'>" + img['mark'] + "</div>") if img.get('mark') and not (img.get('pixabay_id') or img.get('bg_file')) else '') + (f"<div class='brand'><img src='data:image/png;base64,{LOGO}'>Nexora <b>Studios</b></div><div class='copy'>"
         + (f"<div class='eb'>{E(img.get('eyebrow',''))}</div>" if img.get('eyebrow') else '') + f"<h1>{title}</h1>"
         + (f"<div class='chips'>{chips}</div>" if chips else '') + "</div>" if has_text else '') + """<script>
 const h=document.querySelector('h1');let s=84;while(h&&h.getBoundingClientRect().height>3*s*1.03&&s>52){s-=2;h.style.fontSize=s+'px'}</script></body></html>"""

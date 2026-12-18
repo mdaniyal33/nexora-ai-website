@@ -1,40 +1,48 @@
 {
- "slug": "claude-for-business-pricing",
- "images": [
-  {
-   "type": "photo",
-   "file": "photo",
-   "pixabay_id": 2700757,
-   "focus_y": 0.5,
-   "alt": "A calculator and paperwork on a desk while reviewing business costs",
-   "_before": "## Claude plans and prices at a glance"
-  },
-  {
-   "type": "stats",
-   "file": "example-costs",
-   "eyebrow": "Example monthly costs",
-   "title": "What Claude could cost <em>your business</em>",
-   "items": [
+  "slug": "claude-for-business-pricing",
+  "images": [
     {
-     "v": "$17",
-     "l": "One owner on Pro, billed annually"
+      "type": "cover",
+      "file": "photo",
+      "eyebrow": "Pricing guide",
+      "title": "Claude for business: <em>which plan</em> fits?",
+      "chips": [
+        "Free",
+        "Pro",
+        "Max",
+        "Team",
+        "Enterprise"
+      ],
+      "mark": "<em>$</em>",
+      "mark_size": 520,
+      "alt": "Nexora Studios pricing guide cover: which Claude for business plan fits a small business, from Free and Pro to Team and Enterprise"
     },
     {
-     "v": "$60",
-     "l": "Three people on Team standard seats, annual"
-    },
-    {
-     "v": "$240",
-     "l": "Team of eight: 7 standard + 1 premium seat, annual"
-    },
-    {
-     "v": "$500+",
-     "l": "25 Enterprise seats, before usage charges"
+      "type": "stats",
+      "file": "example-costs",
+      "eyebrow": "Example monthly costs",
+      "title": "What Claude could cost <em>your business</em>",
+      "items": [
+        {
+          "v": "$17",
+          "l": "One owner on Pro, billed annually"
+        },
+        {
+          "v": "$60",
+          "l": "Three people on Team standard seats, annual"
+        },
+        {
+          "v": "$240",
+          "l": "Team of eight: 7 standard + 1 premium seat, annual"
+        },
+        {
+          "v": "$500+",
+          "l": "25 Enterprise seats, before usage charges"
+        }
+      ],
+      "source": "claude.com/pricing, checked Dec 13, 2026. Prices exclude tax and can change.",
+      "alt": "Example monthly Claude costs: $17 for one owner on Pro, $60 for three Team seats, $240 for a team of eight, $500 plus usage for 25 Enterprise seats",
+      "_after": "## Which Claude plan should your business choose?"
     }
-   ],
-   "source": "claude.com/pricing, checked Dec 13, 2026. Prices exclude tax and can change.",
-   "alt": "Example monthly Claude costs: $17 for one owner on Pro, $60 for three Team seats, $240 for a team of eight, $500 plus usage for 25 Enterprise seats",
-   "_after": "## Which Claude plan should your business choose?"
-  }
- ]
+  ]
 }

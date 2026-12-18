@@ -21,7 +21,7 @@ featured: true
 
 This guide is for owners and managers, not engineers. It covers where AI actually helps, how to choose your first project, what it costs to run, and the mistakes we see most often.
 
-![A small business team reviewing charts and reports on laptops](/media/blog/ai-for-small-business/photo.webp "Photo: RonaldCandonga / Pixabay")
+![A smiling bakery owner holding a fresh loaf in her small shop, the kind of small business that can use AI to save time on admin](/media/blog/ai-for-small-business/photo.webp "Photo: erwinbosman / Pixabay")
 
 ## How many small businesses actually use AI?
 

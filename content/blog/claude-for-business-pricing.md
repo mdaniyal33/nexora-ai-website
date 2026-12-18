@@ -20,7 +20,7 @@ cover_label: Pricing
 
 Prices below were checked on December 13, 2026 on [Anthropic's Claude pricing page](https://claude.com/pricing). They exclude tax and can change, so confirm before you buy.
 
-![A calculator and paperwork on a desk while reviewing business costs](/media/blog/claude-for-business-pricing/photo.webp "Photo: iModDesign / Pixabay")
+![Nexora Studios pricing guide cover: which Claude for business plan fits a small business, from Free and Pro to Team and Enterprise](/media/blog/claude-for-business-pricing/photo.webp)
 
 ## Claude plans and prices at a glance
 

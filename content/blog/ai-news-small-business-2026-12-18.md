@@ -30,7 +30,7 @@ It was a busy week for the tools small businesses already pay for. The common th
 
 Here are the four developments from the past seven days worth knowing about, and what each one means for a small business. For background on where AI fits in a business like yours, start with our [practical guide to AI for small business](/blog/ai-for-small-business/).
 
-![A business owner reading the week's AI news for small business on a tablet over coffee](/media/blog/ai-news-small-business-2026-12-18/photo.webp "Photo: olkbp / Pixabay")
+![Nexora Studios news cover for This Week in AI for Small Business, December 18, 2026: Google Workspace, GPT-6.3 Astra, Claude and AI adoption](/media/blog/ai-news-small-business-2026-12-18/photo.webp)
 
 ## What did Google announce for Workspace Business plans?
 

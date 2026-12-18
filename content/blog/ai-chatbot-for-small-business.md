@@ -20,7 +20,7 @@ cover_label: Chatbots
 
 Most people have used a bad chatbot that goes round in circles. This guide explains how to set one up so it helps customers instead of annoying them.
 
-![A person typing on a laptop with a chat window open on screen](/media/blog/ai-chatbot-for-small-business/photo.webp "Photo: OleksandrPidvalnyi / Pixabay")
+![A woman on her sofa in the evening messaging a local business on her phone and getting an instant reply from its AI chatbot](/media/blog/ai-chatbot-for-small-business/photo.webp "Image: AI-generated (Google Flow)")
 
 ## What is an AI chatbot?
 

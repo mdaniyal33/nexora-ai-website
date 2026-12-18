@@ -1,82 +1,87 @@
 {
- "slug": "zapier-vs-make-vs-n8n",
- "og": {
-  "eyebrow": "Comparison",
-  "title": "Zapier vs Make vs n8n: <em>which suits a small business?</em>"
- },
- "images": [
-  {
-   "type": "photo",
-   "file": "photo",
-   "pixabay_id": 849812,
-   "focus_y": 0.4,
-   "alt": "A person mapping out a business workflow on a whiteboard",
-   "_before": "## Zapier vs Make vs n8n at a glance"
+  "slug": "zapier-vs-make-vs-n8n",
+  "og": {
+    "eyebrow": "Comparison",
+    "title": "Zapier vs Make vs n8n: <em>which suits a small business?</em>"
   },
-  {
-   "type": "compare",
-   "file": "pricing-compare",
-   "eyebrow": "Entry pricing",
-   "title": "How each tool <em>charges you</em>",
-   "columns": [
-    "Zapier",
-    "Make",
-    "n8n"
-   ],
-   "rows": [
-    [
-     "Free option",
-     "100 tasks a month",
-     "1,000 credits a month",
-     "Free if you host it yourself"
-    ],
-    [
-     "Entry plan",
-     "From $19.99/mo, 750 tasks",
-     "From $12/mo, 10,000 credits",
-     "From \u20ac20/mo, 2,500 runs"
-    ],
-    [
-     "You pay per",
-     "Successful action step",
-     "Module action (credit)",
-     "Full workflow run"
-    ],
-    [
-     "Best for",
-     "Easiest setup",
-     "Visual, branching flows",
-     "Technical teams, volume"
-    ]
-   ],
-   "source": "zapier.com/pricing, make.com/en/pricing, n8n.io/pricing. Annual billing where stated. Checked Dec 13, 2026.",
-   "alt": "Comparison of Zapier, Make and n8n free plans, entry prices and how each one counts usage",
-   "caption": "Entry pricing and how each tool counts usage, checked December 13, 2026.",
-   "_after": "The result: Zapier gets more expensive as workflows get longer, Make sits in the middle, and n8n stays flat no matter how many steps you add."
-  },
-  {
-   "type": "flow",
-   "file": "lead-workflow",
-   "eyebrow": "Worked example",
-   "title": "One lead follow-up workflow, <em>four steps</em>",
-   "nodes": [
+  "images": [
     {
-     "t": "New enquiry on your website form",
-     "d": "Starts the workflow"
+      "type": "cover",
+      "file": "photo",
+      "eyebrow": "Tool comparison",
+      "title": "Zapier vs Make vs n8n: <em>which one</em> for you?",
+      "chips": [
+        "Zapier",
+        "Make",
+        "n8n"
+      ],
+      "mark": "v<em>s</em>",
+      "alt": "Nexora Studios comparison cover for Zapier vs Make vs n8n, the three workflow automation tools for small businesses"
     },
     {
-     "t": "Add the lead to a Google Sheet"
+      "type": "compare",
+      "file": "pricing-compare",
+      "eyebrow": "Entry pricing",
+      "title": "How each tool <em>charges you</em>",
+      "columns": [
+        "Zapier",
+        "Make",
+        "n8n"
+      ],
+      "rows": [
+        [
+          "Free option",
+          "100 tasks a month",
+          "1,000 credits a month",
+          "Free if you host it yourself"
+        ],
+        [
+          "Entry plan",
+          "From $19.99/mo, 750 tasks",
+          "From $12/mo, 10,000 credits",
+          "From €20/mo, 2,500 runs"
+        ],
+        [
+          "You pay per",
+          "Successful action step",
+          "Module action (credit)",
+          "Full workflow run"
+        ],
+        [
+          "Best for",
+          "Easiest setup",
+          "Visual, branching flows",
+          "Technical teams, volume"
+        ]
+      ],
+      "source": "zapier.com/pricing, make.com/en/pricing, n8n.io/pricing. Annual billing where stated. Checked Dec 13, 2026.",
+      "alt": "Comparison of Zapier, Make and n8n free plans, entry prices and how each one counts usage",
+      "caption": "Entry pricing and how each tool counts usage, checked December 13, 2026.",
+      "_after": "The result: Zapier gets more expensive as workflows get longer, Make sits in the middle, and n8n stays flat no matter how many steps you add."
     },
     {
-     "t": "Send the lead a personal reply email"
-    },
-    {
-     "t": "Notify your team in chat"
+      "type": "flow",
+      "file": "lead-workflow",
+      "eyebrow": "Worked example",
+      "title": "One lead follow-up workflow, <em>four steps</em>",
+      "nodes": [
+        {
+          "t": "New enquiry on your website form",
+          "d": "Starts the workflow"
+        },
+        {
+          "t": "Add the lead to a Google Sheet"
+        },
+        {
+          "t": "Send the lead a personal reply email"
+        },
+        {
+          "t": "Notify your team in chat"
+        }
+      ],
+      "alt": "Lead follow-up workflow: website form enquiry, add to Google Sheet, reply email, team chat notification",
+      "caption": "The example workflow: Zapier counts 3 tasks per lead, Make about 4 credits, n8n 1 execution.",
+      "_after": "4. Post a notification to your team chat"
     }
-   ],
-   "alt": "Lead follow-up workflow: website form enquiry, add to Google Sheet, reply email, team chat notification",
-   "caption": "The example workflow: Zapier counts 3 tasks per lead, Make about 4 credits, n8n 1 execution.",
-   "_after": "4. Post a notification to your team chat"
-  }
- ]
+  ]
 }

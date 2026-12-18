@@ -1,89 +1,96 @@
 {
- "slug": "chatgpt-for-small-business",
- "og": {
-  "eyebrow": "Practical guide",
-  "title": "ChatGPT for small business: <em>uses, costs and limits</em>"
- },
- "images": [
-  {
-   "type": "photo",
-   "file": "photo",
-   "pixabay_id": 593378,
-   "focus_y": 0.5,
-   "alt": "A small business owner writing notes next to a laptop while planning how to use ChatGPT for small business tasks"
+  "slug": "chatgpt-for-small-business",
+  "og": {
+    "eyebrow": "Practical guide",
+    "title": "ChatGPT for small business: <em>uses, costs and limits</em>"
   },
-  {
-   "type": "compare",
-   "file": "plans",
-   "eyebrow": "ChatGPT plans",
-   "title": "Which ChatGPT plan fits <em>your business?</em>",
-   "columns": [
-    "Price",
-    "Best for"
-   ],
-   "rows": [
-    [
-     "Free",
-     "$0",
-     "Trying it out"
-    ],
-    [
-     "Go",
-     "$8 a month",
-     "Light personal use"
-    ],
-    [
-     "Plus",
-     "$20 a month",
-     "One owner, most days"
-    ],
-    [
-     "Pro",
-     "From $100 a month",
-     "Heavy daily use"
-    ],
-    [
-     "Business",
-     "$20/user a month yearly, or $25 monthly",
-     "Teams of 2+ people"
-    ],
-    [
-     "Enterprise",
-     "Contact sales",
-     "Larger organizations"
-    ]
-   ],
-   "source": "OpenAI pricing (learn.chatgpt.com/docs/pricing), checked Dec 15, 2026. Prices can change.",
-   "alt": "ChatGPT plans compared: Free $0, Go $8 a month, Plus $20 a month, Pro from $100 a month, Business $20 per user a month billed yearly or $25 monthly, Enterprise by quote"
-  },
-  {
-   "type": "steps",
-   "file": "first-week",
-   "eyebrow": "Your first week",
-   "title": "Start with ChatGPT <em>in five steps</em>",
-   "steps": [
+  "images": [
     {
-     "t": "Pick one task",
-     "d": "A repetitive, text-heavy job you do every week"
+      "type": "cover",
+      "file": "photo",
+      "eyebrow": "Practical guide",
+      "title": "ChatGPT for small business: <em>uses, costs</em> and limits",
+      "chips": [
+        "Free",
+        "Go",
+        "Plus",
+        "Business"
+      ],
+      "mark": "<em>✓</em>",
+      "alt": "Nexora Studios guide cover for ChatGPT for small business, comparing the Free, Go, Plus and Business plans"
     },
     {
-     "t": "Write a reusable prompt",
-     "d": "Your tone, facts and a good example"
+      "type": "compare",
+      "file": "plans",
+      "eyebrow": "ChatGPT plans",
+      "title": "Which ChatGPT plan fits <em>your business?</em>",
+      "columns": [
+        "Price",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "Free",
+          "$0",
+          "Trying it out"
+        ],
+        [
+          "Go",
+          "$8 a month",
+          "Light personal use"
+        ],
+        [
+          "Plus",
+          "$20 a month",
+          "One owner, most days"
+        ],
+        [
+          "Pro",
+          "From $100 a month",
+          "Heavy daily use"
+        ],
+        [
+          "Business",
+          "$20/user a month yearly, or $25 monthly",
+          "Teams of 2+ people"
+        ],
+        [
+          "Enterprise",
+          "Contact sales",
+          "Larger organizations"
+        ]
+      ],
+      "source": "OpenAI pricing (learn.chatgpt.com/docs/pricing), checked Dec 15, 2026. Prices can change.",
+      "alt": "ChatGPT plans compared: Free $0, Go $8 a month, Plus $20 a month, Pro from $100 a month, Business $20 per user a month billed yearly or $25 monthly, Enterprise by quote"
     },
     {
-     "t": "Run it for a week",
-     "d": "A person checks every result"
-    },
-    {
-     "t": "Measure time saved",
-     "d": "A rough before and after is enough"
-    },
-    {
-     "t": "Then decide",
-     "d": "Keep, upgrade to Business or automate"
+      "type": "steps",
+      "file": "first-week",
+      "eyebrow": "Your first week",
+      "title": "Start with ChatGPT <em>in five steps</em>",
+      "steps": [
+        {
+          "t": "Pick one task",
+          "d": "A repetitive, text-heavy job you do every week"
+        },
+        {
+          "t": "Write a reusable prompt",
+          "d": "Your tone, facts and a good example"
+        },
+        {
+          "t": "Run it for a week",
+          "d": "A person checks every result"
+        },
+        {
+          "t": "Measure time saved",
+          "d": "A rough before and after is enough"
+        },
+        {
+          "t": "Then decide",
+          "d": "Keep, upgrade to Business or automate"
+        }
+      ],
+      "alt": "Five steps to start using ChatGPT in a small business: pick one task, write a reusable prompt, run it for a week, measure time saved, then decide"
     }
-   ],
-   "alt": "Five steps to start using ChatGPT in a small business: pick one task, write a reusable prompt, run it for a week, measure time saved, then decide"
-  }
- ]
+  ]
 }

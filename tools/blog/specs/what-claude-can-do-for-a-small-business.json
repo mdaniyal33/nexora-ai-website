@@ -1,43 +1,49 @@
 {
- "slug": "what-claude-can-do-for-a-small-business",
- "images": [
-  {
-   "type": "photo",
-   "file": "photo",
-   "pixabay_id": 5190484,
-   "focus_y": 0.55,
-   "alt": "A small business owner working on a laptop at a wooden desk",
-   "_before": "## What is Claude?"
-  },
-  {
-   "type": "flow",
-   "file": "start-in-one-week",
-   "eyebrow": "One-week trial",
-   "title": "Try Claude on one task <em>in a week</em>",
-   "nodes": [
+  "slug": "what-claude-can-do-for-a-small-business",
+  "images": [
     {
-     "t": "Pick one repetitive task",
-     "tag": "Step 1"
+      "type": "cover",
+      "file": "photo",
+      "eyebrow": "Claude AI guide",
+      "title": "What Claude can <em>really do</em> for a small business",
+      "chips": [
+        "Writing",
+        "Research",
+        "Documents",
+        "Analysis"
+      ],
+      "mark": "C<em>?</em>",
+      "alt": "Nexora Studios guide cover: what Claude AI can and cannot do for a small business, covering writing, research, documents and analysis"
     },
     {
-     "t": "Write down how you do it today",
-     "tag": "Step 2"
-    },
-    {
-     "t": "Try it with Claude, review every result",
-     "tag": "Step 3"
-    },
-    {
-     "t": "Measure the time saved",
-     "tag": "Step 4"
-    },
-    {
-     "t": "Keep a person in the loop",
-     "tag": "Always"
+      "type": "flow",
+      "file": "start-in-one-week",
+      "eyebrow": "One-week trial",
+      "title": "Try Claude on one task <em>in a week</em>",
+      "nodes": [
+        {
+          "t": "Pick one repetitive task",
+          "tag": "Step 1"
+        },
+        {
+          "t": "Write down how you do it today",
+          "tag": "Step 2"
+        },
+        {
+          "t": "Try it with Claude, review every result",
+          "tag": "Step 3"
+        },
+        {
+          "t": "Measure the time saved",
+          "tag": "Step 4"
+        },
+        {
+          "t": "Keep a person in the loop",
+          "tag": "Always"
+        }
+      ],
+      "alt": "One-week Claude trial: pick a task, document it, try it with Claude, measure time saved, keep a person in the loop",
+      "_after": "## How to start in one week"
     }
-   ],
-   "alt": "One-week Claude trial: pick a task, document it, try it with Claude, measure time saved, keep a person in the loop",
-   "_after": "## How to start in one week"
-  }
- ]
+  ]
 }

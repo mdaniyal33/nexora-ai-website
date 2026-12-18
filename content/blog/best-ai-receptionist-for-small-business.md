@@ -31,7 +31,7 @@ In the US, a Fortune commentary piece by a Housecall Pro co-founder, published D
 
 So which one should you choose? This guide shows what to compare, using five popular options and their current published prices.
 
-![A shop worker answering a customer phone call, the kind of call the best AI receptionist for small business would pick up](/media/blog/best-ai-receptionist-for-small-business/photo.webp "Photo: guvo59 / Pixabay")
+![A salon owner cutting a client's hair while her phone rings on the counter, the kind of call an AI receptionist for small business can answer](/media/blog/best-ai-receptionist-for-small-business/photo.webp "Image: AI-generated (Google Flow)")
 
 ## How do you choose the best AI receptionist for small business?
 

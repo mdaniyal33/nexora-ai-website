@@ -28,7 +28,7 @@ ChatGPT keeps changing quickly, and this week is a good example. On December 8, 
 
 For a small business owner, the news matters less than the question behind it: what is ChatGPT actually good for in a business like mine, and what will it cost? This guide answers that in plain language.
 
-![A small business owner writing notes next to a laptop while planning how to use ChatGPT for small business tasks](/media/blog/chatgpt-for-small-business/photo.webp "Photo: StartupStockPhotos / Pixabay")
+![Nexora Studios guide cover for ChatGPT for small business, comparing the Free, Go, Plus and Business plans](/media/blog/chatgpt-for-small-business/photo.webp)
 
 ## What can ChatGPT do for a small business?
 

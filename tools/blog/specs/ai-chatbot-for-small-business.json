@@ -1,47 +1,47 @@
 {
- "slug": "ai-chatbot-for-small-business",
- "images": [
-  {
-   "type": "photo",
-   "file": "photo",
-   "pixabay_id": 6795505,
-   "focus_y": 0.5,
-   "alt": "A person typing on a laptop with a chat window open on screen",
-   "_before": "## What is an AI chatbot?"
-  },
-  {
-   "type": "steps",
-   "file": "five-jobs",
-   "eyebrow": "Five jobs",
-   "title": "Five jobs a chatbot <em>does well</em>",
-   "steps": [
+  "slug": "ai-chatbot-for-small-business",
+  "images": [
     {
-     "t": "Repeat questions",
-     "d": "Hours, service areas and how to get started."
+      "type": "cover",
+      "file": "photo",
+      "credit": "Image: AI-generated (Google Flow)",
+      "focus_y": 0.5,
+      "alt": "A woman on her sofa in the evening messaging a local business on her phone and getting an instant reply from its AI chatbot",
+      "source": "Google Flow (Nano Banana 3), generated 2026-12-19; built image is content/media/blog/ai-chatbot-for-small-business/photo.webp"
     },
     {
-     "t": "After-hours leads",
-     "d": "Name, email and what they need."
-    },
-    {
-     "t": "Qualifying",
-     "d": "Two or three questions to spot good fits."
-    },
-    {
-     "t": "Booking",
-     "d": "Offers open times from your calendar."
-    },
-    {
-     "t": "Signposting",
-     "d": "Links to the right page or form."
-    },
-    {
-     "t": "Hand-off",
-     "d": "Passes tricky questions to a person."
+      "type": "steps",
+      "file": "five-jobs",
+      "eyebrow": "Five jobs",
+      "title": "Five jobs a chatbot <em>does well</em>",
+      "steps": [
+        {
+          "t": "Repeat questions",
+          "d": "Hours, service areas and how to get started."
+        },
+        {
+          "t": "After-hours leads",
+          "d": "Name, email and what they need."
+        },
+        {
+          "t": "Qualifying",
+          "d": "Two or three questions to spot good fits."
+        },
+        {
+          "t": "Booking",
+          "d": "Offers open times from your calendar."
+        },
+        {
+          "t": "Signposting",
+          "d": "Links to the right page or form."
+        },
+        {
+          "t": "Hand-off",
+          "d": "Passes tricky questions to a person."
+        }
+      ],
+      "alt": "Five jobs an AI chatbot does well: repeat questions, after-hours leads, qualifying, booking and signposting, plus hand-off to a person",
+      "_after": "## Five jobs an AI chatbot does well"
     }
-   ],
-   "alt": "Five jobs an AI chatbot does well: repeat questions, after-hours leads, qualifying, booking and signposting, plus hand-off to a person",
-   "_after": "## Five jobs an AI chatbot does well"
-  }
- ]
+  ]
 }
