@@ -10,10 +10,11 @@ excerpt: >-
   a new survey links AI use to hiring.
 seo_description: >-
   AI news for small business this week: Gemini in Google Workspace Business
-  plans, GPT-6.3 Astra, Claude in Word and Outlook, and new data on AI and hiring.
+  plans, GPT-6.3 Astra, Claude in Word and Outlook, and new data on AI and
+  hiring.
 cover_label: AI news
 featured: false
-draft: true
+draft: false
 ---
 **The short answer:** the biggest AI news for small business this week is that Google is adding its Gemini agent to Google Workspace Business plans, with existing customers opting in from December 16. OpenAI also released GPT-6.3 Astra for paid ChatGPT plans, Anthropic improved Claude inside Word, PowerPoint and Outlook, and a new U.S. Chamber survey found AI-using small businesses are more likely to be hiring.
 
