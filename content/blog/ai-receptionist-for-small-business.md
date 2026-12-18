@@ -93,6 +93,8 @@ This is general information, not legal advice. Check the rules that apply where 
 - **Be careful with outbound calls.** The FCC has ruled that [AI-generated voices count as "artificial" under the TCPA](https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal), so automated outbound calls generally need the recipient's prior consent. Answering inbound calls is a different situation from calling people.
 - **Update your privacy policy.** Explain that calls may be recorded and transcribed, and why.
 
+Law firms have extra confidentiality and intake rules to think about; see our guide to the [AI receptionist for law firms](/blog/ai-receptionist-for-law-firms/).
+
 ## AI receptionist vs. answering service vs. voicemail
 
 | Option | Answers 24/7 | Books appointments | Typical cost model |

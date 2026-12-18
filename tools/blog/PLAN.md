@@ -32,8 +32,10 @@ and "People also ask"), pick keywords no published article targets, and add them
 | 2026-12-13 | Claude for Business Pricing | claude-for-business-pricing | claude for business pricing | live |
 | 2026-12-15 | ChatGPT for Small Business: Uses, Costs and Limits | chatgpt-for-small-business | chatgpt for small business | live |
 | 2026-12-15 | Best AI Receptionist for Small Business: What to Compare | best-ai-receptionist-for-small-business | best ai receptionist for small business | live |
-| 2026-12-16 | AI Receptionist for Law Firms: Costs, Intake and Ethics | ai-receptionist-for-law-firms | ai receptionist for law firms | draft |
+| 2026-12-16 | AI Receptionist for Law Firms: Costs, Intake and Ethics | ai-receptionist-for-law-firms | ai receptionist for law firms | live |
+| 2026-12-18 | This Week in AI for Small Business: December 18, 2026 | ai-news-small-business-2026-12-18 | ai news for small business (weekly roundup) | draft |
 
 ## Pending links (add when the draft goes live)
 
-- ai-receptionist-for-law-firms: in ai-receptionist-for-small-business.md, at the end of the "Legal and customer checks before you go live" section, add "Law firms have extra confidentiality and intake rules to think about; see our guide to the [AI receptionist for law firms](/blog/ai-receptionist-for-law-firms/)." Not added yet because a live page must not link to an unpublished draft.
+- ai-news-small-business-2026-12-18: in chatgpt-for-small-business.md, at the end of the "What's new in December 2026" section, add "For the latest ChatGPT model, GPT-6.3 Astra, and other changes, see [This Week in AI for Small Business: December 18, 2026](/blog/ai-news-small-business-2026-12-18/)." Not added yet because a live page must not link to an unpublished draft.
+- Done 2026-12-18: the ai-receptionist-for-law-firms link was added to ai-receptionist-for-small-business.md (the law firms article is now live).

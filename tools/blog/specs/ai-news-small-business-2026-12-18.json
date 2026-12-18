@@ -1,0 +1,71 @@
+{
+ "slug": "ai-news-small-business-2026-12-18",
+ "og": {
+  "eyebrow": "AI news",
+  "title": "This week in AI <em>for small business</em>"
+ },
+ "images": [
+  {
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 791049,
+   "focus_y": 0.5,
+   "alt": "A business owner reading the week's AI news for small business on a tablet over coffee"
+  },
+  {
+   "type": "compare",
+   "file": "ai-users-vs-non-users",
+   "eyebrow": "Survey, Q4 2026",
+   "title": "Small businesses: <em>AI users vs. non-users</em>",
+   "columns": [
+    "Using AI",
+    "Not using AI"
+   ],
+   "rows": [
+    [
+     "Say the U.S. economy is in good health",
+     "30%",
+     "14%"
+    ],
+    [
+     "Increased hiring in the past year",
+     "23%",
+     "9%"
+    ],
+    [
+     "Plan to increase investment next year",
+     "44%",
+     "24–25%"
+    ]
+   ],
+   "highlight": 0,
+   "source": "Justworks and U.S. Chamber of Commerce Small Business Index, Q4 2026 (Ipsos, 751 owners). Checked Dec 18, 2026.",
+   "alt": "Survey results: 30% of small businesses using AI say the economy is healthy vs 14% of non-users; 23% vs 9% increased hiring; 44% vs about 24% plan more investment"
+  },
+  {
+   "type": "steps",
+   "file": "this-week-checklist",
+   "eyebrow": "Before the new year",
+   "title": "Four things to check <em>this week</em>",
+   "steps": [
+    {
+     "t": "Google Workspace admins",
+     "d": "Decide whether to opt in to Gemini for business"
+    },
+    {
+     "t": "ChatGPT teams",
+     "d": "Re-test your saved prompts on GPT-6.3 Astra"
+    },
+    {
+     "t": "Claude users",
+     "d": "Try Claude in Word, PowerPoint or Outlook on one task"
+    },
+    {
+     "t": "Everyone",
+     "d": "Write down one task AI should take over in 2027"
+    }
+   ],
+   "alt": "Checklist of four AI actions for small businesses this week: Workspace admins decide on Gemini, ChatGPT teams re-test prompts, Claude users try the Office add-ins, pick one task for 2027"
+  }
+ ]
+}
