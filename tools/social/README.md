@@ -12,7 +12,7 @@ The procedure the weekly social agent follows. Daniyal (founder) approved the pl
   10 scheduled posts per channel at a time. Channels: Facebook page "Nexora Studios",
   LinkedIn page "Nexora Studios", LinkedIn profile "Muhammad Daniyal". Get channel ids with list_channels.
 - **Post copy:** tools/social/posts/YYYY-MM-DD.md, one file per calendar day, with the text for each channel.
-- **Graphics:** tools/social/assets/. Photo posts: background photo from Google Flow + text overlay with make_photo_post.py (see "Image guidelines"). Older flat graphics: make_week1_graphics.py.
+- **Graphics:** tools/social/assets/. Photo posts: background photo from Google Flow + text overlay with make_photo_post.py (see "Image guidelines"). Carousels: make_carousel.py (see "Carousel guidelines"). Older flat graphics: make_week1_graphics.py.
 
 ## Brand and voice
 
@@ -95,6 +95,31 @@ Production workflow
    Never compromise video quality just to complete a scheduled post.
 5. In Buffer, post videos as reels where supported (Facebook metadata.facebook.type "reel"); LinkedIn as a native video.
 
+## Carousel guidelines (added at Daniyal's request 2026-12-19; apply to every carousel post)
+
+- Use carousels for content that needs steps or a list: how-tos, "5 leaks / 5 tasks / 5 signs" breakdowns,
+  before/after workflows, problem -> fix pairs, simple checklists. One idea per slide.
+- 5-7 slides, 1080x1350 (4:5), same brand as the photo posts:
+  1. Cover: a photo-led slide that follows every "Image guidelines" photo rule (same sources, same checks),
+     with a two-line hook headline (white / mint, one orange word) and one short line saying what the reader gets.
+  2. Content slides (3-5): dark green brand background, slide number, a short kicker ("Leak 1", "Step 2"),
+     a headline of at most about 6 words, and 1-3 short text blocks (about 25 words each at most).
+     Big, readable text for phones. No stock icons, robots, chat bubbles, interface mockups or dense paragraphs.
+  3. Closing slide: a short summary line, one sentence on what Nexora Studios builds, and one clear call to action
+     (book a free consultation, ai.nexorastudios.me). A second relevant photo may be used as its background.
+- Every slide: logo + name top-left, "02 / 07" counter, progress bar, "Swipe" on all but the last slide.
+- Build with: python3 tools/social/make_carousel.py spec.json OUT_DIR (writes slide-01.jpg... and carousel.pdf;
+  example and style reference: tools/social/carousel/example-lead-leaks.json). Look at every slide;
+  fix anything the script warns about (shorten the text). Record photo sources in the spec "_source" field.
+- Practical, accurate content only: no invented statistics, results or claims. Vary topics, structures and photos.
+- Captions follow the "Caption guidelines"; tell readers to swipe through. Facebook/Instagram captions can name the
+  steps briefly; the LinkedIn caption should tease the slides without repeating them all.
+- Posting: LinkedIn page and profile as a PDF document post (upload carousel.pdf, assets [{document: {id, title}}],
+  a short title such as "5 places small businesses lose leads"). Facebook as one post with all slide images
+  in order (assets: one image per slide, alt text on each). Instagram: the slide images as a carousel via
+  Meta Business Suite (list it in the weekly report).
+- If no cover photo meets the image standard, hold the slot ("Planned") and put a Google Flow cover prompt in the report.
+
 ## Caption guidelines (approved 2026-12-19; apply to every post)
 
 - Start with a short, relatable hook about a real business problem (one line).
@@ -125,6 +150,7 @@ Production workflow
 - Mon, Wed, Fri at 7:00 PM PKT (9:00 AM US Eastern). Daniyal's profile post 30 minutes later (7:30 PM PKT).
 - Buffer: create_post with mode customScheduled, dueAt with +05:00 offset, schedulingType automatic.
   Facebook needs metadata.facebook.type "post" (or "reel" for vertical video).
+- Carousels: LinkedIn as a PDF document post, Facebook as a multi-image post (see "Carousel guidelines").
 - Polls: Buffer cannot post polls. Set the calendar status to "You post", write the poll text in the posts file,
   and tell Daniyal in the weekly report.
 - Instagram is not in Buffer. Image and video posts go to Instagram through Meta Business Suite;
