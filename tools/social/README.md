@@ -99,17 +99,20 @@ Production workflow
 
 - Use carousels for content that needs steps or a list: how-tos, "5 leaks / 5 tasks / 5 signs" breakdowns,
   before/after workflows, problem -> fix pairs, simple checklists. One idea per slide.
-- 5-7 slides, 1080x1350 (4:5), same brand as the photo posts:
-  1. Cover: a photo-led slide that follows every "Image guidelines" photo rule (same sources, same checks),
-     with a two-line hook headline (white / mint, one orange word) and one short line saying what the reader gets.
-  2. Content slides (3-5): dark green brand background, slide number, a short kicker ("Leak 1", "Step 2"),
-     a headline of at most about 6 words, and 1-3 short text blocks (about 25 words each at most).
-     Big, readable text for phones. No stock icons, robots, chat bubbles, interface mockups or dense paragraphs.
-  3. Closing slide: a short summary line, one sentence on what Nexora Studios builds, and one clear call to action
-     (book a free consultation, ai.nexorastudios.me). A second relevant photo may be used as its background.
+- 5-7 slides, 1080x1350 (4:5), same brand as the photo posts. Style (refined 2026-12-19; Enterprise 47's carousels
+  are inspiration only, never copy them): minimal, premium, lots of empty space, big type that reads on a phone.
+  1. Cover: a cinematic lifestyle photo that follows every "Image guidelines" photo rule (same sources, same checks),
+     a small orange eyebrow label, a two-line hook headline (white / mint, one orange word) and a "Swipe for ..." pill.
+  2. Content slides (3-5), one idea each, no content boxes: a big outlined mint number (01, 02...), the problem as a
+     bold white headline (about 5 words), a short orange rule, an orange "THE FIX" label, the fix as a bold mint
+     headline (about 4 words), and one short supporting sentence (about 15 words at most). Soft dark green background
+     with a very faint grid. No icons, robots, chat bubbles, interface mockups, lists or paragraphs.
+  3. Closing slide: a second cinematic photo with a dark overlay, eyebrow, two-line summary headline, one sentence on
+     what Nexora Studios builds and an orange call-to-action button (book a free consultation, ai.nexorastudios.me).
 - Every slide: logo + name top-left, "02 / 07" counter, progress bar, "Swipe" on all but the last slide.
 - Build with: python3 tools/social/make_carousel.py spec.json OUT_DIR (writes slide-01.jpg... and carousel.pdf;
-  example and style reference: tools/social/carousel/example-lead-leaks.json). Look at every slide;
+  approved style reference: tools/social/carousel/example-lead-leaks.json; spec keys: cover {bg, focus, eyebrow, l1, l2, pill},
+  slides [{problem, fix, text}], end {bg, focus, eyebrow, l1, l2, text, cta}). Look at every slide;
   fix anything the script warns about (shorten the text). Record photo sources in the spec "_source" field.
 - Practical, accurate content only: no invented statistics, results or claims. Vary topics, structures and photos.
 - Captions follow the "Caption guidelines"; tell readers to swipe through. Facebook/Instagram captions can name the

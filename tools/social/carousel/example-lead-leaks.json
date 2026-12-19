@@ -1,91 +1,33 @@
 {
-  "_source": "Cover photo: Pixabay 6828341 (https://pixabay.com/photos/cafe-service-indoors-interior-design-6828341/), Pixabay Content License; end photo: Pixabay 2583442 (https://pixabay.com/photos/woman-office-workspace-laptop-2583442/), Pixabay Content License",
+  "_source": "Cover photo: Pixabay 6828341 (https://pixabay.com/photos/cafe-service-indoors-interior-design-6828341/); end photo: Pixabay 2583442 (https://pixabay.com/photos/woman-office-workspace-laptop-2583442/). Pixabay Content License.",
   "cover": {
     "bg": "../assets/pixabay-6828341-cafe.jpg",
     "focus": "center 60%",
+    "eyebrow": "Lead leaks",
     "l1": "Where small businesses",
-    "l2": "quietly *lose* leads",
-    "sub": "5 common leaks, and the simple fix for each one."
+    "l2": "quietly *lose* leads.",
+    "pill": "Swipe for the 5 fixes"
   },
   "slides": [
-    {
-      "kicker": "Leak 1",
-      "title": "Calls that come in *after hours*",
-      "rows": [
-        [
-          "The leak",
-          "The shop is closed, the phone rings, and the caller tries the next business on the list."
-        ],
-        [
-          "The fix",
-          "An AI receptionist answers 24/7, books the appointment and sends you the details."
-        ]
-      ]
-    },
-    {
-      "kicker": "Leak 2",
-      "title": "Website questions *nobody answers*",
-      "rows": [
-        [
-          "The leak",
-          "A visitor has one quick question, finds no answer and leaves the site."
-        ],
-        [
-          "The fix",
-          "A website chatbot trained on your services answers instantly and collects contact details."
-        ]
-      ]
-    },
-    {
-      "kicker": "Leak 3",
-      "title": "Follow-ups that *never happen*",
-      "rows": [
-        [
-          "The leak",
-          "A quote goes out, life gets busy, and nobody checks back in."
-        ],
-        [
-          "The fix",
-          "Automatic follow-up emails or texts go out on a schedule you set."
-        ]
-      ]
-    },
-    {
-      "kicker": "Leak 4",
-      "title": "Leads scattered *everywhere*",
-      "rows": [
-        [
-          "The leak",
-          "Enquiries sit across email, DMs, forms and voicemail. Some get missed."
-        ],
-        [
-          "The fix",
-          "One automated pipeline that collects every new lead in a single place."
-        ]
-      ]
-    },
-    {
-      "kicker": "Leak 5",
-      "title": "Appointments that *no-show*",
-      "rows": [
-        [
-          "The leak",
-          "Booked customers forget, and the time slot is lost."
-        ],
-        [
-          "The fix",
-          "Automatic reminders by text or email, with an easy way to reschedule."
-        ]
-      ]
-    }
+    {"problem": "Calls after hours go unanswered.", "fix": "Answer every call, 24/7.",
+     "text": "An AI receptionist picks up, books the appointment and sends you the details."},
+    {"problem": "Website questions get no reply.", "fix": "Instant website replies.",
+     "text": "A chatbot trained on your services replies in seconds and collects contact details."},
+    {"problem": "Quotes go out. Nobody follows up.", "fix": "Automatic follow-ups.",
+     "text": "Friendly emails or texts go out on a schedule you choose, automatically."},
+    {"problem": "Leads are scattered everywhere.", "fix": "One simple pipeline.",
+     "text": "Every enquiry from email, DMs, forms and voicemail lands in one place."},
+    {"problem": "Booked customers don't show up.", "fix": "Automatic reminders.",
+     "text": "Text or email reminders, with an easy way to reschedule."}
   ],
   "end": {
-    "l1": "Plug the leaks.",
-    "l2": "Keep the *customers.*",
-    "text": "Nexora Studios builds AI receptionists, chatbots and automations that catch the leads your business is already getting.",
-    "cta": "Book a free consultation",
-    "url": "ai.nexorastudios.me",
     "bg": "../assets/pixabay-2583442-cafe-laptop.jpg",
-    "focus": "center 40%"
+    "focus": "center 40%",
+    "eyebrow": "Plug the leaks",
+    "l1": "Keep the leads",
+    "l2": "you *already* get.",
+    "text": "Nexora Studios builds AI receptionists, chatbots and automations for small businesses.",
+    "cta": "Book a free consultation",
+    "url": "ai.nexorastudios.me"
   }
 }
