@@ -221,6 +221,35 @@ Fallback (unchanged): quality first. If Google Flow or another generation tool i
 good enough, use a stock source that passes the selection rules; otherwise hold the slot ("Planned") and give Daniyal
 ready-to-use Google Flow prompts in the weekly report. Never publish weaker content just to fill a slot.
 
+## Authenticity and engagement (approved by Daniyal 2026-12-19; applies on top of everything above)
+
+Never generate or publish fictional founder photos, testimonials, reviews, client names, client results or case
+studies. Everything below uses real material only.
+
+- Links on Facebook: put an external link in roughly one of every 2-3 Facebook captions. The other posts end with a
+  question, "message us", a poll prompt, "save this for later" or (only when relevant) the demo line. Track link vs
+  no-link posts in tools/social/performance.md and adjust the ratio based on actual results; report any change.
+- Founder-led post: one authentic post per month on the Nexora Studios Facebook page, in Daniyal's own voice
+  ("why I started Nexora", a lesson from a build, a tip he uses), using a real photograph Daniyal provides.
+  Store provided photos in tools/social/assets/founder/ and record which one was used. The existing headshot
+  content/media/author/muhammad-daniyal.webp may be used only if Daniyal confirms it for that post. If no suitable
+  real photo is available, do not substitute anything: keep the slot "Needs you", draft the caption, and ask for the
+  photo in the report. Never generate, edit into, or stage an AI image of Daniyal.
+- Open-ended questions: add a genuine, relevant question to invite comments when it fits the post (for example
+  "What do customers ask you most?"). Not on every caption, never forced or clickbait.
+- Case studies and testimonials: reserved format, used only with a real client, real details and the client's
+  permission (recorded in the posts file). When one becomes available, give it priority in the next free image or
+  carousel slot. Until then, never fill this format with invented content.
+- Reviews: every weekly report includes a short reminder to collect authentic reviews (Facebook page, Clutch,
+  Google) from real clients or contacts who used Nexora's work, with a ready-to-send request message.
+- Comments and messages: each weekly run checks for unanswered comments and messages it can see (Buffer, the
+  calendar's "Replies" sheet and anything Daniyal shared) and flags them in the report. The approval process does not
+  change: drafts go in the "Replies" sheet and nothing is posted without Daniyal's approval; never post comments or
+  messages on LinkedIn with browser automation.
+- "Needs you" list: the weekly report has a separate section for everything that needs Daniyal personally or a real
+  asset only he can provide: founder photos, poll posts, Instagram uploads, comment approvals, review requests,
+  case-study permissions, and slots held for Google Flow.
+
 ## Caption guidelines (approved 2026-12-19; apply to every post)
 
 - Start with a short, relatable hook about a real business problem (one line).
@@ -241,7 +270,8 @@ ready-to-use Google Flow prompts in the weekly report. Never publish weaker cont
 
 ## Links
 
-- Facebook: may link https://ai.nexorastudios.me/ pages (contact: /contact/).
+- Facebook: may link https://ai.nexorastudios.me/ pages (contact: /contact/), but only in about one of every 2-3
+  Facebook posts (see "Authenticity and engagement"); adjust the ratio when performance data shows a difference.
 - LinkedIn: LinkedIn shows a "possible malicious content" warning for ai.nexorastudios.me (reported to LinkedIn).
   Until a check shows the plain "You're leaving LinkedIn" page for it, do not put ai.nexorastudios.me links in LinkedIn posts.
   Use "Message us" or "link on our page" instead.
