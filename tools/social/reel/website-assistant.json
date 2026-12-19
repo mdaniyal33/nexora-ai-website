@@ -1,0 +1,64 @@
+{
+ "_source": "Google Flow (Veo 3.1 Lite, mdaniyal.skd account), project Dec 19 - 21:47; 1080p upscales",
+ "clips": [
+  {
+   "file": "<Woman_typing_message_on_phone_3a35761d_1080p.mp4>",
+   "start": 0.3,
+   "dur": 6.8
+  },
+  {
+   "file": "<Woman_reading_phone_on_sofa_87435c9f_1080p.mp4>",
+   "start": 0.3,
+   "dur": 5.2
+  },
+  {
+   "file": "<Bakery_owner_smiling_at_phone_81d8284a_1080p.mp4>",
+   "start": 2.0,
+   "dur": 5.9
+  }
+ ],
+ "fade": 0.5,
+ "captions": [
+  {
+   "l1": "11 PM. A customer",
+   "l2": "has a *question.*",
+   "start": 0.6,
+   "end": 3.3
+  },
+  {
+   "l1": "Your shop is closed.",
+   "l2": "Your website *isn't.*",
+   "start": 3.6,
+   "end": 6.2
+  },
+  {
+   "l1": "The answer arrives",
+   "l2": "in *seconds.*",
+   "start": 6.7,
+   "end": 8.9
+  },
+  {
+   "l1": "Details captured.",
+   "l2": "Call *booked.*",
+   "start": 9.1,
+   "end": 11.2
+  },
+  {
+   "l1": "You wake up to",
+   "l2": "a new *customer.*",
+   "start": 11.9,
+   "end": 16.5
+  }
+ ],
+ "end": {
+  "lines": [
+   "AI Website Assistants",
+   "for *Small Businesses*"
+  ],
+  "pre": "Get one for your website:",
+  "pill": "Book a free call",
+  "url": "ai.nexorastudios.me",
+  "dur": 4.6
+ },
+ "music": "auto"
+}

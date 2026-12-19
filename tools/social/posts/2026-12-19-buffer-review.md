@@ -9,11 +9,12 @@ Queued posts reviewed: 6 (Dec 21 x3, Dec 23 x3). Dates, times and channels uncha
 
 ## Dec 21: website AI assistant (FB page, LI page, LI profile)
 - Captions rewritten (they fit both the current demo video and the replacement reel).
-- Video NOT yet compliant: the queued asset is a 16:9 screen recording of the chat window. Pixabay stock footage was
-  checked and did not meet the video standard. HELD FOR GOOGLE FLOW: replace the video in all three posts before
-  Dec 21 7:00 PM PKT.
+- Video replaced (2026-12-19): the old 16:9 screen recording was swapped in all three posts for
+  "Nexora website assistant reel.mp4" (21 s, 1080x1920), made in Google Flow (Veo 3.1 Lite, 4 clips / 40 credits,
+  shot 1 reshot for character continuity) and built with make_reel.py (spec reel/website-assistant.json).
+  Facebook post type set to "reel"; LinkedIn native video. Pixabay stock footage had been checked first and rejected.
 
-### Google Flow prompts (Veo, 9:16, 8 s each; no text, no subtitles, phone screens never visible)
+### Google Flow prompts (used; final shot 1 reshot as a South Asian woman, early 30s, cream cable-knit sweater, fairy lights, to match shot 2) (Veo, 9:16, 8 s each; no text, no subtitles, phone screens never visible)
 1. Cinematic photoreal vertical video, 11 PM in a cozy dim living room lit by one warm lamp. A woman in her early 30s
    with shoulder-length dark hair, cream knit sweater, sits on a sofa looking at her phone, slightly unsure, then types
    a short message. Shallow depth of field, warm tungsten light, slow push-in, natural room tone. No text, no subtitles,
