@@ -12,6 +12,8 @@ The procedure the weekly social agent follows. Daniyal (founder) approved the pl
   10 scheduled posts per channel at a time. Channels: Facebook page "Nexora Studios",
   LinkedIn page "Nexora Studios", LinkedIn profile "Muhammad Daniyal". Get channel ids with list_channels.
 - **Post copy:** tools/social/posts/YYYY-MM-DD.md, one file per calendar day, with the text for each channel.
+- **Benchmarks and research:** tools/social/samples/ (approved samples), tools/social/research/ (Enterprise 47 review),
+  tools/social/performance.md (results log).
 - **Graphics:** tools/social/assets/. Photo posts: background photo from Google Flow + text overlay with make_photo_post.py (see "Image guidelines"). Carousels: make_carousel.py (see "Carousel guidelines"). Older flat graphics: make_week1_graphics.py.
 
 ## Brand and voice
@@ -24,6 +26,8 @@ The procedure the weekly social agent follows. Daniyal (founder) approved the pl
 
 ## Image guidelines (approved by Daniyal 2026-12-19; apply to every image post)
 
+(See also "Creative refresh" below: approved samples, optional label/chips/tagline, and the new educational formats.)
+
 - Premium, human-centric, photorealistic lifestyle photography: real people in relatable small-business scenes
   (owners serving customers, clinics, salons, cafes, trades, offices, shops, also buildings and nature where it fits).
 - Cinematic warm lighting, natural expressions, professional composition, shallow depth of field. Leave calm, darker
@@ -35,6 +39,9 @@ The procedure the weekly social agent follows. Daniyal (founder) approved the pl
 - Default size 1080x1350 (4:5) unless the format needs otherwise (e.g. 9:16 for vertical video).
 - Avoid: cluttered layouts, chat bubbles, grid backgrounds, interface mockups, technical diagrams, robots,
   generic "AI brain/circuit" illustrations, text-only graphics.
+  Exception (Daniyal, 2026-12-19): the educational/demo formats listed under "Creative refresh" (real AI demos,
+  screen recordings, workflow diagrams, educational graphics, before/after) are allowed when designed in Nexora's
+  brand style. Robots and generic AI-brain art stay banned everywhere.
 - Inspiration: Enterprise 47's social creatives (visual hierarchy, photography, composition). Never copy their designs or wording.
 - Variety: change the business type, setting, people, time of day and composition from post to post so the feed
   never repeats, while the logo, colors, typography and layout stay consistent.
@@ -63,6 +70,8 @@ The procedure the weekly social agent follows. Daniyal (founder) approved the pl
 
 ## Video guidelines (approved by Daniyal 2026-12-19; apply to every video post)
 
+(See also "Creative refresh" below: hooks within the first second, 10-15 s and 20-30 s lengths, demo/screen-recording reels.)
+
 Quality reference: tools/social/assets/Nexora AI receptionist reel.mp4 (24 s, 9:16). Match its look and polish; adapt
 the story, footage, people, setting and messaging to each topic, and never repeat the same story or setting twice in a row.
 
@@ -79,7 +88,7 @@ the story, footage, people, setting and messaging to each topic, and never repea
 - Audio: the footage's natural sound (room tone, effects, short dialogue) plus subtle background music with commercial
   rights. make_reel.py's "music": "auto" generates an original ambient bed (no licensing issues); a licensed track
   (e.g. Pixabay Music) may be used instead, recorded with its source in the posts file.
-- Specs: 20-30 s by default, 1080x1920, 9:16, MP4 (H.264 + AAC, faststart), for Facebook/Instagram Reels and LinkedIn.
+- Specs: 20-30 s by default (10-15 s short reels are also approved, see "Creative refresh"), 1080x1920, 9:16, MP4 (H.264 + AAC, faststart), for Facebook/Instagram Reels and LinkedIn.
 
 Production workflow
 1. Footage source, in this order: Google Flow (Veo, in Daniyal's Chrome; 9:16, 1080p download) or another available
@@ -96,6 +105,8 @@ Production workflow
 5. In Buffer, post videos as reels where supported (Facebook metadata.facebook.type "reel"); LinkedIn as a native video.
 
 ## Carousel guidelines (approved by Daniyal 2026-12-19; apply to every carousel post)
+
+(See also "Creative refresh" below: optional chips on content slides, approved sample carousel.)
 
 - Visual benchmark: the approved "Where small businesses quietly lose leads" carousel
   (tools/social/assets/carousel-lead-leaks/, spec tools/social/carousel/example-lead-leaks.json). Every new carousel
@@ -135,6 +146,80 @@ Production workflow
   Meta Business Suite (list it in the weekly report).
 - If no cover photo meets the image standard, hold the slot ("Planned") and put a Google Flow cover prompt in the report.
   Never publish a weaker carousel just to fill a slot.
+
+## Creative refresh (approved by Daniyal 2026-12-19; applies to every post, on top of the guidelines above)
+
+Research: tools/social/research/enterprise47-review-2026-12-19.md (full review of the Enterprise 47 page).
+Goal: outperform Enterprise 47 in visual quality, originality, educational value, credibility, engagement and lead
+generation. Use them as a benchmark, never a template: never copy their designs, wording, layouts, colors or tagline.
+
+Approved quality benchmarks (match this level; adapt everything to each topic)
+- Image: tools/social/samples/Nexora sample image post.jpg (auto shop at dusk, label + chips + tagline).
+- Carousel: tools/social/samples/carousel-ai-receptionist-call/ (spec tools/social/carousel/sample-ai-receptionist-call.json)
+  and the earlier approved carousel tools/social/assets/carousel-lead-leaks/.
+- Reel: tools/social/samples/Nexora sample reel no-show reminders.mp4 (21 s, spec reel/sample-no-show-reminders.json)
+  and the earlier approved tools/social/assets/Nexora AI receptionist reel.mp4.
+- Captions: tools/social/samples/2026-12-19-samples.md (Facebook/Instagram and LinkedIn versions).
+
+Design
+- Optional elements, used only when they help (never on every post, to avoid repetitive designs): a small orange
+  eyebrow label above the headline, 2-3 benefit chips, and the footer tagline "AI automation for small businesses".
+  Photo posts: make_photo_post.py ... --eyebrow "After hours" --chips "Answers 24/7|Books the job|Texts you a summary"
+  (with --chips, the footer shows the tagline instead of the benefits line). Carousel slides: "chips": [...] per slide.
+  Without these options the builders produce the original approved layouts.
+- Mobile readability: every headline, supporting line, chip and URL must be readable on a phone. Keep supporting text
+  at the builders' default sizes or larger, put text on calm or darkened areas only, and view each final image at
+  about 400 px wide before using it; if anything is hard to read, shorten it or move it.
+- Creative variety with a consistent identity: vary industries, people, settings, time of day, compositions, formats
+  and layouts; keep the logo, colors (deep green, mint #8EF0C5, orange #FF7A3D), fonts and tone constant.
+
+Formats to rotate in (alongside photo posts, carousels and cinematic reels)
+- Real AI demonstrations: e.g. a screen recording of the website chatbot on ai.nexorastudios.me answering a question,
+  or a short clip/audio of the AI receptionist demo line. Record real product behavior only; never fake a demo.
+  Screen recordings can be made with Playwright (record_video) in the cloud run. Present them inside the brand frame
+  (logo, captions, end card), 9:16 for reels.
+- Workflow diagrams and educational graphics: simple, branded, readable on a phone (e.g. "missed call -> AI answers ->
+  booking -> summary"), built as HTML in the brand style and rendered with Playwright, or as carousel slides.
+- Before/after comparisons: a split image (two photos, "Before"/"After" labels) or a "compare" carousel slide.
+- Behind the scenes: how Nexora builds and tests an automation (screens, notes, checklists). Real work only; never
+  show client names or data.
+- Polls (A-D) and myth vs fact posts where they fit the calendar.
+
+Topics and industries
+- Rotate across all Nexora services: AI receptionists, website chatbots, business/workflow automation, marketing
+  automation, AI creative studio, dashboards and reporting, custom AI solutions.
+- Rotate target industries: home services and trades, auto repair, salons and barbers, clinics (dental, physio, med
+  spa), restaurants and cafés, retail and e-commerce, real estate, professional services, fitness. Avoid the same
+  industry two posts in a row. Seasonal hooks are welcome when real.
+
+Video
+- The hook appears as on-screen text within the first second (first caption starts at 0.2-0.4 s).
+- Lengths: experiment with short 10-15 s reels (1-2 shots, 2-3 captions, shorter end card) and 20-30 s story reels;
+  note which length was used in the posts file so performance can be compared.
+- Consistency: keep characters (face, hair, age, clothing) and environments consistent across all shots of a video.
+  Describe each person and place identically in every prompt; check every clip and reject or reshoot shots where a
+  person or setting changes. Also reject clothing logos, readable signs and burned-in text.
+
+Captions
+- Natural, benefit-focused, varied hooks (timed micro-scene, question, before/after contrast, myth vs fact, quick
+  tip), short paragraphs or ✅ lists, one relevant CTA, 3-5 hashtags (approved style above stays).
+- Reassure about control where it fits ("you decide what it handles", "urgent calls still come to you").
+- No unsupported statistics, exaggerated promises or guaranteed business outcomes. Use "can", "helps", "fewer",
+  never "guaranteed", "double your revenue" or invented numbers.
+- CTA rotation: book a free consultation (Facebook link: https://ai.nexorastudios.me/contact/; LinkedIn: "message us"),
+  read a relevant blog guide, comment on a poll, or call the AI receptionist demo line +1 (332) 220-1890. Use the
+  demo number only when the post is about calls, phone answering or the AI receptionist.
+
+Performance
+- Each weekly run, check available performance data before planning: Buffer get_aggregated_post_metrics and
+  list_posts with includeMetrics (if the Buffer scope allows it), plus any metrics in the calendar. Record the
+  findings in tools/social/performance.md (date, post, format, length, hook type, industry, reactions, comments,
+  shares, impressions where available) and use them to adjust hooks, formats, lengths and topics. With little data,
+  say so and keep experimenting; never invent numbers.
+
+Fallback (unchanged): quality first. If Google Flow or another generation tool is unavailable or the result is not
+good enough, use a stock source that passes the selection rules; otherwise hold the slot ("Planned") and give Daniyal
+ready-to-use Google Flow prompts in the weekly report. Never publish weaker content just to fill a slot.
 
 ## Caption guidelines (approved 2026-12-19; apply to every post)
 
