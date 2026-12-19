@@ -10,6 +10,7 @@ Spec:
     {kind:"point", label, title, text}          unnumbered idea (myth vs fact, comparisons, key points)
     {kind:"photo", bg, focus?, label, title, text}   a cinematic photo slide mid-carousel (use at most one)
     {kind:"compare", title, a_label, a_text, b_label, b_text}   before/after or option A vs option B
+  Any content slide may add chips: ["24/7", "Your greeting"] (2-3 short tags shown above the footer).
   Headlines about 5 words, supporting text about 15 words at most.
   end: {bg, focus?, eyebrow, l1, l2 (mint), text, cta, url?}
 Needs playwright + chromium + Pillow. Look at every slide before using it."""
@@ -67,6 +68,8 @@ body{position:relative;font-family:IN;color:#fff;background:#07120E}
 .cmp .b .sl{color:#8EF0C5}
 .cmp .st{font-family:IT;font-weight:700;font-size:64px;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
 .cmp .a .st{color:rgba(255,255,255,.8)}
+.chips{position:absolute;left:80px;right:80px;bottom:150px;display:flex;flex-wrap:wrap;gap:12px;z-index:3}
+.chip{padding:12px 22px;border-radius:999px;background:rgba(142,240,197,.08);border:1px solid rgba(142,240,197,.4);font-size:25px;font-weight:600;color:#fff}
 /* photo slides */
 .photo{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat}
 .ovc{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,12,.92) 0%,rgba(6,16,12,.7) 24%,rgba(6,16,12,.18) 46%,rgba(6,16,12,0) 60%,rgba(6,16,12,.35) 78%,rgba(6,16,12,.9) 100%)}
@@ -120,6 +123,8 @@ for k, s in enumerate(spec['slides'], 1):
 <div class="txt">{t(s['text'])}</div></div>'''
     else:
         sys.exit(f'unknown slide kind: {kind}')
+    if s.get('chips'):
+        body += '<div class="chips">' + ''.join(f'<span class="chip">{t(c)}</span>' for c in s['chips']) + '</div>'
     pages.append(page(body, k))
 e = spec['end']
 pages.append(page(f'''{photo(e, 'e.jpg', 'ove')}<div class="eye">{t(e.get('eyebrow', ''))}</div>
@@ -133,8 +138,8 @@ with sync_playwright() as p:
         (tmp / f'p{i}.html').write_text(h); pg.goto((tmp / f'p{i}.html').as_uri()); pg.wait_for_timeout(500)
         bad = pg.evaluate("""() => { const foot=document.querySelector('.foot').getBoundingClientRect().top;
           const st=document.querySelector('.stack'); if (st && st.scrollHeight>st.clientHeight+2) return 1;
-          return [...document.querySelectorAll('h1,.stack > *,.mid,.etext,.cta,.pill')].filter(e=>{const r=e.getBoundingClientRect();
-            return r.right>1030||r.bottom>foot-10||r.top<170}).length}""")
+          const ch=document.querySelector('.chips'); const lim=ch?ch.getBoundingClientRect().top:foot; return [...document.querySelectorAll('h1,.stack > *,.mid,.etext,.cta,.pill')].filter(e=>{const r=e.getBoundingClientRect();
+            return r.right>1030||r.bottom>(e.closest('.stack')?lim:foot)-10||r.top<170}).length}""")
         if bad: warn.append(i + 1)
         f = out / f'slide-{i+1:02d}.jpg'; pg.screenshot(path=str(f), type='jpeg', quality=93); files.append(f)
     b.close()

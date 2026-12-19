@@ -1,0 +1,64 @@
+{
+ "_source": "Google Flow (Veo 3.1 Lite), project Dec 19 - 22:20; 1080p upscales; shot 3 reshot for continuity",
+ "clips": [
+  {
+   "file": "<physio-8am.mp4>",
+   "start": 0.2,
+   "dur": 4.3
+  },
+  {
+   "file": "<kitchen-reminder.mp4>",
+   "start": 1.0,
+   "dur": 7.0
+  },
+  {
+   "file": "<physio-welcome.mp4>",
+   "start": 0.3,
+   "dur": 6.5
+  }
+ ],
+ "fade": 0.5,
+ "captions": [
+  {
+   "l1": "8 AM. Another empty",
+   "l2": "*appointment.*",
+   "start": 0.3,
+   "end": 3.7
+  },
+  {
+   "l1": "Now a friendly reminder",
+   "l2": "goes out the day *before.*",
+   "start": 4.2,
+   "end": 7.0
+  },
+  {
+   "l1": "One tap to confirm",
+   "l2": "or *reschedule.*",
+   "start": 7.3,
+   "end": 10.4
+  },
+  {
+   "l1": "Next morning,",
+   "l2": "she's *right on time.*",
+   "start": 11.0,
+   "end": 13.6
+  },
+  {
+   "l1": "Fewer no-shows.",
+   "l2": "*Fuller days.*",
+   "start": 13.9,
+   "end": 16.4
+  }
+ ],
+ "end": {
+  "lines": [
+   "Automatic Reminders",
+   "for *Small Businesses*"
+  ],
+  "pre": "Fill your calendar, not your inbox:",
+  "pill": "Book a free call",
+  "url": "ai.nexorastudios.me",
+  "dur": 4.6
+ },
+ "music": "auto"
+}

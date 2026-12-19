@@ -1,0 +1,74 @@
+{
+  "_source": "Cover and closing photos: Google Flow (Nano Banana 3), generated 2026-12-19 for Nexora Studios.",
+  "cover": {
+    "bg": "../assets/flow-salon-cover.jpg",
+    "focus": "center 70%",
+    "eyebrow": "AI receptionist",
+    "l1": "Phone ringing",
+    "l2": "mid-*haircut?*",
+    "pill": "Swipe through one call"
+  },
+  "slides": [
+    {
+      "kind": "step",
+      "label": "First ring",
+      "title": "It answers in your business name.",
+      "text": "A friendly greeting, day or night, even when you're mid-appointment.",
+      "chips": [
+        "24/7",
+        "Your greeting"
+      ]
+    },
+    {
+      "kind": "step",
+      "label": "The details",
+      "title": "It asks the right questions.",
+      "text": "Name, what they need, how urgent it is and the best time to reach them.",
+      "chips": [
+        "Name",
+        "Service",
+        "Urgency"
+      ]
+    },
+    {
+      "kind": "step",
+      "label": "The booking",
+      "title": "It books the appointment.",
+      "text": "Straight into your calendar, with a confirmation text to the caller.",
+      "chips": [
+        "Your calendar",
+        "Confirmation"
+      ]
+    },
+    {
+      "kind": "step",
+      "label": "Urgent calls",
+      "title": "It passes urgent calls to you.",
+      "text": "Anything that needs a person goes straight to you or your team.",
+      "chips": [
+        "Human handoff"
+      ]
+    },
+    {
+      "kind": "step",
+      "label": "The summary",
+      "title": "It texts you a short summary.",
+      "text": "Who called, what they need and what was booked, ready when you're free.",
+      "chips": [
+        "Caller",
+        "Request",
+        "Booking"
+      ]
+    }
+  ],
+  "end": {
+    "bg": "../assets/flow-salon-closing.jpg",
+    "focus": "center 60%",
+    "eyebrow": "Hear it yourself",
+    "l1": "Busy hands.",
+    "l2": "Every call *answered.*",
+    "text": "Call our AI receptionist demo line and hear how it handles a real booking.",
+    "cta": "Call +1 (332) 220-1890",
+    "url": "ai.nexorastudios.me"
+  }
+}
