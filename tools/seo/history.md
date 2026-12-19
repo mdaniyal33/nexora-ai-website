@@ -2,6 +2,10 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2026-12-20: manual indexing check (Search Console URL inspection, Daniyal's request)
+- All 6 checked articles show "URL is on Google / Page is indexed" (HTTPS ok, 1 valid breadcrumb each): ai-for-small-business, what-claude-can-do-for-a-small-business, chatgpt-for-small-business, best-ai-receptionist-for-small-business, ai-receptionist-for-law-firms, ai-news-small-business-2026-12-18. No indexing requests needed.
+- Closed: indexing status of the 2 older articles (unconfirmed since the re-request) and the 4 newest articles (never checked). Overview shows 24 indexed, 0 not indexed.
+
 ## 2026-12-19: monitor run
 - Rankings: no new data. Ubersuggest still holds the 2026-12-14 reading (next refresh 2026-12-21), so no rows were added to rankings.csv. In the top 100: nexora studios 39, claude for business pricing 69, claude ai for business 74, claude ai for small business 74. 19 not in the top 100; 2 with no reading (unstable): ai automation for small business, ai readiness assessment. No movers.
 - Search Console: not read (no browser tools in this run), so no impressions, clicks, new queries or indexing counts.
