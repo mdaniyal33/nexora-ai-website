@@ -30,3 +30,11 @@ Captions: "11 PM. A customer/has a *question.*" · "Your website/answers. *Insta
 · "You wake up to/a new *customer.*". End card: "AI Website Assistants" / "for *Small Businesses*",
 pre "See ours in action:", pill "ai.nexorastudios.me". Music "auto". 20-30 s, 1080x1920.
 In Buffer: Facebook metadata type "reel"; LinkedIn native video.
+
+## Second review against the updated playbook (2026-12-20, 00:10 PKT)
+- Updated: Dec 21 Facebook (link removed; open question + "send us a message" CTA; reel captions can't use links anyway),
+  Dec 23 LinkedIn page (CTA rotated from "message us" to an open question).
+- Unchanged (already compliant): Dec 21 LinkedIn page, Dec 21 LinkedIn profile, Dec 23 Facebook (keeps the blog-guide
+  link: 1 of 2 Facebook posts this week has a link), Dec 23 LinkedIn profile.
+- Assets unchanged: website assistant reel (hook at 0.6 s, 1080x1920, consistent characters) and the Dec 23 photo post.
+- No paid generation used. Nothing needs Daniyal's involvement for these six posts.
