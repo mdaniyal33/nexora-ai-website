@@ -61,6 +61,40 @@ The procedure the weekly social agent follows. Daniyal (founder) approved the pl
   report, and he will have it made in Google Flow via chat. Every final creative uses make_photo_post.py and follows
   these guidelines.
 
+## Video guidelines (approved by Daniyal 2026-12-19; apply to every video post)
+
+Quality reference: tools/social/assets/Nexora AI receptionist reel.mp4 (24 s, 9:16). Match its look and polish; adapt
+the story, footage, people, setting and messaging to each topic, and never repeat the same story or setting twice in a row.
+
+- Premium, cinematic, human-centric, photorealistic footage: real-looking people with natural movement and expressions in
+  relatable small-business scenarios (shops, clinics, salons, trades, offices, home). Cinematic warm lighting, professional
+  angles, close-ups, smooth camera moves, natural crossfades. Full-screen video footage only: no static slides,
+  animated presentations, grid backgrounds, animated phone icons, chat bubbles, robots or text-heavy screens.
+- Story: a real business problem -> the practical AI solution -> the relief/result -> CTA. 3-4 shots of 5-8 s.
+  Keep the same main character consistent across shots (same person, hair, clothes); describe them identically in
+  every prompt, or reuse the first shot as an ingredient/reference.
+- Text: short two-line captions at the lower left (line 1 white, line 2 mint, one orange word), changing every 2-4 s;
+  official logo + "Nexora Studios" top-left; subtle dark gradient top and bottom; end card with logo, two-line headline,
+  a CTA (e.g. "Try our AI receptionist:" + "+1 (332) 220-1890" pill, or "Book a free AI call") and ai.nexorastudios.me.
+- Audio: the footage's natural sound (room tone, effects, short dialogue) plus subtle background music with commercial
+  rights. make_reel.py's "music": "auto" generates an original ambient bed (no licensing issues); a licensed track
+  (e.g. Pixabay Music) may be used instead, recorded with its source in the posts file.
+- Specs: 20-30 s by default, 1080x1920, 9:16, MP4 (H.264 + AAC, faststart), for Facebook/Instagram Reels and LinkedIn.
+
+Production workflow
+1. Footage source, in this order: Google Flow (Veo, in Daniyal's Chrome; 9:16, 1080p download) or another available
+   AI video generator; or high-quality, commercially licensed stock video (Pixabay videos API: same key as photos,
+   https://pixabay.com/api/videos/?key=$PIXABAY_KEY&q=...; use the "large" 1080x1920+ files or crop landscape 4K/1080p
+   to 9:16; same selection rules as photos: adults only, no logos/readable text, sharp, cinematic, on-topic).
+2. Check every clip frame by frame before using it: reject warped faces/hands, inconsistent characters, and burned-in
+   subtitles or fake text (AI video sometimes adds them near the bottom; crop them out or reject the clip).
+3. Build with: python3 tools/social/reel/make_reel.py spec.json out.mp4 (see reel/example-ai-receptionist.json),
+   then look at frames across the whole video (captions readable, nothing cut off, end card clean).
+4. If no source gives footage that meets this standard, do not publish a weaker video: hold the slot ("Planned") and
+   put a ready-to-use Google Flow prompt (one per shot, plus captions and end card text) in the weekly report.
+   Never compromise video quality just to complete a scheduled post.
+5. In Buffer, post videos as reels where supported (Facebook metadata.facebook.type "reel"); LinkedIn as a native video.
+
 ## Caption guidelines (approved 2026-12-19; apply to every post)
 
 - Start with a short, relatable hook about a real business problem (one line).

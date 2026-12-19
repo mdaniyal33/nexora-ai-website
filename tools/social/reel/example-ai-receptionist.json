@@ -1,0 +1,7 @@
+{"clips":[{"file":"<scene1.mp4>","start":0.3,"dur":7.2},{"file":"<scene2.mp4>","start":0.3,"dur":6.7,"crop":"585:1040:67:20","volume":1.0},{"file":"<scene3.mp4>","start":0.5,"dur":7.1}],
+ "fade":0.5,
+ "captions":[{"l1":"Shop's closed.","l2":"Day's done.","start":0.6,"end":3.45},{"l1":"Then a new customer","l2":"*calls.*","start":3.7,"end":6.85},
+  {"l1":"Your AI receptionist","l2":"answers. Every time.","start":7.4,"end":10.45},{"l1":"Questions answered.","l2":"Appointment *booked.*","start":10.6,"end":12.95},
+  {"l1":"You get the booking.","l2":"Not the missed call.","start":13.5,"end":19.1}],
+ "end":{"lines":["AI Receptionists","for *Small Businesses*"],"pre":"Try our AI receptionist:","pill":"+1 (332) 220-1890","url":"ai.nexorastudios.me","dur":4.6},
+ "music":"auto"}
