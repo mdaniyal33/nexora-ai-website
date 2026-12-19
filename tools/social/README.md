@@ -95,33 +95,46 @@ Production workflow
    Never compromise video quality just to complete a scheduled post.
 5. In Buffer, post videos as reels where supported (Facebook metadata.facebook.type "reel"); LinkedIn as a native video.
 
-## Carousel guidelines (added at Daniyal's request 2026-12-19; apply to every carousel post)
+## Carousel guidelines (approved by Daniyal 2026-12-19; apply to every carousel post)
 
-- Use carousels for content that needs steps or a list: how-tos, "5 leaks / 5 tasks / 5 signs" breakdowns,
-  before/after workflows, problem -> fix pairs, simple checklists. One idea per slide.
-- 5-7 slides, 1080x1350 (4:5), same brand as the photo posts. Style (refined 2026-12-19; Enterprise 47's carousels
-  are inspiration only, never copy them): minimal, premium, lots of empty space, big type that reads on a phone.
+- Visual benchmark: the approved "Where small businesses quietly lose leads" carousel
+  (tools/social/assets/carousel-lead-leaks/, spec tools/social/carousel/example-lead-leaks.json). Every new carousel
+  should match its quality and feel. Enterprise 47's carousels are inspiration only; never copy them.
+- Keep its look: minimalist and premium, lots of empty space, dark green gradient backgrounds with a very faint grid,
+  bold Inter Tight headlines (white, mint, one orange accent), large outlined mint numbers for numbered topics,
+  realistic cinematic photography on the cover and closing slide, consistent Nexora branding on every slide
+  (logo + name top-left, "02 / 07" counter, progress bar, "Swipe" on all but the last slide), and one clear CTA.
+- Use carousels for content that needs steps or a list: how-tos, problem -> fix breakdowns, "5 signs / 5 tasks",
+  myth vs fact, before/after, comparisons, simple checklists. One idea per slide. 5-7 slides.
+- Adapt the content and layout to each topic instead of repeating the same template. make_carousel.py has these
+  content slide kinds; choose and mix what fits the story:
+  - fix: numbered problem (white) -> orange "THE FIX" label -> fix (mint) -> one sentence (the benchmark's layout)
+  - step: numbered step, tip or sign with one sentence (how-tos, checklists)
+  - point: an unnumbered key idea with a small label (myth vs fact, opinions, key takeaways)
+  - compare: before/after or option A vs option B
+  - photo: one cinematic photo slide mid-carousel (a result or a human moment); at most one per carousel
+  Vary the cover and closing photos, the eyebrow labels, the hooks and the CTA wording too.
+- Slides: 1080x1350 (4:5).
   1. Cover: a cinematic lifestyle photo that follows every "Image guidelines" photo rule (same sources, same checks),
      a small orange eyebrow label, a two-line hook headline (white / mint, one orange word) and a "Swipe for ..." pill.
-  2. Content slides (3-5), one idea each, no content boxes: a big outlined mint number (01, 02...), the problem as a
-     bold white headline (about 5 words), a short orange rule, an orange "THE FIX" label, the fix as a bold mint
-     headline (about 4 words), and one short supporting sentence (about 15 words at most). Soft dark green background
-     with a very faint grid. No icons, robots, chat bubbles, interface mockups, lists or paragraphs.
+  2. Content slides (3-5): headlines about 5 words, supporting text about 15 words at most. No content boxes,
+     icons, robots, chat bubbles, interface mockups, long lists or paragraphs. Big type that reads on a phone.
   3. Closing slide: a second cinematic photo with a dark overlay, eyebrow, two-line summary headline, one sentence on
      what Nexora Studios builds and an orange call-to-action button (book a free consultation, ai.nexorastudios.me).
-- Every slide: logo + name top-left, "02 / 07" counter, progress bar, "Swipe" on all but the last slide.
-- Build with: python3 tools/social/make_carousel.py spec.json OUT_DIR (writes slide-01.jpg... and carousel.pdf;
-  approved style reference: tools/social/carousel/example-lead-leaks.json; spec keys: cover {bg, focus, eyebrow, l1, l2, pill},
-  slides [{problem, fix, text}], end {bg, focus, eyebrow, l1, l2, text, cta}). Look at every slide;
-  fix anything the script warns about (shorten the text). Record photo sources in the spec "_source" field.
-- Practical, accurate content only: no invented statistics, results or claims. Vary topics, structures and photos.
-- Captions follow the "Caption guidelines"; tell readers to swipe through. Facebook/Instagram captions can name the
-  steps briefly; the LinkedIn caption should tease the slides without repeating them all.
+- Build: python3 tools/social/make_carousel.py spec.json OUT_DIR. It exports every slide as a high-quality JPG
+  (slide-01.jpg ...; 1080x1350, the full resolution Facebook and Instagram show for 4:5 posts) and carousel.pdf for
+  LinkedIn. Spec keys and slide kinds are listed at the top of the script. Look at every slide; fix any warning by
+  shortening the text. Record photo sources (Pixabay ids and URLs) in the spec "_source" field.
+- Practical, accurate content only: no invented statistics, results or claims.
+- Captions follow the "Caption guidelines"; tell readers to swipe. Facebook/Instagram captions can name the points
+  briefly; the LinkedIn caption teases the slides without repeating them all.
+  Reference captions: tools/social/posts/carousel-example-lead-leaks.md.
 - Posting: LinkedIn page and profile as a PDF document post (upload carousel.pdf, assets [{document: {id, title}}],
   a short title such as "5 places small businesses lose leads"). Facebook as one post with all slide images
   in order (assets: one image per slide, alt text on each). Instagram: the slide images as a carousel via
   Meta Business Suite (list it in the weekly report).
 - If no cover photo meets the image standard, hold the slot ("Planned") and put a Google Flow cover prompt in the report.
+  Never publish a weaker carousel just to fill a slot.
 
 ## Caption guidelines (approved 2026-12-19; apply to every post)
 

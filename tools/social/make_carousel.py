@@ -1,10 +1,16 @@
 """Nexora carousel: photo-led cover + minimal numbered problem/fix slides + photo CTA slide, 1080x1350 (4:5).
 Usage: python3 tools/social/make_carousel.py spec.json OUT_DIR
 Writes OUT_DIR/slide-01.jpg ... (Facebook / Instagram) and OUT_DIR/carousel.pdf (LinkedIn document post).
-In any text, *word* is orange. Approved example: tools/social/carousel/example-lead-leaks.json
+In any text, *word* is orange. Approved benchmark (Daniyal, 2026-12-19): tools/social/carousel/example-lead-leaks.json
 Spec:
   cover: {bg, focus?("center 40%"), eyebrow, l1, l2 (mint), pill}
-  slides: [{problem, fix, text}]   3-5 slides. problem <= ~5 words, fix <= ~5 words, text <= ~18 words
+  slides: 3-5 items, each one of these kinds (mix them to fit the topic):
+    {kind:"fix",   problem, fix, text}          numbered problem -> fix (default when kind is missing)
+    {kind:"step",  title, text, label?}         numbered step / tip / sign; optional orange label above the title
+    {kind:"point", label, title, text}          unnumbered idea (myth vs fact, comparisons, key points)
+    {kind:"photo", bg, focus?, label, title, text}   a cinematic photo slide mid-carousel (use at most one)
+    {kind:"compare", title, a_label, a_text, b_label, b_text}   before/after or option A vs option B
+  Headlines about 5 words, supporting text about 15 words at most.
   end: {bg, focus?, eyebrow, l1, l2 (mint), text, cta, url?}
 Needs playwright + chromium + Pillow. Look at every slide before using it."""
 import html, json, pathlib, re, shutil, sys, tempfile
@@ -49,6 +55,18 @@ body{position:relative;font-family:IN;color:#fff;background:#07120E}
 .lab{font-size:26px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#FF7A3D;margin-bottom:14px}
 .fix{font-family:IT;font-weight:800;font-size:80px;line-height:1.04;letter-spacing:-.03em;color:#8EF0C5;text-wrap:balance}
 .txt{font-size:40px;line-height:1.38;color:rgba(255,255,255,.74);margin-top:38px;max-width:880px;text-wrap:pretty}
+.ttl{font-family:IT;font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.lab2{font-size:26px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#FF7A3D;margin-bottom:22px}
+.mid{position:absolute;left:80px;right:100px;bottom:170px;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.ovp{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,12,.75) 0%,rgba(6,16,12,.15) 22%,rgba(6,16,12,.2) 40%,rgba(6,16,12,.82) 62%,rgba(6,16,12,.96) 100%)}
+.mid .txt{color:rgba(255,255,255,.88);text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.cmp{display:flex;flex-direction:column;gap:26px;margin-top:70px}
+.cmp .side{padding:40px 0 40px 40px;border-left:6px solid rgba(255,255,255,.18)}
+.cmp .side.b{border-left-color:#8EF0C5}
+.cmp .sl{font-size:26px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:12px}
+.cmp .b .sl{color:#8EF0C5}
+.cmp .st{font-family:IT;font-weight:700;font-size:64px;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.cmp .a .st{color:rgba(255,255,255,.8)}
 /* photo slides */
 .photo{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat}
 .ovc{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,12,.92) 0%,rgba(6,16,12,.7) 24%,rgba(6,16,12,.18) 46%,rgba(6,16,12,0) 60%,rgba(6,16,12,.35) 78%,rgba(6,16,12,.9) 100%)}
@@ -78,10 +96,31 @@ c = spec['cover']
 pages = [page(f'''{photo(c, 'c.jpg', 'ovc')}<div class="eye">{t(c['eyebrow'])}</div>
 <h1><span class="l">{t(c['l1'])}</span><span class="l m">{t(c['l2'])}</span></h1>
 <div class="pill">{t(c['pill'])} <span class="a">&rarr;</span></div>''', 0)]
+DARK = '<div class="bgc"></div><div class="grid"></div>'
+num = 0
 for k, s in enumerate(spec['slides'], 1):
-    pages.append(page(f'''<div class="bgc"></div><div class="grid"></div><div class="stack">
-<div class="num">{k:02d}</div><div class="prob">{t(s['problem'])}</div><div class="rule"></div>
-<div class="lab">The fix</div><div class="fix">{t(s['fix'])}</div><div class="txt">{t(s['text'])}</div></div>''', k))
+    kind = s.get('kind', 'fix')
+    if kind in ('fix', 'step'): num += 1
+    if kind == 'fix':
+        body = f'''{DARK}<div class="stack"><div class="num">{num:02d}</div><div class="prob">{t(s['problem'])}</div><div class="rule"></div>
+<div class="lab">{t(s.get('fix_label', 'The fix'))}</div><div class="fix">{t(s['fix'])}</div><div class="txt">{t(s['text'])}</div></div>'''
+    elif kind == 'step':
+        lab = f'<div class="lab2">{t(s["label"])}</div>' if s.get('label') else ''
+        body = f'''{DARK}<div class="stack"><div class="num">{num:02d}</div>{lab}<div class="ttl">{t(s['title'])}</div><div class="rule"></div>
+<div class="txt" style="margin-top:0">{t(s['text'])}</div></div>'''
+    elif kind == 'point':
+        body = f'''{DARK}<div class="stack" style="justify-content:center"><div class="lab2">{t(s['label'])}</div><div class="ttl" style="font-size:100px">{t(s['title'])}</div>
+<div class="rule"></div><div class="txt" style="margin-top:0">{t(s['text'])}</div></div>'''
+    elif kind == 'compare':
+        body = f'''{DARK}<div class="stack" style="justify-content:center"><div class="ttl">{t(s['title'])}</div><div class="cmp">
+<div class="side a"><div class="sl">{t(s['a_label'])}</div><div class="st">{t(s['a_text'])}</div></div>
+<div class="side b"><div class="sl">{t(s['b_label'])}</div><div class="st">{t(s['b_text'])}</div></div></div></div>'''
+    elif kind == 'photo':
+        body = f'''{photo(s, f'p{k}.jpg', 'ovp')}<div class="mid"><div class="lab2">{t(s['label'])}</div><div class="ttl">{t(s['title'])}</div>
+<div class="txt">{t(s['text'])}</div></div>'''
+    else:
+        sys.exit(f'unknown slide kind: {kind}')
+    pages.append(page(body, k))
 e = spec['end']
 pages.append(page(f'''{photo(e, 'e.jpg', 'ove')}<div class="eye">{t(e.get('eyebrow', ''))}</div>
 <h1><span class="l">{t(e['l1'])}</span><span class="l m">{t(e['l2'])}</span></h1>
@@ -94,7 +133,7 @@ with sync_playwright() as p:
         (tmp / f'p{i}.html').write_text(h); pg.goto((tmp / f'p{i}.html').as_uri()); pg.wait_for_timeout(500)
         bad = pg.evaluate("""() => { const foot=document.querySelector('.foot').getBoundingClientRect().top;
           const st=document.querySelector('.stack'); if (st && st.scrollHeight>st.clientHeight+2) return 1;
-          return [...document.querySelectorAll('h1,.stack > *,.etext,.cta,.pill')].filter(e=>{const r=e.getBoundingClientRect();
+          return [...document.querySelectorAll('h1,.stack > *,.mid,.etext,.cta,.pill')].filter(e=>{const r=e.getBoundingClientRect();
             return r.right>1030||r.bottom>foot-10||r.top<170}).length}""")
         if bad: warn.append(i + 1)
         f = out / f'slide-{i+1:02d}.jpg'; pg.screenshot(path=str(f), type='jpeg', quality=93); files.append(f)
