@@ -109,3 +109,15 @@ overlapping, and paste the Markdown lines it prints into the article.
 
 At the end, send Daniyal a short message: the title, the link (or "saved as a draft" with the approval steps),
 the main keyword, and anything that needs his attention. In review mode, also send a PDF preview of the article.
+
+## Standing preferences (carried over from the Nexora Studios project, 2026-12-21)
+
+These come from Daniyal's earlier instructions and add to the rules above.
+
+- Writing: natural, human and plain, like a knowledgeable person explaining something to a busy owner. In reports to
+  Daniyal, explain anything technical in simple, non-technical words.
+- Location: keep Daniyal's personal location (city or country) out of articles, author text, images and page copy unless
+  he explicitly asks for it. Don't make up a location either: never say or suggest that Nexora Studios is based in the US
+  or anywhere else. Saying who we serve ("small businesses in the US and UK") is fine.
+- Google Flow: when you write a Google Flow prompt for Daniyal, or Flow is used, it is done in his paid Google account,
+  not his older free one. If it's unclear which account to use, ask him; never put account emails in this repo.

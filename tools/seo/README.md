@@ -20,3 +20,10 @@ Used by the Claude scheduled task "Nexora SEO monitor" (every second day). Not p
 4. Every 7 days (if the last "full audit" entry in history.md is 7+ days old) also run PageSpeed Insights for the home page and the newest article (mobile), and record the scores.
 5. Write a history.md entry, commit rankings.csv + history.md and push.
 6. Report to Daniyal.
+
+## Standing preferences (carried over from the Nexora Studios project, 2026-12-21)
+
+- Reports to Daniyal: plain, non-technical words; say what changed and what (if anything) he needs to do.
+- Location: when fixing titles, descriptions, schema or page text, never add Daniyal's personal location (city or
+  country) or claim a location for Nexora Studios (US or anywhere else) unless he explicitly asks. Leave existing
+  wording about who we serve ("small businesses in the US and UK") as it is.

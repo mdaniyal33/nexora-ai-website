@@ -293,3 +293,18 @@ studies. Everything below uses real material only.
 - Meta Business Suite automations handle the first reply to Facebook/Instagram messages.
 - Comment replies: the agent drafts replies; Daniyal approves before anything is posted.
   Never post comments or messages on LinkedIn with browser automation.
+
+## Standing preferences (carried over from the Nexora Studios project, 2026-12-21)
+
+These come from Daniyal's earlier instructions. They add to the rules above and do not change any approved guideline.
+
+- Writing: natural, human and plain. Write the way a helpful person talks, not like a brochure or a robot. In reports to
+  Daniyal, explain anything technical in simple, non-technical words; he doesn't want to set up tools on his own computer.
+- Location: keep Daniyal's personal location (city or country) out of public brand content (posts, captions, images,
+  videos, page and profile text) unless he explicitly asks for it. Don't make up a location either: never say or
+  suggest that Nexora Studios is based in the US or anywhere else. Saying who we serve ("small businesses in the US
+  and UK") is fine.
+- Google Flow: when you write a Google Flow prompt for Daniyal, or Flow is used, it is done in his paid Google account,
+  not his older free one. If it's unclear which account to use, ask him; never put account emails in this repo.
+- Instagram: the profile is @nexorastudiosai. Instagram posts go up manually through Meta Business Suite (Buffer has no
+  Instagram channel connected).
