@@ -9,7 +9,7 @@ Updated by the weekly social task. Only real numbers from Buffer or the platform
 | Dec 14 | 2026-12-18 | LinkedIn profile | Image (intro card) | n/a | Founder note + closing question | General | All (intro) | No | 0 | 0 | n/a | 33 | 15 | Metrics as of 2026-12-20 18:28 UTC |
 
 Context (posts published before the Nexora plan, from Buffer, Dec 21 check): Daniyal's LinkedIn profile posts reached
-15-367 people each (SEO lessons, event and job news); the Nexora LinkedIn page reached 2-4 and the Facebook page 1-2
+4-642 people each (21-183 for Nov 15-Dec 16 posts; Buffer reach, re-checked 2026-12-21) (SEO lessons, event and job news); the Nexora LinkedIn page reached 2-4 and the Facebook page 1-2
 per post. The profile posts with the most comments were first-person lessons that ended in a list or question
 (e.g. Nov 20 "SEO is more than keywords": 11 comments, 291 impressions; Dec 15 e-commerce SEO mistakes: 6 reactions, 2 comments).
 
