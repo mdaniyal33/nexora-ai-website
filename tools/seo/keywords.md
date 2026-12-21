@@ -14,8 +14,8 @@ Competitor tracked: enterprise47.com.
 | claude for business pricing | /blog/claude-for-business-pricing/ |
 | chatgpt for small business | /blog/chatgpt-for-small-business/ |
 | best ai receptionist for small business | /blog/best-ai-receptionist-for-small-business/ |
-| ai receptionist for law firms | /blog/ai-receptionist-for-law-firms/ (draft) |
-| ai agents for small business | (planned article) |
+| ai receptionist for law firms | /blog/ai-receptionist-for-law-firms/ |
+| ai agents for small business | /blog/ai-agents-for-small-business/ (draft, waiting for review) |
 | best ai tools for small business | (planned article) |
 | dental ai receptionist | (planned article) |
 | ai for small business marketing | (planned article) |
