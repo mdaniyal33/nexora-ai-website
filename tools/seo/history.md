@@ -75,3 +75,8 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - Fix: fonts now self-hosted under /assets/fonts (latin, variable weight, OFL), two preloaded, Google Fonts links and CSP hosts removed (incl. 404 page).
 - PageSpeed home (mobile) before: 93 / 100 / 100 / 100, FCP 1.7 s, LCP 3.2 s. After (commit 50c1089): 98 / 100 / 100 / 100, FCP 1.3 s, LCP 2.2 s, TBT 0 ms, CLS 0.
 - Scheduled task "Nexora SEO fixer (every 4th day)" created; runs ~1 hour after the monitor on the same day.
+
+## 2026-12-22: AI Creative Studio portfolio video
+- Added a creative-only "Portfolio / See what we create. Made in-house." section to /services/ai-creative-studio/ (commit d6a260b): 20 s portfolio video (/assets/creative-portfolio.mp4, 2.7 MB, preload none, poster image) labeled as in-house samples, not client projects.
+- Added a VideoObject to the page's JSON-LD (thumbnail, contentUrl, PT20S). Other service pages unchanged apart from empty whitespace.
+- GSC: page was already "URL is on Google"; indexing re-requested 2026-12-22 to pick up the new section.
