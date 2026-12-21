@@ -80,3 +80,8 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - Added a creative-only "Portfolio / See what we create. Made in-house." section to /services/ai-creative-studio/ (commit d6a260b): 20 s portfolio video (/assets/creative-portfolio.mp4, 2.7 MB, preload none, poster image) labeled as in-house samples, not client projects.
 - Added a VideoObject to the page's JSON-LD (thumbnail, contentUrl, PT20S). Other service pages unchanged apart from empty whitespace.
 - GSC: page was already "URL is on Google"; indexing re-requested 2026-12-22 to pick up the new section.
+
+## 2026-12-22: reusable portfolio section + Marketing Automation demo
+- The service-page portfolio section is now data-driven (PF object in ServiceDetail): one shared design, each service supplies its own in-house example; pages without an entry show nothing. Creative Studio section text/media unchanged.
+- /services/ai-marketing-automation/: "IN-HOUSE DEMO / See it in action. Our own system." with a 25 s demo of Nexora's own social automation (published posts only), /assets/marketing-automation-demo.mp4 (1.3 MB, preload none) + VideoObject (commits 8d3c66c, 509a6e7).
+- Next planned: AI Dashboards demo (fictional business, demo data) and AI Consulting sample report.
