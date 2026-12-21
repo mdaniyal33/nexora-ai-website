@@ -1,0 +1,63 @@
+{
+  "slug": "ai-agents-for-small-business",
+  "og": {
+    "eyebrow": "AI agents",
+    "title": "AI agents for small business: <em>where they really help</em>"
+  },
+  "images": [
+    {
+      "type": "cover",
+      "file": "photo",
+      "eyebrow": "Practical guide · AI agents",
+      "title": "AI agents for small business: <em>where they help</em>",
+      "chips": [
+        "Inbox",
+        "Leads",
+        "Scheduling",
+        "Phone calls"
+      ],
+      "text_width": 960,
+      "copy_bottom": 340,
+      "mark": "A<em>i</em>",
+      "mark_size": 420,
+      "alt": "Nexora Studios cover for a guide to AI agents for small business, covering inbox, lead, scheduling and phone call tasks"
+    },
+    {
+      "type": "compare",
+      "file": "automation-vs-agent",
+      "eyebrow": "Know the difference",
+      "title": "Automation, chatbot or <em>AI agent?</em>",
+      "columns": [
+        "Automation",
+        "Chatbot",
+        "AI agent"
+      ],
+      "rows": [
+        ["Who decides the steps", "You, in advance", "You script the answers", "The AI, as it goes"],
+        ["Takes actions in your apps", "Yes, fixed ones", "Rarely", "Yes, it picks them"],
+        ["Handles messy requests", "No", "Some", "Yes, within limits"],
+        ["Predictable cost", "High", "High", "Lower"],
+        ["Best first use", "Repeat admin", "Common questions", "Varied, multi-step jobs"]
+      ],
+      "highlight": 2,
+      "source": "Nexora Studios summary, based on Anthropic's \"Building effective agents\". Checked Dec 21, 2026.",
+      "alt": "Comparison of automation, chatbot and AI agent: who decides the steps, whether it takes actions, how it handles messy requests, cost predictability and the best first use",
+      "caption": "A rule-based automation follows your steps; an AI agent chooses its own steps, which is more flexible but less predictable."
+    },
+    {
+      "type": "flow",
+      "file": "inbox-agent-flow",
+      "eyebrow": "Example",
+      "title": "An inbox agent <em>with you in the loop</em>",
+      "nodes": [
+        {"t": "A booking request arrives by email", "tag": "Trigger", "d": "Wording is different every time"},
+        {"t": "Agent reads it and finds the details", "tag": "Step 1", "d": "Service, dates, contact"},
+        {"t": "Agent checks your calendar", "tag": "Step 2", "d": "Picks two open slots"},
+        {"t": "Agent drafts a reply", "tag": "Step 3", "d": "In your tone, with the slots"},
+        {"t": "You approve, then it sends", "tag": "Check", "d": "Nothing goes out unseen"}
+      ],
+      "alt": "Example AI agent workflow for a small business inbox: a booking email arrives, the agent extracts the details, checks the calendar, drafts a reply, and the owner approves before it sends",
+      "caption": "A good first agent: it does the reading and drafting, and you keep the final click."
+    }
+  ]
+}

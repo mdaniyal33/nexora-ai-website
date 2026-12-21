@@ -263,7 +263,7 @@ body{{position:relative;font-family:Inter,sans-serif;color:#fff;{bg_css}}}
 .sh{{position:absolute;inset:0;background:{shade}}}
 .brand{{position:absolute;left:84px;top:72px;display:flex;align-items:center;gap:16px;font-family:'Inter Display',Inter;font-weight:700;font-size:30px}}
 .brand img{{width:58px;height:58px;border-radius:50%}} .brand b{{color:#8EF0C5;font-weight:500}}
-.copy{{position:absolute;left:84px;bottom:96px;width:{img.get('text_width', 860)}px}}
+.copy{{position:absolute;left:84px;bottom:{img.get('copy_bottom', 96)}px;width:{img.get('text_width', 860)}px}}
 .eb{{font-size:24px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8EF0C5}}
 h1{{margin-top:20px;font-family:'Inter Display',Inter;font-weight:800;font-size:84px;line-height:1.02;letter-spacing:-.035em;text-shadow:0 2px 30px rgba(0,0,0,.35)}}
 h1 em{{font-style:normal;color:#FF7A3D}}

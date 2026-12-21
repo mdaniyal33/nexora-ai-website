@@ -20,7 +20,7 @@ of what the image shows, used by screen readers and Google Images). `caption` is
 | type | fields | use it for |
 |---|---|---|
 | photo | pixabay_id, alt, focus_y? (0 top – 1 bottom, default 0.5), caption? | Top image (a real photo), placed just before the first `##` heading. The credit "Photo: <name> / Pixabay" is added to the caption automatically |
-| cover | alt, and ONE of: pixabay_id / bg_file (+credit) / nothing (brand gradient); eyebrow?, title? (`<em>` = orange), chips? (up to 5 short words), focus_y?, text_width? | Branded 16:9 top image (1600x900 + 800x450 card version). With a photo and no title it is a clean photo; with a title it adds a left gradient and minimal text. Without a photo it is a typographic brand cover (use for AI news, pricing, tool comparisons, technical topics) |
+| cover | alt, and ONE of: pixabay_id / bg_file (+credit) / nothing (brand gradient); eyebrow?, title? (`<em>` = orange), chips? (up to 5 short words), focus_y?, text_width?, copy_bottom? (px from the bottom, default 96; use about 340 so the site's hero badge, bottom-left, does not cover the text on phones) | Branded 16:9 top image (1600x900 + 800x450 card version). With a photo and no title it is a clean photo; with a title it adds a left gradient and minimal text. Without a photo it is a typographic brand cover (use for AI news, pricing, tool comparisons, technical topics) |
 | hero | title, subtitle, eyebrow, center (1–2 words), labels (4–6 short words) | Old network-style graphic. Do not use for new articles (use `cover`) |
 | steps | title, eyebrow, steps: [{t, d}] (2–6) | A how-to or numbered list in the article |
 | flow | title, eyebrow, nodes: [{t, d?, tag?}] (2–5) | A workflow or call flow (first node is the trigger) |
