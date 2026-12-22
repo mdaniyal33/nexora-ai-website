@@ -91,3 +91,10 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - Added links to the live published Dec 21 posts (Facebook reel, LinkedIn page post) and a collapsible transcript of the demo's on-screen text.
 - Meta/OG/Twitter/WebPage description: "AI marketing automation for small businesses: content, captions, scheduling and lead follow-up that run weekly, with your approval. See our own system live." (156 chars). Title unchanged.
 - Blog PLAN.md: added 3 marketing automation topics (#4–#6); flagged keyword overlap between backlog #9 and the /case-studies/ title.
+
+## 2026-12-23 — Meta tracking (consultancy)
+- Consent-gated Meta Pixel (dataset 29540161125632951 "Nexora Studios - AI Consultancy"), loads only after "Accept" in the existing cookie banner; Decline removes _fbp/_fbc.
+- Events: Lead (only after Web3Forms confirms success; GA generate_lead moved to the same point), BookCallClick (custom, discovery-call button clicks), Schedule (confirmed Cal.com booking via embed-mode postMessage, once per booking uid; GA book_call_complete).
+- Cal.com iframe switched to embed mode (?embed=true&embedType=inline); same look.
+- CSP: connect.facebook.net (script/connect), www.facebook.com (img/connect).
+- Privacy Policy section 03 rewritten; Last updated December 23, 2026.
