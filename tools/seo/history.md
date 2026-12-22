@@ -85,3 +85,9 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - The service-page portfolio section is now data-driven (PF object in ServiceDetail): one shared design, each service supplies its own in-house example; pages without an entry show nothing. Creative Studio section text/media unchanged.
 - /services/ai-marketing-automation/: "IN-HOUSE DEMO / See it in action. Our own system." with a 25 s demo of Nexora's own social automation (published posts only), /assets/marketing-automation-demo.mp4 (1.3 MB, preload none) + VideoObject (commits 8d3c66c, 509a6e7).
 - Next planned: AI Dashboards demo (fictional business, demo data) and AI Consulting sample report.
+
+## 2026-12-22: Marketing Automation page improvements (commit 13f5693)
+- In-house demo section moved to right after the pain points (marketing page only; Creative Studio keeps its position after capabilities).
+- Added links to the live published Dec 21 posts (Facebook reel, LinkedIn page post) and a collapsible transcript of the demo's on-screen text.
+- Meta/OG/Twitter/WebPage description: "AI marketing automation for small businesses: content, captions, scheduling and lead follow-up that run weekly, with your approval. See our own system live." (156 chars). Title unchanged.
+- Blog PLAN.md: added 3 marketing automation topics (#4–#6); flagged keyword overlap between backlog #9 and the /case-studies/ title.

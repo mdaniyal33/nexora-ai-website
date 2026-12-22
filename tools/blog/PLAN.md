@@ -12,9 +12,15 @@ Keyword data: Ubersuggest, United States, December 2026. Volume = monthly search
 | 1 | Best AI Tools for Small Business (by Task) | best ai tools for small business | 320 | 46 | Main guide, all supporting articles |
 | 2 | Dental AI Receptionist: What to Check First | dental ai receptionist | 170 | 33 | Receptionist article |
 | 3 | AI for Small Business Marketing | ai for small business marketing | 140 | 47 | Main guide, AI marketing automation service |
-| 4 | Claude vs ChatGPT for Small Business | claude vs chatgpt for small business | n/a | n/a | Claude article, ChatGPT article |
-| 5 | AI Receptionist vs Human Receptionist | ai receptionist vs human receptionist | n/a | n/a | Receptionist article |
-| 6 | AI Automation Examples for Small Business | ai automation examples small business | n/a | n/a | Main guide, AI business automation |
+| 4 | Marketing Automation for Small Business: Where to Start | marketing automation for small business | 210 | 44 | AI marketing automation service, "AI for Small Business Marketing" article, Zapier vs Make vs n8n |
+| 5 | AI Marketing Automation Tools for Small Business (by Task) | ai marketing automation tools | 210 | 37 | AI marketing automation service, best AI tools article, Zapier vs Make vs n8n |
+| 6 | Best Marketing Automation for Small Business: What to Compare | best marketing automation for small business | 50 | 26 | AI marketing automation service, "Marketing Automation for Small Business" article |
+| 7 | Claude vs ChatGPT for Small Business | claude vs chatgpt for small business | n/a | n/a | Claude article, ChatGPT article |
+| 8 | AI Receptionist vs Human Receptionist | ai receptionist vs human receptionist | n/a | n/a | Receptionist article |
+| 9 | AI Automation Examples for Small Business | ai automation examples small business | n/a | n/a | Main guide, AI business automation |
+
+AI marketing automation topics (#3–#6, added 2026-12-22 at Daniyal's request): they share the existing slots, so the publishing frequency does not change. Do not target "ai marketing automation" itself (480/mo, SD 45): the service page /services/ai-marketing-automation/ targets it. Each article links to that service page and, where it fits, mentions the in-house demo on it. Low-volume angle to cover inside #4 rather than as its own article: social media automation for small business (Ubersuggest shows ~0 US volume).
+Keyword overlap to resolve before writing #9 (AI Automation Examples for Small Business): the /case-studies/ page title already targets "AI automation examples for small businesses". Either pick a different keyword for #9 or retarget that page; ask Daniyal first.
 
 When fewer than 4 topics remain, research new ones (Ubersuggest if available, otherwise Google autocomplete
 and "People also ask"), pick keywords no published article targets, and add them here.
