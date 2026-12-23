@@ -1,8 +1,8 @@
 ---
-title: "Best AI Tools for Small Business (by Task)"
+title: Best AI Tools for Small Business (by Task)
 date: 2026-12-23
 category: Tools & Workflows
-seo_title: "Best AI Tools for Small Business in 2026, by Task"
+seo_title: Best AI Tools for Small Business in 2026, by Task
 updated: 2026-12-23
 service: ai-consulting
 excerpt: >-
@@ -11,10 +11,11 @@ excerpt: >-
   prices checked in December 2026.
 seo_description: >-
   The best AI tools for small business, sorted by task: writing, marketing,
-  meeting notes, bookkeeping, automation and calls, with prices checked Dec 2026.
+  meeting notes, bookkeeping, automation and calls, with prices checked Dec
+  2026.
 cover_label: AI tools
 featured: false
-draft: true
+draft: false
 ---
 **The short answer:** The best AI tools for small business depend on the job. For writing and research, start with ChatGPT or Claude. For design and social posts, Canva. For meeting notes, Otter. For bookkeeping, the AI already built into QuickBooks Online. For connecting your apps, Zapier or Make. For answering calls, an AI voice agent. Most have a free plan, so test one tool on one task before paying for anything.
 
