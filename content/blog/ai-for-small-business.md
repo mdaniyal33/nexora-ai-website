@@ -61,6 +61,8 @@ AI assistants such as Claude and ChatGPT are very good at first drafts: social p
 
 If you log into four different tools every Monday to see how the week went, an [AI dashboard](/services/ai-dashboards/) can pull those numbers together and write a short summary of what changed and why it matters.
 
+For tools that take a goal and work through the steps themselves, see our guide to [AI agents for small business](/blog/ai-agents-for-small-business/).
+
 ## How do you choose your first AI project?
 
 Pick the task that scores highest on these four questions:

@@ -9,7 +9,6 @@ Keyword data: Ubersuggest, United States, December 2026. Volume = monthly search
 
 | # | Working title | Main keyword | Volume | SD | Links to |
 |---|---|---|---|---|---|
-| 1 | Best AI Tools for Small Business (by Task) | best ai tools for small business | 320 | 46 | Main guide, all supporting articles |
 | 2 | Dental AI Receptionist: What to Check First | dental ai receptionist | 170 | 33 | Receptionist article |
 | 3 | AI for Small Business Marketing | ai for small business marketing | 140 | 47 | Main guide, AI marketing automation service |
 | 4 | Marketing Automation for Small Business: Where to Start | marketing automation for small business | 210 | 44 | AI marketing automation service, "AI for Small Business Marketing" article, Zapier vs Make vs n8n |
@@ -38,11 +37,12 @@ and "People also ask"), pick keywords no published article targets, and add them
 | 2026-12-15 | ChatGPT for Small Business: Uses, Costs and Limits | chatgpt-for-small-business | chatgpt for small business | live |
 | 2026-12-15 | Best AI Receptionist for Small Business: What to Compare | best-ai-receptionist-for-small-business | best ai receptionist for small business | live |
 | 2026-12-16 | AI Receptionist for Law Firms: Costs, Intake and Ethics | ai-receptionist-for-law-firms | ai receptionist for law firms | live |
-| 2026-12-18 | This Week in AI for Small Business: December 18, 2026 | ai-news-small-business-2026-12-18 | ai news for small business (weekly roundup) | draft |
-| 2026-12-21 | AI Agents for Small Business: What They Are and Where They Help | ai-agents-for-small-business | ai agents for small business | draft |
+| 2026-12-18 | This Week in AI for Small Business: December 18, 2026 | ai-news-small-business-2026-12-18 | ai news for small business (weekly roundup) | live |
+| 2026-12-21 | AI Agents for Small Business: What They Are and Where They Help | ai-agents-for-small-business | ai agents for small business | live |
+| 2026-12-23 | Best AI Tools for Small Business (by Task) | best-ai-tools-for-small-business | best ai tools for small business | draft |
 
 ## Pending links (add when the draft goes live)
 
-- ai-news-small-business-2026-12-18: in chatgpt-for-small-business.md, at the end of the "What's new in December 2026" section, add "For the latest ChatGPT model, GPT-6.3 Astra, and other changes, see [This Week in AI for Small Business: December 18, 2026](/blog/ai-news-small-business-2026-12-18/)." Not added yet because a live page must not link to an unpublished draft.
-- ai-agents-for-small-business: in ai-for-small-business.md, at the end of the "What can AI do for a small business?" section, add "For tools that take a goal and work through the steps themselves, see our guide to [AI agents for small business](/blog/ai-agents-for-small-business/)." Also in zapier-vs-make-vs-n8n.md, in the "What about AI steps?" section, link the words "AI agents" if a natural spot exists. Not added yet because the article is a draft.
+- best-ai-tools-for-small-business: in ai-for-small-business.md, at the end of the FAQ answer "What is the best AI for a small business?", add "For specific picks and prices by task, see our guide to the [best AI tools for small business](/blog/best-ai-tools-for-small-business/)." Not added yet because a live page must not link to an unpublished draft.
+- Done 2026-12-23: the ai-agents-for-small-business link was added to ai-for-small-business.md and the ai-news-small-business-2026-12-18 link to chatgpt-for-small-business.md (both drafts were approved and are live). zapier-vs-make-vs-n8n.md has no natural "AI agents" spot in its "What about AI steps?" section, so no link was added there; the new best-ai-tools article links to the agents guide instead.
 - Done 2026-12-18: the ai-receptionist-for-law-firms link was added to ai-receptionist-for-small-business.md (the law firms article is now live).

@@ -1,0 +1,55 @@
+{
+  "slug": "best-ai-tools-for-small-business",
+  "og": {
+    "eyebrow": "Tool guide",
+    "title": "Best AI tools for small business, <em>sorted by task</em>"
+  },
+  "images": [
+    {
+      "type": "cover",
+      "file": "photo",
+      "eyebrow": "Tool guide · December 2026",
+      "title": "Best AI tools for small business, <em>by task</em>",
+      "chips": ["Writing", "Marketing", "Meetings", "Bookkeeping", "Phone calls"],
+      "text_width": 960,
+      "copy_bottom": 340,
+      "mark": "A<em>i</em>",
+      "mark_size": 420,
+      "alt": "Nexora Studios cover for a guide to the best AI tools for small business, sorted by task: writing, marketing, meetings, bookkeeping and phone calls"
+    },
+    {
+      "type": "compare",
+      "file": "tools-by-task",
+      "eyebrow": "At a glance",
+      "title": "A good first tool <em>for each job</em>",
+      "columns": ["Good first pick", "Starts at"],
+      "rows": [
+        ["Writing and research", "ChatGPT or Claude", "Free; paid from $20/mo"],
+        ["Design and social posts", "Canva", "Free; Pro US$144/yr"],
+        ["Meeting notes", "Otter", "Free 300 min/mo; Pro $8.33/mo"],
+        ["Bookkeeping", "QuickBooks Online", "Simple Start $38/mo list"],
+        ["Connecting your apps", "Zapier or Make", "Free plans; Zapier from $19.99/mo"],
+        ["Answering calls", "Retell AI (voice agent)", "$0.07 to $0.44 a minute"]
+      ],
+      "highlight": 1,
+      "source": "chatgpt.com, claude.com, canva.com, otter.ai, quickbooks.intuit.com, zapier.com, retellai.com. Annual billing where stated. Checked Dec 23, 2026.",
+      "alt": "Table of the best AI tools for small business by task, with a good first pick and starting price for writing, design, meeting notes, bookkeeping, app automation and answering calls",
+      "caption": "One good first pick per job, with starting prices checked December 23, 2026."
+    },
+    {
+      "type": "steps",
+      "file": "how-to-choose",
+      "eyebrow": "How to choose",
+      "title": "Pick AI tools <em>in five steps</em>",
+      "steps": [
+        {"t": "List your biggest time sinks", "d": "Note the three jobs that eat most of your week"},
+        {"t": "Check what you already pay for", "d": "Google Workspace, QuickBooks and Canva plans include AI"},
+        {"t": "Test one tool on one job", "d": "Use a free plan or trial for two weeks"},
+        {"t": "Measure the time saved", "d": "Hours back, mistakes caught, cost"},
+        {"t": "Pay only for what earns it", "d": "Upgrade the winners, cancel the rest"}
+      ],
+      "alt": "Five steps for choosing AI tools for a small business: list your time sinks, check what you already pay for, test one tool, measure time saved, pay only for what works",
+      "caption": "Start from the job, not the tool, and let a two-week test decide."
+    }
+  ]
+}

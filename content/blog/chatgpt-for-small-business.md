@@ -76,6 +76,8 @@ Two changes this month matter for businesses already using ChatGPT. First, Dotma
 
 Second, OpenAI is moving custom GPTs to a new format called plugins. Custom GPTs in Enterprise workspaces were scheduled to stop running on December 11, 2026, and other plans are being told about their timeline through notices in the product. Instructions and knowledge files can be migrated, but custom actions (the connections to outside systems) do not transfer and must be rebuilt ([PPC Land](https://ppc.land/custom-gpts-face-a-december-11-shutdown-as-openai-moves-them-to-plugins/)). If your team relied on a custom GPT, check the notice in your ChatGPT account and test the migrated version before relying on it.
 
+For the latest ChatGPT model, GPT-6.3 Astra, and other changes, see [This Week in AI for Small Business: December 18, 2026](/blog/ai-news-small-business-2026-12-18/).
+
 ## What are the limits of ChatGPT for small business?
 
 Knowing the limits is what keeps ChatGPT useful instead of risky.
