@@ -2,6 +2,14 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2026-12-25: fixer run
+- Checks: site_check (local build of main, 9c756c9): 30 pages, 0 problems; axe WCAG 2 A/AA/2.1/2.2 AA on home, about, services, AI chatbots service page, blog, best-ai-tools (newest published) and ai-agents at phone and desktop width: no violations; all internal links resolve, every image has alt + width/height, all JSON-LD parses. Article audit (12 published): titles 47 to 59 characters, descriptions 141 to 158, 8+ in-text links out, 6+ pages linking in, each linked from a service page or related article, hero alt text present, all in sitemap.xml and llms.txt. Draft ai-news-small-business-2026-12-25 correctly left out (not published).
+- Found: no site problems. Only keywords.md was out of date (ai agents marked as draft, best ai tools as planned; both are live).
+- Fixed: keywords.md rows for ai agents and best ai tools now point to the live articles (no website change, so no rebuild or deploy needed).
+- Not read: PageSpeed and Search Console (no browser tools in this run; cloud run without the computer).
+- Left for Daniyal: review/publish the Dec 25 news draft; confirm indexing of the AI agents and best AI tools articles in Search Console; turn on "Require this computer" for the SEO tasks so PageSpeed and Search Console can be read; start outside mentions/backlinks.
+- Open issues: ranking drop of the Claude articles and pricing article to confirm (needs Search Console); indexing of ai-agents-for-small-business and best-ai-tools-for-small-business unconfirmed (needs Search Console); ai-news-small-business-2026-12-25 draft waiting for Daniyal's review; PageSpeed full reading overdue since 2026-12-22 (needs browser tools); no outside mentions or backlinks recorded yet (needs Daniyal); small tap targets on every page (19 to 36 under 24 px; low priority); no HSTS header (GitHub Pages limitation, optional Cloudflare). Closed: keywords.md statuses.
+
 ## 2026-12-25: monitor run
 - Rankings: no new data. Ubersuggest still holds the 2026-12-21 reading (next refresh 2026-12-28), so no rows were added to rankings.csv. In the top 100: nexora studios 81 only. 20 not in the top 100; 4 with no reading (unstable): ai automation for small business, ai consulting for small business, ai readiness assessment, chatgpt for small business. No movers.
 - Search Console: not read (no browser tools in this run), so no impressions, clicks, new queries or indexing counts.
