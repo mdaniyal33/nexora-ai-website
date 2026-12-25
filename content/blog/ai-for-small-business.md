@@ -107,7 +107,7 @@ This is the same Discover, Design, Deploy and Optimize approach we use with clie
 
 ### What is the best AI for a small business?
 
-There is no single best tool. A general assistant such as Claude or ChatGPT suits writing and analysis. Automation platforms such as Zapier, Make or n8n suit connecting apps. Purpose-built tools suit chatbots and phone answering. The right choice depends on the task you want to fix first.
+There is no single best tool. A general assistant such as Claude or ChatGPT suits writing and analysis. Automation platforms such as Zapier, Make or n8n suit connecting apps. Purpose-built tools suit chatbots and phone answering. The right choice depends on the task you want to fix first. For specific picks and prices by task, see our guide to the [best AI tools for small business](/blog/best-ai-tools-for-small-business/).
 
 ### Do I need technical skills to use AI in my business?
 

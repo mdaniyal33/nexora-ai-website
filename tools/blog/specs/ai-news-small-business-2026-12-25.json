@@ -1,0 +1,51 @@
+{
+  "slug": "ai-news-small-business-2026-12-25",
+  "og": {
+    "eyebrow": "AI news",
+    "title": "This week in AI <em>for small business</em>"
+  },
+  "images": [
+    {
+      "type": "cover",
+      "file": "photo",
+      "eyebrow": "This week in AI · Dec 25, 2026",
+      "title": "This week in AI <em>for small business</em>",
+      "chips": [
+        "Claude 5.6",
+        "Gemini Helium",
+        "ChatGPT meetings",
+        "AI ad labels"
+      ],
+      "text_width": 1000,
+      "mark": "<em>AI</em>",
+      "mark_size": 400,
+      "copy_bottom": 340,
+      "alt": "Nexora Studios news cover for This Week in AI for Small Business, December 25, 2026: Claude 5.6, Gemini Helium, ChatGPT meeting notes and Pennsylvania's AI ad label law"
+    },
+    {
+      "type": "steps",
+      "file": "this-week-checklist",
+      "eyebrow": "Before the new year",
+      "title": "Four things to check <em>this week</em>",
+      "steps": [
+        {
+          "t": "Claude users",
+          "d": "Re-test your saved prompts on the 5.6 models"
+        },
+        {
+          "t": "Google Workspace users",
+          "d": "Try Gemini Helium on one real task"
+        },
+        {
+          "t": "ChatGPT Business teams",
+          "d": "Agree a consent rule before recording any meeting"
+        },
+        {
+          "t": "Anyone running ads",
+          "d": "Label AI-made images, video or audio that could mislead"
+        }
+      ],
+      "alt": "Checklist of four AI actions for small businesses this week: re-test Claude prompts, try Gemini Helium, set a meeting consent rule, label AI-made ad content"
+    }
+  ]
+}
