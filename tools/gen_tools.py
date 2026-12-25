@@ -360,7 +360,7 @@ ROI_BODY = '\n'.join([
 # Rows show in this order. Each video is a real recording: calculator walkthroughs are screen recordings of the live calculators;
 # demos are in-house Nexora systems. Add the AI receptionist recording by setting "ready": True and filling in its fields.
 ROWS = [
-    {"ready": False, "id": "receptionist", "eyebrow": "LISTEN · 1 MINUTE", "title": "Hear our AI receptionist take a real call", "desc": "", "cta": "Play the call", "href": "#receptionist", "video": "", "poster": "", "seconds": 0, "date": "", "portrait": False, "vlabel": "", "transcript": []},
+    {"ready": True, "id": "receptionist", "eyebrow": "LISTEN · 4 DEMO CALLS", "title": "Hear an AI receptionist book the job", "desc": "Four demo calls for a plumber, a dentist, a law firm and a salon. Press play and watch the caller's details, the booking and the text to the owner appear as each call happens.", "cta": "Play a demo call", "href": "Receptionist.dc.html", "video": "/assets/receptionist-video.mp4", "poster": "/assets/receptionist-video-poster.jpg", "seconds": 35, "date": "2026-12-26", "portrait": False, "ratio": "16/9", "vlabel": "35-second video: an after-hours call, answered by AI"},
     {"ready": True, "id": "missed-calls", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "What are missed calls costing your business?", "desc": "Enter your weekly calls and what a new customer is worth, and see the revenue that unanswered calls could be putting at risk each month and each year.", "cta": "Calculate my number", "href": "MissedCalls.dc.html", "video": "/assets/missed-call-video.mp4", "poster": "/assets/missed-call-video-poster.jpg", "seconds": 27, "date": "2026-12-26", "portrait": False, "ratio": "16/9", "vlabel": "27-second video: the problem, then the real calculator"},
     {"ready": True, "id": "roi", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "Is automating a task worth the money?", "desc": "Add the hours a task takes, what that time costs and what automation would cost to set up and run. See the yearly savings and how many months it takes to pay back.", "cta": "Check my ROI", "href": "Roi.dc.html", "video": "/assets/roi-video.mp4", "poster": "/assets/roi-video-poster.jpg", "seconds": 28, "date": "2026-12-26", "portrait": False, "ratio": "16/9", "vlabel": "28-second video: what repetitive admin costs, then the real calculator"},
     {"ready": True, "id": "marketing", "eyebrow": "DEMO · 25 SECONDS", "title": "Watch our social media automation run", "desc": "The real system Nexora Studios uses for its own social media: content is created, captions are written for each platform, and posts are scheduled and published through Buffer.", "cta": "See AI Marketing Automation", "href": "Service-Marketing.dc.html", "video": "/assets/marketing-automation-demo.mp4", "poster": "/assets/marketing-automation-demo-poster.jpg", "seconds": 25, "date": "2026-12-22", "portrait": True, "vlabel": "In-house system, works without sound",
@@ -856,6 +856,266 @@ ROI2_JS = """class Component extends DCLogic {
 ROI_SECS = '28'
 ROI2_BODY = ROI2_BODY.replace('__ROI_SECS__', ROI_SECS)
 
+# ---------------------------------------------------------------- AI receptionist demo calls page
+RC_SCRIPTS = json.load(open('/home/claude/tools-build/receptionist/scripts.json'))
+RC_META = json.load(open('/home/claude/tools-build/receptionist/out/meta.json'))
+RC_SECS = '35'
+RC_CALLS = []
+for _c in RC_SCRIPTS:
+    _m = RC_META[_c['id']]; _st = _m['starts']; _end = _m['dur']
+    _at = lambda i: _st[i + 1] if i + 1 < len(_st) else _end - 1.0
+    RC_CALLS.append({
+        'id': _c['id'], 'tab': _c['tab'], 'when': _c['when'], 'biz': _c['biz'], 'meta': _c['meta'],
+        'src': '/assets/receptionist/call-' + _c['id'] + '.mp3', 'dur': _end, 'ring': 2.2,
+        'lines': [{'who': 'AI receptionist' if w == 'AI' else 'Caller', 'ai': w == 'AI', 't': _st[i], 'text': t} for i, (w, t) in enumerate(_c['lines'])],
+        'caps': [{'k': k, 'v': v, 't': _at(i)} for k, v, i in _c['captures']],
+        'book': {'slot': _c['booking'][0], 'what': _c['booking'][1], 't': _at(_c['booking'][2])},
+        'sms': _c['sms'],
+    })
+
+RC_CSS = """
+.rc-tabs{display:flex;flex-wrap:wrap;gap:10px}
+.rc-tab{display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:58px;padding:10px 18px;border-radius:16px;border:1px solid rgba(255,255,255,0.12);background:#0A100E;color:#C8D3CE;font:inherit;font-size:15px;font-weight:600;text-align:left;cursor:pointer}
+.rc-tab small{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.08em;color:#7D8B85;text-transform:uppercase}
+.rc-tab[aria-selected="true"]{border-color:rgba(142,240,197,0.55);background:rgba(142,240,197,0.08);color:#F4F7F5}
+.rc-tab[aria-selected="true"] small{color:#8EF0C5}
+.rc-tab:focus-visible,.rc-play:focus-visible,.rc-next:focus-visible{outline:2px solid #8EF0C5;outline-offset:2px}
+.rc-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);gap:20px;align-items:start;margin-top:22px}
+@media (max-width:960px){.rc-grid{grid-template-columns:minmax(0,1fr)}}
+.rc-top{display:flex;align-items:center;gap:16px}
+.rc-play{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;border:0;background:#8EF0C5;color:#06090A;cursor:pointer;box-shadow:0 0 0 8px rgba(142,240,197,0.12)}
+.rc-play svg{width:26px;height:26px}
+.rc-status{display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.12em;color:#8EF0C5}
+.rc-status i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.rc-status.live i{animation:rc-pulse 1.2s ease-in-out infinite}
+@keyframes rc-pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.rc-prog{position:relative;height:6px;margin-top:20px;border-radius:6px;background:rgba(255,255,255,0.1);overflow:hidden}
+.rc-prog i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,#8EF0C5,#C9F7E2)}
+.rc-tx{margin-top:18px;height:320px;overflow-y:auto;padding:4px 6px 4px 0;scroll-behavior:smooth}
+.rc-line{display:flex;flex-direction:column;gap:4px;max-width:86%;margin:0 0 12px;padding:12px 16px;border-radius:18px;font-size:15px;line-height:1.5}
+.rc-line b{font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase}
+.rc-ai{background:rgba(142,240,197,0.08);border:1px solid rgba(142,240,197,0.22);color:#E6EDEA;border-top-left-radius:6px}
+.rc-ai b{color:#8EF0C5}
+.rc-cl{margin-left:auto;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:#D5DED9;border-top-right-radius:6px}
+.rc-cl b{color:#FFB28F}
+.rc-now{box-shadow:0 0 0 2px rgba(142,240,197,0.35)}
+.rc-cl.rc-now{box-shadow:0 0 0 2px rgba(255,138,92,0.4)}
+.rc-panel{padding:20px 22px;border-radius:20px;border:1px solid rgba(255,255,255,0.09);background:#0A100E}
+.rc-panel + .rc-panel{margin-top:14px}
+.rc-ph{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.12em;color:#8E9B95}
+.rc-ph span:last-child{letter-spacing:0.04em}
+.rc-kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 12px;margin:12px 0 0;font-size:14px}
+.rc-kv dt{color:#7D8B85}
+.rc-kv dd{margin:0;color:#F4F7F5;font-weight:500}
+.rc-new{animation:rc-in .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes rc-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.rc-wait{margin:12px 0 0;font-size:14px;color:#6F7D77}
+.rc-slot{margin:12px 0 0;font-family:'Inter Tight',sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.02em}
+.rc-sms{margin:12px 0 0;padding:12px 14px;border-radius:14px 14px 14px 4px;background:#13201B;font-size:14px;line-height:1.5;color:#E6EDEA}
+.rc-sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+@media (max-width:640px){.rc-sum{grid-template-columns:repeat(2,minmax(0,1fr))}.rc-line{max-width:94%}.rc-tx{height:300px}}
+.rc-who{min-width:0;flex:1 1 auto}
+.rc-biz{margin:6px 0 0;font-family:'Inter Tight',sans-serif;font-size:clamp(19px,2vw,24px);font-weight:700;letter-spacing:-0.02em;line-height:1.15}
+.rc-clock{margin:0 0 0 auto;font-family:'JetBrains Mono',monospace;font-size:14px;color:#C3D0CA;white-space:nowrap}
+@media (max-width:640px){.rc-top{flex-wrap:wrap;gap:14px}.rc-play{width:56px;height:56px}.rc-who{flex:1 1 0}.rc-clock{order:3;width:100%;margin:0}.rc-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.rc-tab{width:100%;padding:10px 14px}.rc-tab small{font-size:10px;letter-spacing:0.04em}}
+.rc-next{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;border:1px solid rgba(142,240,197,0.45);background:transparent;color:#8EF0C5;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.rc-status.live i,.rc-new{animation:none}.rc-tx{scroll-behavior:auto}}
+"""
+CSS = CSS + RC_CSS
+
+RC_FAQS = [
+    ["What is an AI receptionist?", "It is a voice assistant that answers your business phone in a natural voice. It follows instructions and information you approve: your hours, services, prices and booking rules. It can answer common questions, take the caller's details, book an appointment and send you a summary straight away.", "", ""],
+    ["Will callers know they are talking to AI?", "They should. A good setup says so at the start of the call, as every demo on this page does. In our experience most callers care more about getting a quick, useful answer than about who answers, and anyone who wants a person can be passed to one.", "", ""],
+    ["What happens when a caller asks something the AI cannot answer?", "It should not guess. It takes a message with the caller's details and question, tells them when someone will get back to them, and alerts you. You decide which topics it must always hand to a person, such as complaints, pricing exceptions or anything legal or medical.", "", ""],
+    ["Can it book straight into my calendar?", "Yes, when your booking system or calendar allows it. It can check open times, offer slots and create the appointment, then send the caller a confirmation. If your system cannot connect, it can collect the request and send it to your team to confirm.", "", ""],
+    ["Can it transfer urgent calls to a person?", "Yes. You set the rules, for example emergencies, existing clients or certain keywords, and it transfers the call or texts the on-call person. Outside those rules it handles the call itself and sends you a summary.", "", ""],
+    ["How long does it take to set up, and what does it cost?", "It depends on your call types, how many integrations you need and the call volume. A simple setup for one location can take a few weeks, including testing with real scenarios. Running cost depends mainly on call minutes. A discovery call gives you a scoped estimate.", "Book a discovery call", "Contact.dc.html"],
+]
+
+RC_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>'
+RC_PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'
+
+RC_BODY = ('''<!-- 1 · HERO + VIDEO -->
+<section aria-labelledby="rc-h1" style="position: relative; padding: 44px 32px 56px; overflow: hidden">
+__BG__
+<div style="position: relative; max-width: 1240px; margin: 0 auto">
+<nav aria-label="Breadcrumb" class="nx-in" style="__MONO__; font-size: 12px; letter-spacing: 0.08em; color: #7D8B85"><ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px"><li><a href="Main.dc.html" class="nx-link" style="color: #98A6A0">Home</a></li><li aria-hidden="true">/</li><li><a href="Demos.dc.html" class="nx-link" style="color: #98A6A0">Free Tools</a></li><li aria-hidden="true">/</li><li aria-current="page" style="color: #E6EDEA">AI Receptionist Demo Calls</li></ol></nav>
+<div style="margin-top: 34px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 40px 56px; align-items: center">
+<div style="min-width: 0">
+<p class="nx-in" style="margin: 0; display: inline-flex; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(142,240,197,0.35); background: rgba(142,240,197,0.06); __MONO__; font-size: 12px; letter-spacing: 0.14em; color: #8EF0C5">LISTEN · 4 DEMO CALLS · NO SIGN-UP</p>
+<h1 id="rc-h1" class="nx-in" style="margin: 24px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(40px, 4.8vw, 68px); line-height: 1; letter-spacing: -0.05em; animation-delay: .1s">Hear an AI receptionist <span style="background: linear-gradient(90deg, #8EF0C5 0%, #C9F7E2 55%, #FF8A5C 100%); -webkit-background-clip: text; background-clip: text; color: transparent">book the job.</span></h1>
+<p class="nx-in" style="margin: 24px 0 0; max-width: 560px; font-size: 18px; line-height: 1.65; color: #B7C3BD; animation-delay: .16s">Pick a business, press play and listen to a full call. Watch the details, the booking and the owner's text appear as the call happens, the way they would in a real setup.</p>
+<p class="nx-in" style="margin: 28px 0 0; animation-delay: .22s"><a href="#rc-demo" class="ft-pill">Play a demo call ›</a></p>
+</div>
+<figure class="mc-vid nx-in" style="margin: 0; animation-delay: .2s"><video controls playsinline preload="metadata" poster="/assets/receptionist-video-poster.jpg" aria-label="__RC_SECS__-second video: a call to a small business after hours, answered by an AI receptionist"><source src="/assets/receptionist-video.mp4" type="video/mp4"></video><figcaption style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 18px; font-size: 14px"><strong style="font-weight: 600; color: #F4F7F5">Watch in __RC_SECS__ seconds</strong><span style="color: #8E9B95">Then listen to the calls below</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- 2 · DEMO PLAYER -->
+<section id="rc-demo" aria-labelledby="rc-demo-h" style="padding: 24px 32px 40px; scroll-margin-top: 90px">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 id="rc-demo-h" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.025em">Choose a call</h2>
+<div class="rc-tabs" role="tablist" aria-label="Demo calls" style="margin-top: 16px"><sc-for list="{{tabs}}" as="b" hint-placeholder-count="4"><button type="button" role="tab" class="rc-tab" id="{{b.id}}" aria-selected="{{b.sel}}" aria-controls="rc-panel" onClick="{{b.pick}}">{{b.label}}<small>{{b.when}} · {{b.len}}</small></button></sc-for></div>
+<audio id="rc-audio" preload="none" src="{{src}}"></audio>
+<div class="rc-grid" id="rc-panel" role="tabpanel" aria-labelledby="{{tabId}}">
+<div class="mc-card mc-res">
+<div class="rc-top">
+<button type="button" class="rc-play" onClick="{{toggle}}" aria-label="{{playLabel}}"><sc-if value="{{playing}}" hint-placeholder-val="{{false}}">__PAUSE__</sc-if><sc-if value="{{notPlaying}}" hint-placeholder-val="{{true}}">__PLAY__</sc-if></button>
+<div class="rc-who">
+<p style="margin: 0" class="{{statusCls}}"><i></i>{{status}}</p>
+<p class="rc-biz">{{biz}}</p>
+<p style="margin: 2px 0 0; font-size: 14px; color: #98A6A0">{{meta}}</p>
+</div>
+<p class="rc-clock">{{clock}}</p>
+</div>
+<div class="rc-prog" aria-hidden="true"><i style="width: {{pct}}"></i></div>
+<div class="rc-tx" id="rc-tx" aria-label="Live transcript">
+<sc-if value="{{idle}}" hint-placeholder-val="{{true}}"><p class="rc-wait" style="margin-top: 110px; text-align: center">Press play to hear the call. The transcript appears here as it plays.</p></sc-if>
+<sc-for list="{{shown}}" as="l" hint-placeholder-count="3"><p class="{{l.cls}}"><b>{{l.who}}</b>{{l.text}}</p></sc-for>
+</div>
+</div>
+
+<div aria-live="polite">
+<div class="rc-panel"><p class="rc-ph" style="margin: 0"><span>CAPTURED BY THE AI</span><span>{{capCount}}</span></p>
+<sc-if value="{{noCaps}}" hint-placeholder-val="{{false}}"><p class="rc-wait">Details appear here as the caller gives them.</p></sc-if>
+<dl class="rc-kv"><sc-for list="{{caps}}" as="c" hint-placeholder-count="3"><dt class="rc-new">{{c.k}}</dt><dd class="rc-new">{{c.v}}</dd></sc-for></dl></div>
+<div class="rc-panel"><p class="rc-ph" style="margin: 0"><span>BOOKED</span><span>{{bookTag}}</span></p>
+<sc-if value="{{booked}}" hint-placeholder-val="{{false}}"><p class="rc-slot rc-new">{{slot}}</p><p class="rc-new" style="margin: 4px 0 0; font-size: 14px; color: #A3B1AA">{{slotWhat}}</p></sc-if>
+<sc-if value="{{notBooked}}" hint-placeholder-val="{{true}}"><p class="rc-wait">Waiting for a time.</p></sc-if></div>
+<div class="rc-panel"><p class="rc-ph" style="margin: 0"><span>TEXT TO THE OWNER</span><span>{{smsTag}}</span></p>
+<sc-if value="{{smsSent}}" hint-placeholder-val="{{false}}"><p class="rc-sms rc-new">{{sms}}</p></sc-if>
+<sc-if value="{{smsWait}}" hint-placeholder-val="{{true}}"><p class="rc-wait">Sent automatically when the call ends.</p></sc-if></div>
+</div>
+</div>
+
+<sc-if value="{{ended}}" hint-placeholder-val="{{false}}"><div class="mc-card rc-new" style="margin-top: 20px">
+<p style="margin: 0; __MONO__; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5">CALL COMPLETE</p>
+<div class="rc-sum">
+<div class="mc-tile"><span>Call length</span><b>{{len}}</b></div>
+<div class="mc-tile"><span>Details captured</span><b>{{capTotal}}</b></div>
+<div class="mc-tile"><span>Booked</span><b>{{slotShort}}</b></div>
+<div class="mc-tile"><span>Staff time on the call</span><b>0 min</b></div>
+</div>
+<div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<button type="button" class="rc-next" onClick="{{next}}">Play the next call: {{nextName}} ›</button>
+<a href="MissedCalls.dc.html" class="nx-link" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 8px; color: #C3D0CA; font-size: 15px">How many calls do you miss? ›</a>
+</div>
+<div style="margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13.5px; color: #8E9B95"><span style="margin-right: 4px">Share these demos:</span><button type="button" class="mc-share" onClick="{{copy}}">{{copyLabel}}</button><a class="mc-share" href="{{liHref}}" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn (opens in a new tab)">LinkedIn</a><a class="mc-share" href="{{fbHref}}" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook (opens in a new tab)">Facebook</a></div>
+</div></sc-if>
+
+<details class="ft-faq" style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1)"><summary>Read the full transcript of this call<span class="ft-pm" aria-hidden="true">+</span></summary><ol style="list-style: none; margin: 0 0 24px; padding: 0; max-width: 880px"><sc-for list="{{all}}" as="l" hint-placeholder-count="6"><li style="margin: 0 0 10px; font-size: 15.5px; color: #B7C3BD"><strong style="color: {{l.color}}; font-weight: 600">{{l.who}}:</strong> {{l.text}}</li></sc-for></ol></details>
+<p style="margin: 18px 0 0; max-width: 900px; font-size: 13px; line-height: 1.6; color: #7D8B85">These are demo calls. The businesses, callers, names and phone numbers are fictional, and every voice is generated by AI. A real setup uses your own hours, services, prices and calendar, and can pass any call to a person.</p>
+</div>
+</section>
+
+<!-- 3 · BEHIND THE SCENES -->
+<section aria-labelledby="rc-how-h" style="padding: 90px 32px 20px">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 id="rc-how-h" style="__H2__">What happens during each call</h2>
+<ol style="list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px">
+<li class="mc-math"><span style="__MONO__; font-size: 13px; color: #8EF0C5">01</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">It picks up, every time</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">Nights, weekends and busy hours included. It says it is a virtual assistant and works from the information you approve.</p></li>
+<li class="mc-math"><span style="__MONO__; font-size: 13px; color: #8EF0C5">02</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">It qualifies and books</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">It asks the questions your team would ask, saves the answers to your CRM or a sheet, and offers real open times from your calendar.</p></li>
+<li class="mc-math"><span style="__MONO__; font-size: 13px; color: #FF8A5C">03</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">You stay in control</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">You get a summary by text or email, and you decide which calls go straight to a person, such as emergencies or complaints.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- 4 · FAQ -->
+<section aria-labelledby="rc-faq-h" style="padding: 90px 32px 40px">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 id="rc-faq-h" style="__H2__">Questions business owners ask</h2>
+<div style="margin-top: 32px; border-top: 1px solid rgba(255,255,255,0.1)">
+<sc-for list="{{faqs}}" as="q" hint-placeholder-count="6"><details class="ft-faq"><summary>{{q.q}}<span class="ft-pm" aria-hidden="true">+</span></summary><p style="margin: 0 0 24px; max-width: 880px; font-size: 16px; color: #A3B1AA">{{q.a}}</p><sc-if value="{{q.has}}" hint-placeholder-val="{{false}}"><a href="{{q.href}}" class="nx-link" style="display: inline-flex; align-items: center; min-height: 44px; margin: -12px 0 14px; color: #8EF0C5; font-size: 15px; font-weight: 600">{{q.label}} ›</a></sc-if></details></sc-for>
+</div>
+</div>
+</section>
+
+<!-- 5 · MORE FREE TOOLS -->
+<section aria-labelledby="rc-more-h" style="padding: 60px 32px 20px">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 id="rc-more-h" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: clamp(26px, 2.6vw, 34px); font-weight: 700; letter-spacing: -0.035em">More free tools</h2>
+<ul style="list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px">
+<li><a href="MissedCalls.dc.html" class="mc-math nx-link" style="display: block; height: 100%; box-sizing: border-box; color: inherit"><span style="__MONO__; font-size: 12px; letter-spacing: 0.12em; color: #8EF0C5">CALCULATOR</span><strong style="display: block; margin-top: 10px; font-family: 'Inter Tight', sans-serif; font-size: 20px">Missed-call cost calculator ›</strong><span style="display: block; margin-top: 6px; font-size: 14.5px; color: #A3B1AA">See what unanswered calls could cost you each year.</span></a></li>
+<li><a href="Roi.dc.html" class="mc-math nx-link" style="display: block; height: 100%; box-sizing: border-box; color: inherit"><span style="__MONO__; font-size: 12px; letter-spacing: 0.12em; color: #8EF0C5">CALCULATOR</span><strong style="display: block; margin-top: 10px; font-family: 'Inter Tight', sans-serif; font-size: 20px">AI automation ROI calculator ›</strong><span style="display: block; margin-top: 6px; font-size: 14.5px; color: #A3B1AA">Check whether automating a task pays back, and how fast.</span></a></li>
+<li><a href="Demos.dc.html" class="mc-math nx-link" style="display: block; height: 100%; box-sizing: border-box; color: inherit"><span style="__MONO__; font-size: 12px; letter-spacing: 0.12em; color: #8EF0C5">ALL TOOLS</span><strong style="display: block; margin-top: 10px; font-family: 'Inter Tight', sans-serif; font-size: 20px">See every free tool ›</strong><span style="display: block; margin-top: 6px; font-size: 14.5px; color: #A3B1AA">Calculators, demos and the AI readiness assessment.</span></a></li>
+</ul>
+</div>
+</section>
+
+<!-- 6 · CTA -->
+<section aria-labelledby="rc-cta-h" style="padding: 60px 32px 120px">
+<div style="box-sizing: border-box; max-width: 1240px; margin: 0 auto; padding: clamp(30px, 4.5vw, 56px); border-radius: 30px; border: 1px solid rgba(142,240,197,0.28); background: radial-gradient(circle at 92% 20%, rgba(255,106,43,0.14), rgba(6,9,10,0) 50%), radial-gradient(circle at 10% 100%, rgba(20,82,58,0.5), rgba(6,9,10,0) 55%), #0A100E; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 460px; min-width: 0"><h2 id="rc-cta-h" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: clamp(30px, 3.4vw, 46px); font-weight: 700; line-height: 1.05; letter-spacing: -0.04em">Want calls like these answered for your business?</h2><p style="margin: 14px 0 0; max-width: 560px; font-size: 16.5px; color: #A3B1AA">On a free 30-minute call we will look at how your calls come in today and tell you honestly whether an AI receptionist is worth it for you.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="Contact.dc.html" class="nx-btn" style="display: inline-flex; align-items: center; gap: 8px; min-height: 54px; padding: 0 28px; border-radius: 999px; background: #FF6A2B; color: #06090A; font-weight: 600; font-size: 16px">Book Your AI Discovery Call</a><a href="Service-Chatbots.dc.html" class="nx-ghost" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 24px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.18); color: #F4F7F5; font-weight: 500; font-size: 15px">See AI Chatbots &amp; Support</a></div>
+</div>
+</section>''').replace('__BG__', BG_SVG).replace('__MONO__', MONO).replace('__H2__', H2).replace('__PLAY__', RC_PLAY).replace('__PAUSE__', RC_PAUSE)
+
+RC_JS = """class Component extends DCLogic {
+  _calls() { return """ + json.dumps(RC_CALLS) + """; }
+  _cur() { const st = this.state || {}; const C = this._calls(); return C[Math.min(C.length - 1, Math.max(0, st.sc || 0))]; }
+  _a() { return document.getElementById('rc-audio'); }
+  _used() { if (this._u) return; this._u = true; try { document.dispatchEvent(new CustomEvent('nx:tool', { detail: { tool: 'ai_receptionist_demo' } })); } catch (e) {} }
+  componentDidMount() {
+    try { const q = new URLSearchParams(location.search).get('call'); const i = this._calls().findIndex((c) => c.id === q); if (i > 0) this.setState({ sc: i }); } catch (e) {}
+    const bind = () => {
+      const a = this._a(); if (!a) { setTimeout(bind, 200); return; }
+      a.addEventListener('timeupdate', () => { const st = this.state || {}; if (Math.abs((st.t || 0) - a.currentTime) > 0.2) this.setState({ t: a.currentTime }); });
+      a.addEventListener('play', () => this.setState({ playing: true, started: true, ended: false }));
+      a.addEventListener('pause', () => this.setState({ playing: false, t: a.currentTime }));
+      a.addEventListener('ended', () => this.setState({ playing: false, ended: true, t: a.duration || this._cur().dur }));
+    };
+    bind();
+  }
+  componentDidUpdate() {
+    const st = this.state || {};
+    const n = (st.t || 0) + '|' + (st.sc || 0);
+    if (st.playing && this._lastN !== n) { this._lastN = n; const box = document.getElementById('rc-tx'); if (box) box.scrollTop = box.scrollHeight; }
+  }
+  _pick(i) {
+    const a = this._a(); if (a) { try { a.pause(); a.currentTime = 0; } catch (e) {} }
+    this.setState({ sc: i, t: 0, playing: false, started: false, ended: false, copied: false });
+    setTimeout(() => { const b = this._a(); if (b) { try { b.load(); } catch (e) {} } }, 0);
+  }
+  _fmt(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+  renderVals() {
+    const st = this.state || {}; const C = this._calls(); const sc = Math.min(C.length - 1, Math.max(0, st.sc || 0)); const c = C[sc];
+    const t = st.t || 0, ended = !!st.ended, started = !!st.started || ended, playing = !!st.playing;
+    const vis = (x) => ended || (started && t >= x);
+    const lines = c.lines.filter((l) => vis(l.t));
+    const caps = c.caps.filter((x) => vis(x.t));
+    const booked = vis(c.book.t);
+    const ringing = started && !ended && t < c.ring;
+    const status = ended ? 'CALL ENDED' : (ringing ? 'INCOMING CALL' : (playing ? 'ON THE CALL' : (started ? 'PAUSED' : 'READY')));
+    const shareUrl = 'https://ai.nexorastudios.me/tools/ai-receptionist-demo/?call=' + c.id;
+    const nx = C[(sc + 1) % C.length];
+    return {
+      tabs: C.map((x, i) => ({ id: 'rc-tab-' + x.id, sel: i === sc ? 'true' : 'false', label: x.tab, when: x.when, len: this._fmt(x.dur), pick: () => this._pick(i) })),
+      tabId: 'rc-tab-' + c.id, src: c.src, biz: c.biz, meta: c.meta,
+      playing, notPlaying: !playing, playLabel: playing ? 'Pause the call' : (started && !ended ? 'Resume the call' : 'Play the call'),
+      toggle: () => { const a = this._a(); if (!a) return; this._used(); if (a.paused) { if (ended) { try { a.currentTime = 0; } catch (e) {} this.setState({ ended: false, t: 0 }); } const p = a.play(); if (p && p.catch) p.catch(() => {}); } else a.pause(); },
+      status, statusCls: 'rc-status' + (playing ? ' live' : ''),
+      clock: this._fmt(t) + ' / ' + this._fmt(c.dur), pct: Math.min(100, t / c.dur * 100).toFixed(1) + '%',
+      idle: !started,
+      shown: lines.map((l, i) => ({ who: l.who, text: l.text, cls: 'rc-line rc-new ' + (l.ai ? 'rc-ai' : 'rc-cl') + (!ended && i === lines.length - 1 ? ' rc-now' : '') })),
+      caps, noCaps: caps.length === 0, capCount: caps.length + ' of ' + c.caps.length,
+      booked, notBooked: !booked, slot: c.book.slot, slotWhat: c.book.what, bookTag: booked ? 'CONFIRMED' : 'PENDING',
+      smsSent: ended, smsWait: !ended, sms: c.sms, smsTag: ended ? 'SENT' : 'NOT YET',
+      ended, len: this._fmt(c.dur), capTotal: String(c.caps.length), slotShort: c.book.slot.split(' · ')[0],
+      next: () => { this._pick((sc + 1) % C.length); setTimeout(() => { const a = this._a(); if (a) { this._used(); const p = a.play(); if (p && p.catch) p.catch(() => {}); } }, 60); },
+      nextName: nx.tab,
+      all: c.lines.map((l) => ({ who: l.who, text: l.text, color: l.ai ? '#8EF0C5' : '#FFB28F' })),
+      copyLabel: st.copied ? 'Link copied' : 'Copy link',
+      copy: () => { try { navigator.clipboard.writeText(shareUrl).then(() => this.setState({ copied: true })); } catch (e) {} },
+      liHref: 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl),
+      fbHref: 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(shareUrl),
+      faqs: """ + json.dumps(RC_FAQS) + """.map(([q, a, label, href]) => ({ q, a, label, href, has: !!href }))
+    };
+  }
+}"""
+RC_BODY = RC_BODY.replace('__RC_SECS__', RC_SECS)
+
+
 PAGES = [
     dict(design='MissedCalls.dc.html', path='/tools/missed-call-calculator/', crumb='Missed-Call Cost Calculator',
          title='Missed Call Cost Calculator for Small Businesses | Nexora',
@@ -865,6 +1125,10 @@ PAGES = [
          title='AI Automation ROI Calculator for Small Businesses | Nexora',
          desc='Free AI automation ROI calculator: see the yearly savings and payback period of automating a task, including setup and running costs. No sign-up.',
          body=ROI2_BODY, code=ROI2_JS, height=3400, app='AI Automation ROI Calculator'),
+    dict(design='Receptionist.dc.html', path='/tools/ai-receptionist-demo/', crumb='AI Receptionist Demo Calls',
+         title='AI Receptionist Demo Calls: Hear It Book the Job | Nexora',
+         desc='Listen to four AI receptionist demo calls for a plumber, a dentist, a law firm and a salon, and watch the details, booking and owner text appear live.',
+         body=RC_BODY, code=RC_JS, height=3600, app='AI Receptionist Demo Calls'),
     dict(design='Demos.dc.html', path='/free-tools/', crumb='Free Tools',
          title='Free AI Tools for Small Businesses | Nexora Studios',
          desc='Free AI tools for small businesses: a missed-call cost calculator, an AI automation ROI calculator, a readiness assessment and demos of real AI systems.',
@@ -883,6 +1147,10 @@ def head_for(p):
     ]
     if p['design'] == 'Roi.dc.html':
         graph.append({"@type": "VideoObject", "@id": url + "#video", "name": "What repetitive admin costs a small business", "description": "A 28-second video: an owner spends another evening on the same admin tasks; then the AI automation ROI calculator shows what automating a task could save each year and when it pays back.", "thumbnailUrl": SITE + "/assets/roi-video-poster.jpg", "contentUrl": SITE + "/assets/roi-video.mp4", "uploadDate": "2026-12-26", "duration": "PT28S", "publisher": {"@id": SITE + "/#org"}})
+    if p['design'] == 'Receptionist.dc.html':
+        graph.append({"@type": "VideoObject", "@id": url + "#video", "name": "An after-hours call answered by an AI receptionist", "description": "A " + RC_SECS + "-second video: a small business gets a call after hours, an AI receptionist answers, takes the details and books the job; then the demo calls page.", "thumbnailUrl": SITE + "/assets/receptionist-video-poster.jpg", "contentUrl": SITE + "/assets/receptionist-video.mp4", "uploadDate": "2026-12-26", "duration": "PT" + RC_SECS + "S", "publisher": {"@id": SITE + "/#org"}})
+        for c in RC_CALLS:
+            graph.append({"@type": "AudioObject", "@id": url + "#call-" + c['id'], "name": "AI receptionist demo call: " + c['biz'] + " (fictional)", "description": "Demo call with a fictional business and caller; every voice is generated by AI.", "contentUrl": SITE + c['src'], "encodingFormat": "audio/mpeg", "duration": "PT%dS" % round(c['dur']), "uploadDate": "2026-12-26", "publisher": {"@id": SITE + "/#org"}})
     if p['design'] == 'MissedCalls.dc.html':
         graph.append({"@type": "VideoObject", "@id": url + "#video", "name": "What missed calls cost a small business", "description": "A 27-second video: a shop closes for the night, a new customer calls, nobody answers and she calls someone else; then the missed-call cost calculator shows what that could cost a year.", "thumbnailUrl": SITE + "/assets/missed-call-video-poster.jpg", "contentUrl": SITE + "/assets/missed-call-video.mp4", "uploadDate": "2026-12-26", "duration": "PT27S", "publisher": {"@id": SITE + "/#org"}})
     if p['app']:
@@ -937,9 +1205,13 @@ f = open(fp).read()
 A = '<a href="Assessment.dc.html" class="nx-foot" style="color: #B7C3BD">AI Readiness Assessment</a></li>'
 assert f.count(A) == 1, 'footer anchor not found'
 li = f[f.rfind('<li', 0, f.index(A)):f.index(A)]
-extra = ''.join(f'{li}<a href="{h}" class="nx-foot" style="color: #B7C3BD">{t}</a></li>' for h, t in [('MissedCalls.dc.html', 'Missed-Call Cost Calculator'), ('Roi.dc.html', 'AI ROI Calculator'), ('Demos.dc.html', 'Free Tools')])
+extra = ''.join(f'{li}<a href="{h}" class="nx-foot" style="color: #B7C3BD">{t}</a></li>' for h, t in [('MissedCalls.dc.html', 'Missed-Call Cost Calculator'), ('Roi.dc.html', 'AI ROI Calculator'), ('Receptionist.dc.html', 'AI Receptionist Demo Calls'), ('Demos.dc.html', 'Free Tools')])
 if 'MissedCalls.dc.html' not in f:
     open(fp, 'w').write(f.replace(A, A + extra))
+elif 'Receptionist.dc.html' not in f:
+    R = '<a href="Roi.dc.html" class="nx-foot" style="color: #B7C3BD">AI ROI Calculator</a></li>'
+    assert f.count(R) == 1, 'roi footer link not found'
+    open(fp, 'w').write(f.replace(R, R + li + '<a href="Receptionist.dc.html" class="nx-foot" style="color: #B7C3BD">AI Receptionist Demo Calls</a></li>'))
 cp = os.path.join(SRC, 'static/assets/consent.js')
 c = open(cp).read()
 M = "  // Contact form sent successfully"
@@ -965,6 +1237,9 @@ import glob
 for old in ['missed-call-walkthrough.mp4', 'missed-call-walkthrough-poster.jpg', 'roi-walkthrough.mp4', 'roi-walkthrough-poster.jpg']:
     try: os.remove(os.path.join(SRC, 'static/assets', old))
     except FileNotFoundError: pass
+os.makedirs(os.path.join(SRC, 'static/assets/receptionist'), exist_ok=True)
+for f in glob.glob('/home/claude/tools-build/receptionist/out/call-*.mp3'):
+    shutil.copy(f, os.path.join(SRC, 'static/assets/receptionist', os.path.basename(f)))
 for f in glob.glob('/home/claude/tools-build/media/*'):
     shutil.copy(f, os.path.join(SRC, 'static/assets', os.path.basename(f)))
 print('wired')
