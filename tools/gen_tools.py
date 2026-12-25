@@ -361,8 +361,8 @@ ROI_BODY = '\n'.join([
 # demos are in-house Nexora systems. Add the AI receptionist recording by setting "ready": True and filling in its fields.
 ROWS = [
     {"ready": False, "id": "receptionist", "eyebrow": "LISTEN · 1 MINUTE", "title": "Hear our AI receptionist take a real call", "desc": "", "cta": "Play the call", "href": "#receptionist", "video": "", "poster": "", "seconds": 0, "date": "", "portrait": False, "vlabel": "", "transcript": []},
-    {"ready": True, "id": "missed-calls", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "What are missed calls costing your business?", "desc": "Enter your weekly calls and what a new customer is worth, and see the revenue that unanswered calls could be putting at risk each month and each year.", "cta": "Calculate my number", "href": "MissedCalls.dc.html", "video": "/assets/missed-call-walkthrough.mp4", "poster": "/assets/missed-call-walkthrough-poster.jpg", "seconds": 10, "date": "2026-12-25", "portrait": False, "vlabel": "10-second walkthrough of the real calculator"},
-    {"ready": True, "id": "roi", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "Is automating a task worth the money?", "desc": "Add the hours a task takes, what that time costs and what automation would cost to set up and run. See the yearly savings and how many months it takes to pay back.", "cta": "Check my ROI", "href": "Roi.dc.html", "video": "/assets/roi-walkthrough.mp4", "poster": "/assets/roi-walkthrough-poster.jpg", "seconds": 12, "date": "2026-12-25", "portrait": False, "vlabel": "12-second walkthrough of the real calculator"},
+    {"ready": True, "id": "missed-calls", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "What are missed calls costing your business?", "desc": "Enter your weekly calls and what a new customer is worth, and see the revenue that unanswered calls could be putting at risk each month and each year.", "cta": "Calculate my number", "href": "MissedCalls.dc.html", "video": "/assets/missed-call-video.mp4", "poster": "/assets/missed-call-video-poster.jpg", "seconds": 27, "date": "2026-12-26", "portrait": False, "ratio": "16/9", "vlabel": "27-second video: the problem, then the real calculator"},
+    {"ready": True, "id": "roi", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "Is automating a task worth the money?", "desc": "Add the hours a task takes, what that time costs and what automation would cost to set up and run. See the yearly savings and how many months it takes to pay back.", "cta": "Check my ROI", "href": "Roi.dc.html", "video": "/assets/roi-walkthrough.mp4", "poster": "/assets/roi-walkthrough-poster.jpg", "seconds": 12, "date": "2026-12-25", "portrait": False, "ratio": "16/10", "vlabel": "12-second walkthrough of the real calculator"},
     {"ready": True, "id": "marketing", "eyebrow": "DEMO · 25 SECONDS", "title": "Watch our social media automation run", "desc": "The real system Nexora Studios uses for its own social media: content is created, captions are written for each platform, and posts are scheduled and published through Buffer.", "cta": "See AI Marketing Automation", "href": "Service-Marketing.dc.html", "video": "/assets/marketing-automation-demo.mp4", "poster": "/assets/marketing-automation-demo-poster.jpg", "seconds": 25, "date": "2026-12-22", "portrait": True, "vlabel": "In-house system, works without sound",
      "transcript": ["Content is created: a reel is built from a simple spec with 3 video clips, 5 captions, an end card and an original music bed.", "Captions for each platform: the same idea is written one way for the Facebook page and another way for the LinkedIn page.", "Scheduled and published via Buffer: the December 21 posts went out automatically to the Facebook page, the LinkedIn page and the founder's LinkedIn profile at 9:05, 9:06 and 9:32 AM ET.", "Live on the platforms: the published Facebook and LinkedIn posts, with Facebook showing \u201cPublished by Buffer\u201d.", "One content calendar: every post is planned and tracked in one place. Planned posts are hidden in this demo; only published posts are shown."]},
     {"ready": True, "id": "creative", "eyebrow": "DEMO · 20 SECONDS", "title": "See what our AI Creative Studio makes", "desc": "A short reel of content produced in-house, from UGC-style video ads and cinematic reels to carousels and social graphics, with human creative direction throughout.", "cta": "See AI Creative Studio", "href": "Service-Creative.dc.html", "video": "/assets/creative-portfolio.mp4", "poster": "/assets/creative-portfolio-poster.jpg?v=2", "seconds": 20, "date": "2026-12-22", "portrait": True, "vlabel": "In-house samples, captions on screen", "transcript": []},
@@ -428,7 +428,7 @@ DG_BODY = f'''<!-- 1 · HERO -->
 <a href="{{{{r.href}}}}" class="ft-pill" style="margin-top: 28px">{{{{r.cta}}}} <span aria-hidden="true">›</span></a>
 <sc-if value="{{{{r.hasTr}}}}" hint-placeholder-val="{{{{false}}}}"><details class="ft-tr" style="margin-top: 14px"><summary>Read the video transcript</summary><ol style="margin: 4px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #A3B1AA"><sc-for list="{{{{r.tr}}}}" as="t" hint-placeholder-count="3"><li>{{{{t.t}}}}</li></sc-for></ol></details></sc-if>
 </div>
-<figure class="ft-media" data-portrait="{{{{r.portrait}}}}" style="margin: 0"><video controls playsinline preload="none" poster="{{{{r.poster}}}}" aria-label="{{{{r.aria}}}}"><source src="{{{{r.video}}}}" type="video/mp4"></video><figcaption class="ft-vlabel">{{{{r.vlabel}}}}</figcaption></figure>
+<figure class="ft-media" data-portrait="{{{{r.portrait}}}}" style="margin: 0"><video style="aspect-ratio: {{{{r.ratio}}}}" controls playsinline preload="none" poster="{{{{r.poster}}}}" aria-label="{{{{r.aria}}}}"><source src="{{{{r.video}}}}" type="video/mp4"></video><figcaption class="ft-vlabel">{{{{r.vlabel}}}}</figcaption></figure>
 </article></sc-for>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px">
@@ -466,7 +466,7 @@ DG_JS = """class Component extends DCLogic {
       rows: rows.map((r, i) => ({
         id: r.id, hid: 'ft-' + r.id, first: i === 0 ? 'true' : 'false', flip: i % 2 ? 'true' : 'false',
         eyebrow: r.eyebrow, title: r.title, desc: r.desc, cta: r.cta, href: r.href,
-        video: r.video, poster: r.poster, portrait: r.portrait ? 'true' : 'false', vlabel: r.vlabel,
+        video: r.video, poster: r.poster, portrait: r.portrait ? 'true' : 'false', ratio: r.ratio || '9/16', vlabel: r.vlabel,
         aria: r.title + ' (video, ' + r.seconds + ' seconds)',
         tr: (r.transcript || []).map((t) => ({ t })), hasTr: !!(r.transcript && r.transcript.length)
       })),
@@ -475,10 +475,221 @@ DG_JS = """class Component extends DCLogic {
   }
 }"""
 
+# ---------------------------------------------------------------- 1b. missed-call page v2 (Enterprise 47-style layout, Nexora design)
+MC_CSS = """
+.mc-card{box-sizing:border-box;border-radius:28px;border:1px solid rgba(255,255,255,0.09);background:linear-gradient(180deg,#0B1210,#080D0C);padding:clamp(22px,3vw,36px)}
+.mc-res{border-color:rgba(142,240,197,0.32);background:radial-gradient(circle at 85% 0%,rgba(20,82,58,0.55),rgba(6,9,10,0) 55%),radial-gradient(circle at 0% 100%,rgba(255,106,43,0.08),rgba(6,9,10,0) 50%),#0A100E}
+.mc-sl{display:block;margin-top:22px}
+.mc-sl-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15.5px;font-weight:500;color:#E6EDEA}
+.mc-sl-top b{font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:500;color:#F4F7F5}
+.mc-range{-webkit-appearance:none;appearance:none;width:100%;height:30px;margin:8px 0 0;background:transparent;cursor:pointer}
+.mc-range:focus{outline:none}
+.mc-range::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(90deg,#8EF0C5 0%,#8EF0C5 var(--p),rgba(255,255,255,0.12) var(--p))}
+.mc-range::-moz-range-track{height:6px;border-radius:6px;background:linear-gradient(90deg,#8EF0C5 0%,#8EF0C5 var(--p),rgba(255,255,255,0.12) var(--p))}
+.mc-range::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-9px;border-radius:50%;background:#06090A;border:3px solid #8EF0C5;box-shadow:0 0 0 6px rgba(142,240,197,0.12)}
+.mc-range::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#06090A;border:3px solid #8EF0C5}
+.mc-range:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(142,240,197,0.45)}
+.mc-hint{margin:2px 0 0;font-size:12.5px;line-height:1.5;color:#7D8B85}
+.mc-sel,.mc-num{box-sizing:border-box;width:100%;min-height:52px;margin-top:10px;padding:0 16px;border-radius:14px;border:1px solid rgba(255,255,255,0.14);background:#06090A;color:#F4F7F5;font:inherit;font-size:16px}
+.mc-num{font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.mc-sel:focus,.mc-num:focus{outline:2px solid #8EF0C5;outline-offset:1px;border-color:transparent}
+.mc-big{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:clamp(48px,6.4vw,88px);line-height:0.95;letter-spacing:-0.05em;font-variant-numeric:tabular-nums}
+.mc-tile{padding:16px 18px;border-radius:16px;border:1px solid rgba(255,255,255,0.09);background:rgba(6,9,10,0.55)}
+.mc-tile span{display:block;font-size:13px;color:#98A6A0}
+.mc-tile b{display:block;margin-top:6px;font-family:'Inter Tight',sans-serif;font-size:26px;font-weight:700;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
+.mc-bar{height:10px;border-radius:10px;background:rgba(255,255,255,0.08);overflow:hidden}
+.mc-bar i{display:block;height:100%;border-radius:10px;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.mc-share{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.14);background:transparent;color:#C8D3CE;font:inherit;font-size:13.5px;cursor:pointer}
+.mc-share:hover{border-color:rgba(142,240,197,0.45);color:#F4F7F5}
+.mc-share:focus-visible{outline:2px solid #8EF0C5;outline-offset:2px}
+.mc-vid{border-radius:24px;border:1px solid rgba(142,240,197,0.28);background:#050807;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,0.5)}
+.mc-vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.mc-math{padding:26px 26px 28px;border-radius:22px;border:1px solid rgba(255,255,255,0.08);background:#0A100E}
+.mc-grid2{display:grid;grid-template-columns:minmax(0,0.95fr) minmax(0,1.05fr);gap:20px;align-items:start}
+.mc-sticky{position:sticky;top:96px}
+@media (max-width:960px){.mc-grid2{grid-template-columns:minmax(0,1fr)}.mc-sticky{position:static}}
+@media (prefers-reduced-motion:reduce){.mc-bar i{transition:none}}
+"""
+CSS = CSS + MC_CSS
+
+MC_FAQS = [
+    ["Why do missed calls matter so much for a small business?", "Many people who call a small business are ready to book or buy, and if nobody answers they often try the next business on the list instead. Each unanswered call can be a lost job, appointment or sale, which is why the cost adds up quickly over a year.", "", ""],
+    ["How can I find my real missed-call rate?", "Most phone systems and carriers show total and missed calls in a call log or report. Look at one normal week, including evenings, weekends and lunch breaks, and divide missed calls by total calls. That percentage is the number to use in the calculator.", "", ""],
+    ["Where do the industry starting numbers come from?", "They are example starting values to save you typing, not industry research or averages. Move every slider to match your own business before you rely on the result.", "", ""],
+    ["Is this calculator accurate?", "It is only as accurate as the numbers you enter, and it is an estimate, not a forecast. Some callers do leave a message or call back, which is why the calculator lets you set how many do not. Use the result as a sense of scale.", "", ""],
+    ["What does an AI receptionist actually do?", "It answers your calls in a natural voice at any hour, answers common questions from information you approve, takes the caller's details, offers a booking or callback, and sends you a summary straight away. Anything complex goes to a person.", "See our AI receptionist service", "Service-Chatbots.dc.html"],
+    ["Do you store the numbers I enter?", "No. The calculation runs in your browser. Nothing is sent to or stored by Nexora Studios. If you use the share buttons, your numbers are included in the link you share, and nowhere else.", "", ""],
+]
+
+# example starting values per business type: calls/week, % unanswered, % new customers, % you would win, % who never call back, customer value
+MC_IND = [
+    ["home", "Home services (plumbing, HVAC, electrical)", 70, 22, 45, 35, 60, 420],
+    ["dental", "Dental and medical practices", 110, 15, 30, 55, 50, 260],
+    ["legal", "Law firms", 40, 25, 55, 25, 70, 1500],
+    ["salon", "Salons and spas", 80, 20, 35, 50, 55, 95],
+    ["realestate", "Real estate", 35, 30, 60, 15, 65, 2500],
+    ["restaurant", "Restaurants and catering", 120, 25, 30, 55, 60, 70],
+    ["other", "Other local business", 50, 20, 40, 35, 60, 300],
+]
+
+MC_SLIDE = """<sc-for list="{{sliders}}" as="f" hint-placeholder-count="5"><label class="mc-sl" for="{{f.id}}"><span class="mc-sl-top">{{f.label}}<b>{{f.show}}</b></span><input class="mc-range" id="{{f.id}}" type="range" min="{{f.min}}" max="{{f.max}}" step="{{f.step}}" value="{{f.val}}" style="--p: {{f.pct}}" aria-describedby="{{f.hid}}" aria-valuetext="{{f.show}}" onChange="{{f.set}}"><p class="mc-hint" id="{{f.hid}}">{{f.hint}}</p></label></sc-for>"""
+
+MC_BODY = f'''<!-- 1 · HERO + VIDEO -->
+<section aria-labelledby="mc-h1" style="position: relative; padding: 44px 32px 64px; overflow: hidden">
+{BG_SVG}
+<div style="position: relative; max-width: 1240px; margin: 0 auto">
+<nav aria-label="Breadcrumb" class="nx-in" style="{MONO}; font-size: 12px; letter-spacing: 0.08em; color: #7D8B85"><ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px"><li><a href="Main.dc.html" class="nx-link" style="color: #98A6A0">Home</a></li><li aria-hidden="true">/</li><li><a href="Demos.dc.html" class="nx-link" style="color: #98A6A0">Free Tools</a></li><li aria-hidden="true">/</li><li aria-current="page" style="color: #E6EDEA">Missed-Call Cost Calculator</li></ol></nav>
+<div style="margin-top: 34px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 40px 56px; align-items: center">
+<div style="min-width: 0">
+<p class="nx-in" style="margin: 0; display: inline-flex; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(142,240,197,0.35); background: rgba(142,240,197,0.06); {MONO}; font-size: 12px; letter-spacing: 0.14em; color: #8EF0C5">FREE TOOL · 30 SECONDS · NO SIGN-UP</p>
+<h1 id="mc-h1" class="nx-in" style="margin: 24px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(40px, 4.8vw, 68px); line-height: 1; letter-spacing: -0.05em; animation-delay: .1s">How much are <span style="background: linear-gradient(90deg, #8EF0C5 0%, #C9F7E2 55%, #FF8A5C 100%); -webkit-background-clip: text; background-clip: text; color: transparent">missed calls</span> costing your business?</h1>
+<p class="nx-in" style="margin: 24px 0 0; max-width: 560px; font-size: 18px; line-height: 1.65; color: #B7C3BD; animation-delay: .16s">Every unanswered call can be a customer who rings someone else instead. Move the sliders to match your business and see what missed calls could be costing you each year.</p>
+</div>
+<figure class="mc-vid nx-in" style="margin: 0; animation-delay: .2s"><video controls playsinline preload="metadata" poster="/assets/missed-call-video-poster.jpg" aria-label="27-second video: what missed calls cost a small business, and how to use this calculator"><source src="/assets/missed-call-video.mp4" type="video/mp4"></video><figcaption style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 18px; font-size: 14px"><strong style="font-weight: 600; color: #F4F7F5">Watch in 27 seconds</strong><span style="color: #8E9B95">Then try it yourself below</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- 2 · CALCULATOR -->
+<section aria-label="Missed-call cost calculator" style="padding: 0 32px 40px">
+<div class="mc-grid2" style="max-width: 1240px; margin: 0 auto">
+<div class="mc-card">
+<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.025em">Your business</h2>
+<p style="margin: 6px 0 0; font-size: 14.5px; color: #98A6A0">Pick the closest business type, then move every slider to match your real numbers.</p>
+<label for="mc-ind" style="display: block; margin-top: 22px; font-size: 15.5px; font-weight: 500; color: #E6EDEA">Business type<select class="mc-sel" id="mc-ind" value="{{{{ind}}}}" onChange="{{{{pickInd}}}}" aria-describedby="mc-ind-h"><sc-for list="{{{{inds}}}}" as="o" hint-placeholder-count="7"><option value="{{{{o.v}}}}">{{{{o.label}}}}</option></sc-for></select></label>
+<p class="mc-hint" id="mc-ind-h" style="margin-top: 8px">Example starting values only, not industry data.</p>
+{MC_SLIDE}
+<label for="mc-value" style="display: block; margin-top: 22px; font-size: 15.5px; font-weight: 500; color: #E6EDEA">Average value of a new customer ($)<input class="mc-num" id="mc-value" type="number" inputmode="decimal" min="0" step="10" value="{{{{value}}}}" aria-describedby="mc-value-h" onChange="{{{{setValue}}}}"></label>
+<p class="mc-hint" id="mc-value-h" style="margin-top: 8px">Use the first job, or what a customer is worth over a year if they come back.</p>
+</div>
+
+<div class="mc-card mc-res mc-sticky" aria-live="polite">
+<p style="margin: 0; {MONO}; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5">ESTIMATED REVENUE AT RISK</p>
+<p style="margin: 14px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px"><span class="mc-big">{{{{year}}}}</span><span style="font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 500; color: #A3B1AA">per year</span></p>
+<p style="margin: 10px 0 0; font-size: 16px; color: #C3D0CA">About <strong style="color: #FFFFFF">{{{{month}}}}</strong> a month, or <strong style="color: #FFFFFF">{{{{week}}}}</strong> every week.</p>
+<div style="margin-top: 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div class="mc-tile"><span>Missed calls a year</span><b>{{{{missedYr}}}}</b></div>
+<div class="mc-tile"><span>New customers lost</span><b>{{{{lostYr}}}}</b></div>
+<div class="mc-tile"><span>Lost per missed call</span><b>{{{{perCall}}}}</b></div>
+</div>
+<div style="margin-top: 24px">
+<p style="margin: 0 0 8px; display: flex; justify-content: space-between; font-size: 14px; color: #C3D0CA"><span>Calls answered today</span><b style="font-weight: 600; color: #F4F7F5">{{{{answered}}}}</b></p>
+<div class="mc-bar"><i style="width: {{{{answeredW}}}}; background: linear-gradient(90deg, #FF8A5C, #FFB28F)"></i></div>
+<p style="margin: 16px 0 8px; display: flex; justify-content: space-between; font-size: 14px; color: #C3D0CA"><span>With an AI receptionist answering 24/7</span><b style="font-weight: 600; color: #8EF0C5">every call</b></p>
+<div class="mc-bar"><i style="width: 100%; background: linear-gradient(90deg, #8EF0C5, #C9F7E2)"></i></div>
+</div>
+<div style="margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="Service-Chatbots.dc.html" class="ft-pill">See how an AI receptionist works ›</a>
+<a href="Contact.dc.html" class="nx-ghost" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.18); color: #F4F7F5; font-weight: 500; font-size: 15px">Book a free discovery call</a>
+</div>
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13.5px; color: #8E9B95"><span style="margin-right: 4px">Share your result:</span><button type="button" class="mc-share" onClick="{{{{copy}}}}">{{{{copyLabel}}}}</button><a class="mc-share" href="{{{{liHref}}}}" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn (opens in a new tab)">LinkedIn</a><a class="mc-share" href="{{{{fbHref}}}}" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook (opens in a new tab)">Facebook</a></div>
+<p style="margin: 18px 0 0; font-size: 12.5px; line-height: 1.6; color: #7D8B85">This is an estimate based only on the numbers you enter. It is not a forecast or a guarantee of results. Nothing you type is stored or sent anywhere.</p>
+</div>
+</div>
+</section>
+
+<!-- 3 · HOW THE MATH WORKS -->
+<section aria-labelledby="mc-math-h" style="padding: 90px 32px 20px">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 id="mc-math-h" style="{H2}">How the math works</h2>
+<ol style="list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px">
+<li class="mc-math"><span style="{MONO}; font-size: 13px; color: #8EF0C5">01</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">Missed calls</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">Calls per week × 52 weeks × the share of calls that go unanswered.</p></li>
+<li class="mc-math"><span style="{MONO}; font-size: 13px; color: #8EF0C5">02</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">Customers lost</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">Missed calls × the share who never call back × the share who were new customers × the share you would normally win.</p></li>
+<li class="mc-math"><span style="{MONO}; font-size: 13px; color: #FF8A5C">03</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">Revenue at risk</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">Customers lost × the average value of a new customer, shown per year, per month and per week.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- 4 · FAQ -->
+<section aria-labelledby="mc-faq-h" style="padding: 90px 32px 40px">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 id="mc-faq-h" style="{H2}">Questions small business owners ask</h2>
+<div style="margin-top: 32px; border-top: 1px solid rgba(255,255,255,0.1)">
+<sc-for list="{{{{faqs}}}}" as="q" hint-placeholder-count="6"><details class="ft-faq"><summary>{{{{q.q}}}}<span class="ft-pm" aria-hidden="true">+</span></summary><p style="margin: 0 0 24px; max-width: 880px; font-size: 16px; color: #A3B1AA">{{{{q.a}}}}</p><sc-if value="{{{{q.has}}}}" hint-placeholder-val="{{{{false}}}}"><a href="{{{{q.href}}}}" class="nx-link" style="display: inline-flex; align-items: center; min-height: 44px; margin: -12px 0 14px; color: #8EF0C5; font-size: 15px; font-weight: 600">{{{{q.label}}}} ›</a></sc-if></details></sc-for>
+</div>
+</div>
+</section>
+
+<!-- 5 · CTA -->
+<section aria-labelledby="mc-cta-h" style="padding: 60px 32px 120px">
+<div style="box-sizing: border-box; max-width: 1240px; margin: 0 auto; padding: clamp(30px, 4.5vw, 56px); border-radius: 30px; border: 1px solid rgba(142,240,197,0.28); background: radial-gradient(circle at 92% 20%, rgba(255,106,43,0.14), rgba(6,9,10,0) 50%), radial-gradient(circle at 10% 100%, rgba(20,82,58,0.5), rgba(6,9,10,0) 55%), #0A100E; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 460px; min-width: 0"><h2 id="mc-cta-h" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: clamp(30px, 3.4vw, 46px); font-weight: 700; line-height: 1.05; letter-spacing: -0.04em">Stop losing callers after hours.</h2><p style="margin: 14px 0 0; max-width: 560px; font-size: 16.5px; color: #A3B1AA">On a free 30-minute call we will look at your calls and follow-ups, and tell you honestly whether an AI receptionist would pay for itself.</p></div>
+<a href="Contact.dc.html" class="nx-btn" style="display: inline-flex; align-items: center; gap: 8px; min-height: 54px; padding: 0 28px; border-radius: 999px; background: #FF6A2B; color: #06090A; font-weight: 600; font-size: 16px">Book Your AI Discovery Call</a>
+</div>
+</section>'''
+
+MC_JS = """class Component extends DCLogic {
+  _ind() { return """ + json.dumps(MC_IND) + """; }
+  _keys() { return ['calls', 'miss', 'newc', 'win', 'gone']; }
+  _base() { const st = this.state || {}; const I = this._ind(); const row = I.find((r) => r[0] === st.ind) || I[0]; return row; }
+  _val(k) {
+    const st = this.state || {}; const row = this._base(); const i = this._keys().indexOf(k);
+    const d = k === 'value' ? row[7] : row[2 + i];
+    const v = st.v && k in st.v ? st.v[k] : d; const x = parseFloat(v); return isFinite(x) ? x : 0;
+  }
+  _used() { if (this._u) return; this._u = true; try { document.dispatchEvent(new CustomEvent('nx:tool', { detail: { tool: 'missed_call_calculator' } })); } catch (e) {} }
+  _patch(p) { this._used(); this._dirty = true; const st = this.state || {}; this.setState({ v: Object.assign({}, st.v || {}, p) }); }
+  componentDidMount() {
+    try {
+      const q = new URLSearchParams(location.search); const I = this._ind(); const v = {};
+      const map = { c: 'calls', m: 'miss', n: 'newc', w: 'win', g: 'gone', v: 'value' };
+      Object.keys(map).forEach((k) => { if (q.has(k) && isFinite(parseFloat(q.get(k)))) v[map[k]] = q.get(k); });
+      const ind = q.get('i');
+      if (Object.keys(v).length || (ind && I.some((r) => r[0] === ind))) this.setState({ ind: I.some((r) => r[0] === ind) ? ind : I[0][0], v });
+    } catch (e) {}
+  }
+  componentDidUpdate() {
+    if (!this._dirty) return; this._dirty = false;
+    try { history.replaceState(null, '', location.pathname + '?' + this._query()); } catch (e) {}
+  }
+  _query() {
+    const st = this.state || {}; const I = this._ind();
+    return 'i=' + (st.ind || I[0][0]) + '&c=' + this._val('calls') + '&m=' + this._val('miss') + '&n=' + this._val('newc') + '&w=' + this._val('win') + '&g=' + this._val('gone') + '&v=' + this._val('value');
+  }
+  _usd(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+  renderVals() {
+    const st = this.state || {}; const I = this._ind();
+    const ind = I.some((r) => r[0] === st.ind) ? st.ind : I[0][0];
+    const S = [
+      ['calls', 'Inbound calls per week', 5, 500, 5, '', 'All calls to your business in a normal week.'],
+      ['miss', 'Calls that go unanswered', 0, 60, 1, '%', 'Include evenings, weekends, lunch and calls while you are on a job. Not sure? Check one week of your call log.'],
+      ['gone', 'Missed callers who never call back', 0, 100, 5, '%', 'They do not leave a message or try again.'],
+      ['newc', 'Missed callers who were new customers', 0, 100, 5, '%', 'Rather than existing customers or other calls.'],
+      ['win', 'New callers you would normally win', 0, 100, 5, '%', 'When you do get to speak to them.']
+    ];
+    const calls = Math.max(0, this._val('calls')), miss = Math.min(100, Math.max(0, this._val('miss'))), gone = Math.min(100, Math.max(0, this._val('gone'))),
+      newc = Math.min(100, Math.max(0, this._val('newc'))), win = Math.min(100, Math.max(0, this._val('win'))), value = Math.max(0, this._val('value'));
+    const missedYr = calls * 52 * miss / 100;
+    const lostYr = missedYr * gone / 100 * newc / 100 * win / 100;
+    const year = lostYr * value;
+    let url = 'https://ai.nexorastudios.me/tools/missed-call-calculator/';
+    const shareUrl = url + '?' + this._query();
+    return {
+      inds: I.map((r) => ({ v: r[0], label: r[1] })), ind,
+      pickInd: (e) => { this._used(); this._dirty = true; this.setState({ ind: e && e.target ? e.target.value : ind, v: {}, copied: false }); },
+      sliders: S.map(([k, label, min, max, step, suf, hint]) => {
+        const val = this._val(k); const pct = Math.round((Math.min(max, Math.max(min, val)) - min) / (max - min) * 100);
+        return { id: 'mc-' + k, hid: 'mc-' + k + '-h', label, min, max, step, val: String(val), pct: pct + '%', show: (suf === '%' ? val + '%' : val.toLocaleString('en-US')), hint,
+          set: (e) => this._patch({ [k]: e && e.target ? e.target.value : val }) };
+      }),
+      value: String(this._val('value')), setValue: (e) => this._patch({ value: e && e.target ? e.target.value : '' }),
+      year: this._usd(year), month: this._usd(year / 12), week: this._usd(year / 52),
+      missedYr: Math.round(missedYr).toLocaleString('en-US'), lostYr: Math.round(lostYr).toLocaleString('en-US'),
+      perCall: missedYr > 0 ? this._usd(year / missedYr) : '$0',
+      answered: Math.round(100 - miss) + '%', answeredW: Math.round(100 - miss) + '%',
+      copyLabel: st.copied ? 'Link copied' : 'Copy link',
+      copy: () => { try { navigator.clipboard.writeText(shareUrl).then(() => this.setState({ copied: true })); } catch (e) {} },
+      liHref: 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl),
+      fbHref: 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(shareUrl),
+      faqs: """ + json.dumps(MC_FAQS) + """.map(([q, a, label, href]) => ({ q, a, label, href, has: !!href }))
+    };
+  }
+}"""
+
 PAGES = [
     dict(design='MissedCalls.dc.html', path='/tools/missed-call-calculator/', crumb='Missed-Call Cost Calculator',
-         title='Missed-Call Cost Calculator for Small Businesses | Nexora',
-         desc='Free missed-call cost calculator: enter five numbers to see what unanswered calls could cost your small business each month and year. No sign-up.',
+         title='Missed Call Cost Calculator for Small Businesses | Nexora',
+         desc='Free missed call cost calculator: move the sliders to see how much revenue unanswered calls could be costing your small business each year. No sign-up.',
          body=MC_BODY, code=MC_JS, height=3400, app='Missed-Call Cost Calculator'),
     dict(design='Roi.dc.html', path='/tools/ai-roi-calculator/', crumb='AI Automation ROI Calculator',
          title='AI Automation ROI Calculator for Small Businesses | Nexora',
@@ -500,6 +711,8 @@ def head_for(p):
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": p['crumb'], "item": url}]},
     ]
+    if p['design'] == 'MissedCalls.dc.html':
+        graph.append({"@type": "VideoObject", "@id": url + "#video", "name": "What missed calls cost a small business", "description": "A 27-second video: a shop closes for the night, a new customer calls, nobody answers and she calls someone else; then the missed-call cost calculator shows what that could cost a year.", "thumbnailUrl": SITE + "/assets/missed-call-video-poster.jpg", "contentUrl": SITE + "/assets/missed-call-video.mp4", "uploadDate": "2026-12-26", "duration": "PT27S", "publisher": {"@id": SITE + "/#org"}})
     if p['app']:
         graph.append({"@type": "WebApplication", "@id": url + "#app", "name": p['app'], "url": url, "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": SITE + "/#org"}})
     else:
@@ -577,6 +790,9 @@ if "key: 'tools'" not in h:
     h = h.replace('"options":["home","services","solutions","process","about","blog","faq","contact","assessment","casestudies","none"]', '"options":["home","services","solutions","process","about","blog","faq","contact","assessment","casestudies","tools","none"]')
     open(hp, 'w').write(h)
 import glob
+for old in ['missed-call-walkthrough.mp4', 'missed-call-walkthrough-poster.jpg']:
+    try: os.remove(os.path.join(SRC, 'static/assets', old))
+    except FileNotFoundError: pass
 for f in glob.glob('/home/claude/tools-build/media/*'):
     shutil.copy(f, os.path.join(SRC, 'static/assets', os.path.basename(f)))
 print('wired')
