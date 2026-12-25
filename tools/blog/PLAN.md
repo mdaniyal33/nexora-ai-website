@@ -39,10 +39,12 @@ and "People also ask"), pick keywords no published article targets, and add them
 | 2026-12-16 | AI Receptionist for Law Firms: Costs, Intake and Ethics | ai-receptionist-for-law-firms | ai receptionist for law firms | live |
 | 2026-12-18 | This Week in AI for Small Business: December 18, 2026 | ai-news-small-business-2026-12-18 | ai news for small business (weekly roundup) | live |
 | 2026-12-21 | AI Agents for Small Business: What They Are and Where They Help | ai-agents-for-small-business | ai agents for small business | live |
-| 2026-12-23 | Best AI Tools for Small Business (by Task) | best-ai-tools-for-small-business | best ai tools for small business | draft |
+| 2026-12-23 | Best AI Tools for Small Business (by Task) | best-ai-tools-for-small-business | best ai tools for small business | live |
+| 2026-12-25 | This Week in AI for Small Business: December 25, 2026 | ai-news-small-business-2026-12-25 | ai news for small business (weekly roundup) | draft |
 
 ## Pending links (add when the draft goes live)
 
-- best-ai-tools-for-small-business: in ai-for-small-business.md, at the end of the FAQ answer "What is the best AI for a small business?", add "For specific picks and prices by task, see our guide to the [best AI tools for small business](/blog/best-ai-tools-for-small-business/)." Not added yet because a live page must not link to an unpublished draft.
+- ai-news-small-business-2026-12-25: in ai-news-small-business-2026-12-18.md, at the end of "## Getting started", add "For the following week's news, see [This Week in AI for Small Business: December 25, 2026](/blog/ai-news-small-business-2026-12-25/)." Not added yet because a live page must not link to an unpublished draft.
+- Done 2026-12-25: the best-ai-tools-for-small-business link was added to the FAQ answer "What is the best AI for a small business?" in ai-for-small-business.md (the article was approved and is live).
 - Done 2026-12-23: the ai-agents-for-small-business link was added to ai-for-small-business.md and the ai-news-small-business-2026-12-18 link to chatgpt-for-small-business.md (both drafts were approved and are live). zapier-vs-make-vs-n8n.md has no natural "AI agents" spot in its "What about AI steps?" section, so no link was added there; the new best-ai-tools article links to the agents guide instead.
 - Done 2026-12-18: the ai-receptionist-for-law-firms link was added to ai-receptionist-for-small-business.md (the law firms article is now live).
