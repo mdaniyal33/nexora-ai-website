@@ -196,7 +196,7 @@ MC_FIX = '''<section aria-labelledby="tc-fix-h" style="padding: 120px 32px; bord
 <h2 id="tc-fix-h" style="''' + H2 + '''">Every call answered. <span style="font-weight: 300; color: #8E9B95">Day or night.</span></h2>
 <p style="margin: 20px 0 0; max-width: 560px; font-size: 17px; color: #B7C3BD">With your current numbers, <strong style="color: #F4F7F5">{{missed}} calls a month</strong> go unanswered. An AI receptionist picks up each one, so callers get help instead of a voicemail.</p>
 <div style="margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px">
-<a href="Demos.dc.html" class="nx-btn" style="display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #8EF0C5; color: #06090A; font-weight: 600; font-size: 15.5px">Watch our AI systems at work<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a href="Demos.dc.html#demos" class="nx-btn" style="display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #8EF0C5; color: #06090A; font-weight: 600; font-size: 15.5px">Watch our AI systems at work<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a href="Contact.dc.html" class="nx-btn" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #FF6A2B; color: #06090A; font-weight: 600; font-size: 15.5px">Book Your AI Discovery Call</a>
 </div>
 <p style="margin: 18px 0 0; font-size: 14.5px; color: #98A6A0">Want the details first? Read <a href="/blog/ai-receptionist-for-small-business/" class="nx-link" style="color: #8EF0C5">how an AI receptionist works for a small business</a> or see our <a href="Service-Chatbots.dc.html" class="nx-link" style="color: #8EF0C5">AI chatbots and receptionist service</a>.</p>
@@ -380,34 +380,33 @@ DG_CARD = '''<sc-for list="{{demos}}" as="d" hint-placeholder-count="2"><article
 </div>
 </article></sc-for>'''
 
-DG_BODY = f'''<!-- 1 · HERO -->
-<section aria-labelledby="dg-h1" style="position: relative; padding: 48px 32px 70px; overflow: hidden">
+TOOLS_CARDS = f"""<a href="MissedCalls.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">CALCULATOR · 1 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">Missed-Call Cost Calculator</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">See what unanswered calls could be costing you each month.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Open the calculator ›</span></a>
+<a href="Roi.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">CALCULATOR · 1 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">AI Automation ROI Calculator</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">Check the yearly savings and payback period of automating a task.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Open the calculator ›</span></a>
+<a href="Assessment.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">ASSESSMENT · 2 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">AI Readiness Assessment</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">Six questions that point to the best place to start with AI.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Take the assessment ›</span></a>"""
+
+DG_BODY = f'''<!-- 1 · HERO + TOOLS -->
+<section aria-labelledby="dg-h1" style="position: relative; padding: 48px 32px 110px; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,0.05)">
 {BG_SVG}
 <div style="position: relative; max-width: 1320px; margin: 0 auto">
-{crumbs('Demos')}
-<p class="nx-in" style="margin: 40px 0 24px; display: flex; align-items: center; gap: 10px; {MONO}; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5"><span class="nx-pulse" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #8EF0C5"></span>DEMOS · REAL SYSTEMS, RECORDED</p>
-<h1 id="dg-h1" class="nx-in" style="margin: 0; max-width: 980px; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(44px, 5.4vw, 78px); line-height: 0.98; letter-spacing: -0.05em; animation-delay: .1s"><span style="background: linear-gradient(90deg, #8EF0C5 0%, #C9F7E2 55%, #FF8A5C 100%); -webkit-background-clip: text; background-clip: text; color: transparent">See our AI systems</span> at work.</h1>
-<p class="nx-in" style="margin: 28px 0 0; max-width: 660px; font-size: 18px; line-height: 1.65; color: #B7C3BD; animation-delay: .16s">Short recordings of AI and automation systems we built and run for Nexora Studios itself. No mockups: each video shows the real system doing its job.</p>
-<aside aria-label="About these demos" class="nx-in" style="margin-top: 30px; max-width: 660px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(142,240,197,0.25); background: rgba(142,240,197,0.05); font-size: 13.5px; line-height: 1.6; color: #B7C3BD; animation-delay: .22s"><strong style="color: #8EF0C5; font-weight: 600">Transparency note:</strong> These are in-house Nexora Studios systems, not client projects. Where a demo uses made-up data, the video says so.</aside>
+{crumbs('Free Tools')}
+<p class="nx-in" style="margin: 40px 0 24px; display: flex; align-items: center; gap: 10px; {MONO}; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5"><span class="nx-pulse" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #8EF0C5"></span>FREE TOOLS · NO SIGN-UP</p>
+<h1 id="dg-h1" class="nx-in" style="margin: 0; max-width: 980px; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(44px, 5.4vw, 78px); line-height: 0.98; letter-spacing: -0.05em; animation-delay: .1s"><span style="background: linear-gradient(90deg, #8EF0C5 0%, #C9F7E2 55%, #FF8A5C 100%); -webkit-background-clip: text; background-clip: text; color: transparent">Free AI tools</span> for small businesses.</h1>
+<p class="nx-in" style="margin: 28px 0 0; max-width: 660px; font-size: 18px; line-height: 1.65; color: #B7C3BD; animation-delay: .16s">Work out what AI and automation could be worth to your business, then watch real systems we built doing the job. Every tool runs in your browser, free, with nothing to sign up for.</p>
+<div class="nx-in" style="margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; animation-delay: .22s">
+{TOOLS_CARDS}
+</div>
 </div>
 </section>
 
-<!-- 2 · GALLERY -->
-<section aria-label="Demo videos" style="padding: 0 32px 120px; border-bottom: 1px solid rgba(255,255,255,0.05)">
-<div style="max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; align-items: start">
-{DG_CARD}
-</div>
-</section>
-
-<!-- 3 · FREE TOOLS -->
-<section aria-labelledby="dg-tools-h" style="padding: 120px 32px">
+<!-- 2 · DEMO VIDEOS -->
+<section id="demos" aria-labelledby="dg-demos-h" style="padding: 120px 32px">
 <div style="max-width: 1320px; margin: 0 auto">
-<p style="margin: 0 0 22px; {MONO}; font-size: 12px; letter-spacing: 0.18em; color: #8EF0C5">FREE TOOLS</p>
-<h2 id="dg-tools-h" style="{H2}">Work out what it is worth <span style="font-weight: 300; color: #8E9B95">for your business.</span></h2>
-<div style="margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-<a href="MissedCalls.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">CALCULATOR · 1 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">Missed-Call Cost Calculator</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">See what unanswered calls could be costing you each month.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Open the calculator ›</span></a>
-<a href="Roi.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">CALCULATOR · 1 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">AI Automation ROI Calculator</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">Check the yearly savings and payback period of automating a task.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Open the calculator ›</span></a>
-<a href="Assessment.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">ASSESSMENT · 2 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">AI Readiness Assessment</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">Six questions that point to the best place to start with AI.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Take the assessment ›</span></a>
+<p style="margin: 0 0 22px; {MONO}; font-size: 12px; letter-spacing: 0.18em; color: #8EF0C5">DEMOS · REAL SYSTEMS, RECORDED</p>
+<h2 id="dg-demos-h" style="{H2}">See our AI systems <span style="font-weight: 300; color: #8E9B95">at work.</span></h2>
+<p style="margin: 20px 0 0; max-width: 660px; font-size: 16.5px; color: #A3B1AA">Short recordings of AI and automation systems we built and run for Nexora Studios itself. No mockups: each video shows the real system doing its job.</p>
+<aside aria-label="About these demos" style="margin-top: 24px; max-width: 660px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(142,240,197,0.25); background: rgba(142,240,197,0.05); font-size: 13.5px; line-height: 1.6; color: #B7C3BD"><strong style="color: #8EF0C5; font-weight: 600">Transparency note:</strong> These are in-house Nexora Studios systems, not client projects. Where a demo uses made-up data, the video says so.</aside>
+<div style="margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; align-items: start">
+{DG_CARD.replace('<h2 id="{{d.hid}}"', '<h3 id="{{d.hid}}"').replace('{{d.title}}</h2>', '{{d.title}}</h3>')}
 </div>
 <div style="margin-top: 56px; padding: clamp(28px, 4vw, 48px); border-radius: 28px; border: 1px solid rgba(255,138,92,0.3); background: radial-gradient(circle at 90% 10%, rgba(255,106,43,0.12), rgba(6,9,10,0) 55%), #0A100E; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
 <div style="flex: 1 1 420px; min-width: 0"><h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: clamp(26px, 2.6vw, 36px); font-weight: 700; letter-spacing: -0.03em">Want a system like these for your business?</h2><p style="margin: 10px 0 0; font-size: 16px; color: #A3B1AA">Tell us about your process on a free 30-minute call, and we will show you what we would build first.</p></div>
@@ -440,9 +439,9 @@ PAGES = [
          title='AI Automation ROI Calculator for Small Businesses | Nexora',
          desc='Free AI automation ROI calculator: see the yearly savings and payback period of automating a task, including setup and running costs. No sign-up.',
          body=ROI_BODY, code=ROI_JS, height=3200, app='AI Automation ROI Calculator'),
-    dict(design='Demos.dc.html', path='/demos/', crumb='Demos',
-         title='AI Automation Demos: See Real Systems at Work | Nexora',
-         desc='Watch short recordings of real AI and automation systems Nexora Studios built and runs in-house, from social media automation to AI-made content.',
+    dict(design='Demos.dc.html', path='/free-tools/', crumb='Free Tools',
+         title='Free AI Tools for Small Businesses | Nexora Studios',
+         desc='Free AI tools for small businesses: a missed-call cost calculator, an AI automation ROI calculator, a readiness assessment and demos of real AI systems.',
          body=DG_BODY, code=DG_JS, height=3000, app=None),
 ]
 
@@ -508,7 +507,7 @@ f = open(fp).read()
 A = '<a href="Assessment.dc.html" class="nx-foot" style="color: #B7C3BD">AI Readiness Assessment</a></li>'
 assert f.count(A) == 1, 'footer anchor not found'
 li = f[f.rfind('<li', 0, f.index(A)):f.index(A)]
-extra = ''.join(f'{li}<a href="{h}" class="nx-foot" style="color: #B7C3BD">{t}</a></li>' for h, t in [('MissedCalls.dc.html', 'Missed-Call Cost Calculator'), ('Roi.dc.html', 'AI ROI Calculator'), ('Demos.dc.html', 'Demos')])
+extra = ''.join(f'{li}<a href="{h}" class="nx-foot" style="color: #B7C3BD">{t}</a></li>' for h, t in [('MissedCalls.dc.html', 'Missed-Call Cost Calculator'), ('Roi.dc.html', 'AI ROI Calculator'), ('Demos.dc.html', 'Free Tools')])
 if 'MissedCalls.dc.html' not in f:
     open(fp, 'w').write(f.replace(A, A + extra))
 cp = os.path.join(SRC, 'static/assets/consent.js')
