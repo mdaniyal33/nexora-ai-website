@@ -362,7 +362,7 @@ ROI_BODY = '\n'.join([
 ROWS = [
     {"ready": False, "id": "receptionist", "eyebrow": "LISTEN · 1 MINUTE", "title": "Hear our AI receptionist take a real call", "desc": "", "cta": "Play the call", "href": "#receptionist", "video": "", "poster": "", "seconds": 0, "date": "", "portrait": False, "vlabel": "", "transcript": []},
     {"ready": True, "id": "missed-calls", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "What are missed calls costing your business?", "desc": "Enter your weekly calls and what a new customer is worth, and see the revenue that unanswered calls could be putting at risk each month and each year.", "cta": "Calculate my number", "href": "MissedCalls.dc.html", "video": "/assets/missed-call-video.mp4", "poster": "/assets/missed-call-video-poster.jpg", "seconds": 27, "date": "2026-12-26", "portrait": False, "ratio": "16/9", "vlabel": "27-second video: the problem, then the real calculator"},
-    {"ready": True, "id": "roi", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "Is automating a task worth the money?", "desc": "Add the hours a task takes, what that time costs and what automation would cost to set up and run. See the yearly savings and how many months it takes to pay back.", "cta": "Check my ROI", "href": "Roi.dc.html", "video": "/assets/roi-walkthrough.mp4", "poster": "/assets/roi-walkthrough-poster.jpg", "seconds": 12, "date": "2026-12-25", "portrait": False, "ratio": "16/10", "vlabel": "12-second walkthrough of the real calculator"},
+    {"ready": True, "id": "roi", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "Is automating a task worth the money?", "desc": "Add the hours a task takes, what that time costs and what automation would cost to set up and run. See the yearly savings and how many months it takes to pay back.", "cta": "Check my ROI", "href": "Roi.dc.html", "video": "/assets/roi-video.mp4", "poster": "/assets/roi-video-poster.jpg", "seconds": 28, "date": "2026-12-26", "portrait": False, "ratio": "16/9", "vlabel": "28-second video: what repetitive admin costs, then the real calculator"},
     {"ready": True, "id": "marketing", "eyebrow": "DEMO · 25 SECONDS", "title": "Watch our social media automation run", "desc": "The real system Nexora Studios uses for its own social media: content is created, captions are written for each platform, and posts are scheduled and published through Buffer.", "cta": "See AI Marketing Automation", "href": "Service-Marketing.dc.html", "video": "/assets/marketing-automation-demo.mp4", "poster": "/assets/marketing-automation-demo-poster.jpg", "seconds": 25, "date": "2026-12-22", "portrait": True, "vlabel": "In-house system, works without sound",
      "transcript": ["Content is created: a reel is built from a simple spec with 3 video clips, 5 captions, an end card and an original music bed.", "Captions for each platform: the same idea is written one way for the Facebook page and another way for the LinkedIn page.", "Scheduled and published via Buffer: the December 21 posts went out automatically to the Facebook page, the LinkedIn page and the founder's LinkedIn profile at 9:05, 9:06 and 9:32 AM ET.", "Live on the platforms: the published Facebook and LinkedIn posts, with Facebook showing \u201cPublished by Buffer\u201d.", "One content calendar: every post is planned and tracked in one place. Planned posts are hidden in this demo; only published posts are shown."]},
     {"ready": True, "id": "creative", "eyebrow": "DEMO · 20 SECONDS", "title": "See what our AI Creative Studio makes", "desc": "A short reel of content produced in-house, from UGC-style video ads and cinematic reels to carousels and social graphics, with human creative direction throughout.", "cta": "See AI Creative Studio", "href": "Service-Creative.dc.html", "video": "/assets/creative-portfolio.mp4", "poster": "/assets/creative-portfolio-poster.jpg?v=2", "seconds": 20, "date": "2026-12-22", "portrait": True, "vlabel": "In-house samples, captions on screen", "transcript": []},
@@ -686,6 +686,176 @@ MC_JS = """class Component extends DCLogic {
   }
 }"""
 
+# ---------------------------------------------------------------- 2b. ROI page v2 (same layout as the missed-call page)
+ROI2_FAQS = [
+    ["How does this AI automation ROI calculator work?", "It multiplies the hours a task takes each week by the share of that work automation could take over, then values those hours at your hourly cost. From that yearly value it subtracts the running cost and the one-time setup cost, and shows how many months the setup takes to pay for itself.", "", ""],
+    ["What hourly cost should I enter?", "Use the full cost of the person doing the task, not just their pay rate. Include payroll taxes, benefits and other costs of employing them. If you do the task yourself, use what an hour of your time is worth to the business.", "", ""],
+    ["Why not assume automation takes over 100% of the work?", "Good automations usually keep a person in the loop to check exceptions, approve messages or handle unusual cases. A cautious share, such as 40% to 70%, gives a more realistic result.", "", ""],
+    ["Where do the task starting numbers come from?", "They are example starting values to save you typing, not industry research or averages. Move every slider and change both costs to match your own business before you rely on the result.", "", ""],
+    ["What setup and running costs should I use?", "Use a quote if you have one. Setup cost covers designing, building and testing the automation. Running cost covers the software subscriptions and usage fees it needs each month. A discovery call can give you a scoped estimate for your process.", "Book a discovery call", "Contact.dc.html"],
+    ["Do you store the numbers I enter?", "No. The calculation runs in your browser. Nothing is sent to or stored by Nexora Studios. If you use the share buttons, your numbers are included in the link you share, and nowhere else.", "", ""],
+]
+# example starting values per task: hours/week, hourly cost, share automated, setup, monthly
+ROI2_TASKS = [
+    ["entry", "Data entry and copying between apps", 8, 28, 70, 1500, 40, "AI Business Automation", "Service-Automation.dc.html"],
+    ["enquiries", "Answering routine customer questions", 12, 25, 60, 2000, 80, "AI Chatbots & Support", "Service-Chatbots.dc.html"],
+    ["leads", "Following up with leads", 6, 35, 60, 1500, 50, "AI Marketing Automation", "Service-Marketing.dc.html"],
+    ["reports", "Building weekly reports", 5, 40, 80, 1200, 30, "AI Dashboards & Intelligence", "Service-Dashboards.dc.html"],
+    ["social", "Creating and scheduling social posts", 6, 30, 50, 1000, 40, "AI Marketing Automation", "Service-Marketing.dc.html"],
+    ["other", "Another repetitive task", 10, 30, 50, 1500, 50, "AI Consulting & Implementation", "Service-Consulting.dc.html"],
+]
+
+ROI2_BODY = f'''<!-- 1 · HERO + VIDEO -->
+<section aria-labelledby="mc-h1" style="position: relative; padding: 44px 32px 64px; overflow: hidden">
+{BG_SVG}
+<div style="position: relative; max-width: 1240px; margin: 0 auto">
+<nav aria-label="Breadcrumb" class="nx-in" style="{MONO}; font-size: 12px; letter-spacing: 0.08em; color: #7D8B85"><ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px"><li><a href="Main.dc.html" class="nx-link" style="color: #98A6A0">Home</a></li><li aria-hidden="true">/</li><li><a href="Demos.dc.html" class="nx-link" style="color: #98A6A0">Free Tools</a></li><li aria-hidden="true">/</li><li aria-current="page" style="color: #E6EDEA">AI Automation ROI Calculator</li></ol></nav>
+<div style="margin-top: 34px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 40px 56px; align-items: center">
+<div style="min-width: 0">
+<p class="nx-in" style="margin: 0; display: inline-flex; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(142,240,197,0.35); background: rgba(142,240,197,0.06); {MONO}; font-size: 12px; letter-spacing: 0.14em; color: #8EF0C5">FREE TOOL · 1 MINUTE · NO SIGN-UP</p>
+<h1 id="mc-h1" class="nx-in" style="margin: 24px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(40px, 4.8vw, 68px); line-height: 1; letter-spacing: -0.05em; animation-delay: .1s">Is automating a task <span style="background: linear-gradient(90deg, #8EF0C5 0%, #C9F7E2 55%, #FF8A5C 100%); -webkit-background-clip: text; background-clip: text; color: transparent">worth the money?</span></h1>
+<p class="nx-in" style="margin: 24px 0 0; max-width: 560px; font-size: 18px; line-height: 1.65; color: #B7C3BD; animation-delay: .16s">Repetitive admin quietly eats your week. Move the sliders to match one task and see what automating it could save each year, and how quickly the setup pays for itself.</p>
+</div>
+<figure class="mc-vid nx-in" style="margin: 0; animation-delay: .2s"><video controls playsinline preload="metadata" poster="/assets/roi-video-poster.jpg" aria-label="__ROI_SECS__-second video: what repetitive admin costs a small business, and how to use this calculator"><source src="/assets/roi-video.mp4" type="video/mp4"></video><figcaption style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 18px; font-size: 14px"><strong style="font-weight: 600; color: #F4F7F5">Watch in __ROI_SECS__ seconds</strong><span style="color: #8E9B95">Then try it yourself below</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- 2 · CALCULATOR -->
+<section aria-label="AI automation ROI calculator" style="padding: 0 32px 40px">
+<div class="mc-grid2" style="max-width: 1240px; margin: 0 auto">
+<div class="mc-card">
+<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.025em">Your task</h2>
+<p style="margin: 6px 0 0; font-size: 14.5px; color: #98A6A0">Pick the closest task, then adjust every number to match your business.</p>
+<label for="mc-task" style="display: block; margin-top: 22px; font-size: 15.5px; font-weight: 500; color: #E6EDEA">Task to automate<select class="mc-sel" id="mc-task" value="{{{{task}}}}" onChange="{{{{pickTask}}}}" aria-describedby="mc-task-h"><sc-for list="{{{{tasks}}}}" as="o" hint-placeholder-count="6"><option value="{{{{o.v}}}}">{{{{o.label}}}}</option></sc-for></select></label>
+<p class="mc-hint" id="mc-task-h" style="margin-top: 8px">Example starting values only, not industry data.</p>
+{MC_SLIDE}
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 14px">
+<label for="mc-setup" style="display: block; margin-top: 22px; font-size: 15.5px; font-weight: 500; color: #E6EDEA">One-time setup cost ($)<input class="mc-num" id="mc-setup" type="number" inputmode="decimal" min="0" step="100" value="{{{{setup}}}}" aria-describedby="mc-setup-h" onChange="{{{{setSetup}}}}"></label>
+<label for="mc-run" style="display: block; margin-top: 22px; font-size: 15.5px; font-weight: 500; color: #E6EDEA">Monthly running cost ($)<input class="mc-num" id="mc-run" type="number" inputmode="decimal" min="0" step="5" value="{{{{run}}}}" aria-describedby="mc-setup-h" onChange="{{{{setRun}}}}"></label>
+</div>
+<p class="mc-hint" id="mc-setup-h" style="margin-top: 8px">Setup covers building and testing the automation. Running cost covers software and usage fees.</p>
+</div>
+
+<div class="mc-card mc-res mc-sticky" aria-live="polite">
+<p style="margin: 0; {MONO}; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5">VALUE OF TIME SAVED</p>
+<p style="margin: 14px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px"><span class="mc-big">{{{{valueYr}}}}</span><span style="font-family: 'Inter Tight', sans-serif; font-size: 26px; font-weight: 500; color: #A3B1AA">per year</span></p>
+<p style="margin: 10px 0 0; font-size: 16px; color: #C3D0CA">About <strong style="color: #FFFFFF">{{{{hoursYr}}}} hours a year</strong> handed to automation, or <strong style="color: #FFFFFF">{{{{hoursWk}}}}</strong> every week.</p>
+<div style="margin-top: 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div class="mc-tile"><span>Pays back in</span><b>{{{{payback}}}}</b></div>
+<div class="mc-tile"><span>Net result, year one</span><b>{{{{net1}}}}</b></div>
+<div class="mc-tile"><span>Net result, each year after</span><b>{{{{netOn}}}}</b></div>
+</div>
+<div style="margin-top: 24px">
+<p style="margin: 0 0 8px; display: flex; justify-content: space-between; font-size: 14px; color: #C3D0CA"><span>Hours on this task today</span><b style="font-weight: 600; color: #F4F7F5">{{{{todayHrs}}}} a week</b></p>
+<div class="mc-bar"><i style="width: 100%; background: linear-gradient(90deg, #FF8A5C, #FFB28F)"></i></div>
+<p style="margin: 16px 0 8px; display: flex; justify-content: space-between; font-size: 14px; color: #C3D0CA"><span>With automation doing its share</span><b style="font-weight: 600; color: #8EF0C5">{{{{afterHrs}}}} a week</b></p>
+<div class="mc-bar"><i style="width: {{{{afterW}}}}; background: linear-gradient(90deg, #8EF0C5, #C9F7E2)"></i></div>
+</div>
+<sc-if value="{{{{noPay}}}}" hint-placeholder-val="{{{{false}}}}"><p class="tc-warn" style="margin: 16px 0 0">At these numbers, the running cost is higher than the value of the time saved, so this automation would not pay for itself. Try a task that takes more hours, or check the running cost.</p></sc-if>
+<div style="margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px">
+<a href="{{{{svcHref}}}}" class="ft-pill">See {{{{svcName}}}} ›</a>
+<a href="Contact.dc.html" class="nx-ghost" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.18); color: #F4F7F5; font-weight: 500; font-size: 15px">Book a free discovery call</a>
+</div>
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13.5px; color: #8E9B95"><span style="margin-right: 4px">Share your result:</span><button type="button" class="mc-share" onClick="{{{{copy}}}}">{{{{copyLabel}}}}</button><a class="mc-share" href="{{{{liHref}}}}" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn (opens in a new tab)">LinkedIn</a><a class="mc-share" href="{{{{fbHref}}}}" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook (opens in a new tab)">Facebook</a></div>
+<p style="margin: 18px 0 0; font-size: 12.5px; line-height: 1.6; color: #7D8B85">This is an estimate based only on the numbers you enter. It is not a quote, a forecast or a guarantee of results. Nothing you type is stored or sent anywhere.</p>
+</div>
+</div>
+</section>
+
+<!-- 3 · HOW THE MATH WORKS -->
+<section aria-labelledby="mc-math-h" style="padding: 90px 32px 20px">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 id="mc-math-h" style="{H2}">How the math works</h2>
+<ol style="list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px">
+<li class="mc-math"><span style="{MONO}; font-size: 13px; color: #8EF0C5">01</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">Hours handed over</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">Hours per week × the share automation could take over, then × 52 for a year.</p></li>
+<li class="mc-math"><span style="{MONO}; font-size: 13px; color: #8EF0C5">02</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">Value of that time</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">Hours handed over each year × the hourly cost of that time.</p></li>
+<li class="mc-math"><span style="{MONO}; font-size: 13px; color: #FF8A5C">03</span><h3 style="margin: 12px 0 8px; font-family: 'Inter Tight', sans-serif; font-size: 21px; font-weight: 700">Payback and net result</h3><p style="margin: 0; font-size: 15px; color: #A3B1AA">Value − 12 months of running cost gives the yearly net; minus the setup cost for year one. Setup ÷ monthly net gives the payback period.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- 4 · FAQ -->
+<section aria-labelledby="mc-faq-h" style="padding: 90px 32px 40px">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 id="mc-faq-h" style="{H2}">Questions small business owners ask</h2>
+<div style="margin-top: 32px; border-top: 1px solid rgba(255,255,255,0.1)">
+<sc-for list="{{{{faqs}}}}" as="q" hint-placeholder-count="6"><details class="ft-faq"><summary>{{{{q.q}}}}<span class="ft-pm" aria-hidden="true">+</span></summary><p style="margin: 0 0 24px; max-width: 880px; font-size: 16px; color: #A3B1AA">{{{{q.a}}}}</p><sc-if value="{{{{q.has}}}}" hint-placeholder-val="{{{{false}}}}"><a href="{{{{q.href}}}}" class="nx-link" style="display: inline-flex; align-items: center; min-height: 44px; margin: -12px 0 14px; color: #8EF0C5; font-size: 15px; font-weight: 600">{{{{q.label}}}} ›</a></sc-if></details></sc-for>
+</div>
+</div>
+</section>
+
+<!-- 5 · CTA -->
+<section aria-labelledby="mc-cta-h" style="padding: 60px 32px 120px">
+<div style="box-sizing: border-box; max-width: 1240px; margin: 0 auto; padding: clamp(30px, 4.5vw, 56px); border-radius: 30px; border: 1px solid rgba(142,240,197,0.28); background: radial-gradient(circle at 92% 20%, rgba(255,106,43,0.14), rgba(6,9,10,0) 50%), radial-gradient(circle at 10% 100%, rgba(20,82,58,0.5), rgba(6,9,10,0) 55%), #0A100E; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 460px; min-width: 0"><h2 id="mc-cta-h" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: clamp(30px, 3.4vw, 46px); font-weight: 700; line-height: 1.05; letter-spacing: -0.04em">Find the task worth automating first.</h2><p style="margin: 14px 0 0; max-width: 560px; font-size: 16.5px; color: #A3B1AA">On a free 30-minute call we will look at where your hours go and tell you honestly which automation would pay back, and which would not.</p></div>
+<a href="Contact.dc.html" class="nx-btn" style="display: inline-flex; align-items: center; gap: 8px; min-height: 54px; padding: 0 28px; border-radius: 999px; background: #FF6A2B; color: #06090A; font-weight: 600; font-size: 16px">Book Your AI Discovery Call</a>
+</div>
+</section>'''
+
+ROI2_JS = """class Component extends DCLogic {
+  _tasks() { return """ + json.dumps(ROI2_TASKS) + """; }
+  _row() { const st = this.state || {}; const T = this._tasks(); return T.find((r) => r[0] === st.task) || T[0]; }
+  _val(k) {
+    const st = this.state || {}; const r = this._row(); const d = { hours: r[2], rate: r[3], share: r[4], setup: r[5], run: r[6] }[k];
+    const v = st.v && k in st.v ? st.v[k] : d; const x = parseFloat(v); return isFinite(x) ? x : 0;
+  }
+  _used() { if (this._u) return; this._u = true; try { document.dispatchEvent(new CustomEvent('nx:tool', { detail: { tool: 'ai_roi_calculator' } })); } catch (e) {} }
+  _patch(p) { this._used(); this._dirty = true; const st = this.state || {}; this.setState({ v: Object.assign({}, st.v || {}, p), copied: false }); }
+  componentDidMount() {
+    try {
+      const q = new URLSearchParams(location.search); const T = this._tasks(); const v = {};
+      const map = { h: 'hours', r: 'rate', s: 'share', u: 'setup', m: 'run' };
+      Object.keys(map).forEach((k) => { if (q.has(k) && isFinite(parseFloat(q.get(k)))) v[map[k]] = q.get(k); });
+      const t = q.get('t');
+      if (Object.keys(v).length || (t && T.some((r) => r[0] === t))) this.setState({ task: T.some((r) => r[0] === t) ? t : T[0][0], v });
+    } catch (e) {}
+  }
+  componentDidUpdate() { if (!this._dirty) return; this._dirty = false; try { history.replaceState(null, '', location.pathname + '?' + this._query()); } catch (e) {} }
+  _query() { const r = this._row(); return 't=' + r[0] + '&h=' + this._val('hours') + '&r=' + this._val('rate') + '&s=' + this._val('share') + '&u=' + this._val('setup') + '&m=' + this._val('run'); }
+  _usd(n) { const x = Math.round(n); return (x < 0 ? '-$' : '$') + Math.abs(x).toLocaleString('en-US'); }
+  _n(n) { return n < 10 && n % 1 ? (Math.round(n * 10) / 10).toLocaleString('en-US') : Math.round(n).toLocaleString('en-US'); }
+  renderVals() {
+    const st = this.state || {}; const T = this._tasks(); const r = this._row();
+    const S = [
+      ['hours', 'Hours spent on this task each week', 1, 60, 1, ' hrs', 'Across everyone who does it.'],
+      ['rate', 'Hourly cost of that time', 10, 200, 5, '$', 'Include taxes and benefits, not just pay.'],
+      ['share', 'Share automation could take over', 10, 90, 5, '%', 'Be cautious: a person usually still reviews the output.']
+    ];
+    const hours = Math.max(0, this._val('hours')), rate = Math.max(0, this._val('rate')), share = Math.min(100, Math.max(0, this._val('share'))),
+      setup = Math.max(0, this._val('setup')), run = Math.max(0, this._val('run'));
+    const hoursWk = hours * share / 100, hoursYr = hoursWk * 52, valueYr = hoursYr * rate;
+    const netOn = valueYr - run * 12, net1 = netOn - setup, monthlyNet = netOn / 12, noPay = monthlyNet <= 0;
+    let payback;
+    if (noPay) payback = 'Never';
+    else if (setup === 0) payback = 'Right away';
+    else { const m = setup / monthlyNet; payback = m < 1 ? 'Under 1 month' : (m >= 120 ? 'Over 10 years' : (Math.round(m * 10) / 10).toLocaleString('en-US') + ' months'); }
+    const shareUrl = 'https://ai.nexorastudios.me/tools/ai-roi-calculator/?' + this._query();
+    return {
+      tasks: T.map((x) => ({ v: x[0], label: x[1] })), task: r[0],
+      pickTask: (e) => { this._used(); this._dirty = true; this.setState({ task: e && e.target ? e.target.value : r[0], v: {}, copied: false }); },
+      sliders: S.map(([k, label, min, max, step, unit, hint]) => {
+        const val = this._val(k); const pct = Math.round((Math.min(max, Math.max(min, val)) - min) / (max - min) * 100);
+        const show = unit === '$' ? '$' + val.toLocaleString('en-US') : (unit === '%' ? val + '%' : val + unit);
+        return { id: 'mc-' + k, hid: 'mc-' + k + '-h', label, min, max, step, val: String(val), pct: pct + '%', show, hint, set: (e) => this._patch({ [k]: e && e.target ? e.target.value : val }) };
+      }),
+      setup: String(this._val('setup')), run: String(this._val('run')),
+      setSetup: (e) => this._patch({ setup: e && e.target ? e.target.value : '' }), setRun: (e) => this._patch({ run: e && e.target ? e.target.value : '' }),
+      valueYr: this._usd(valueYr), hoursYr: this._n(hoursYr), hoursWk: this._n(hoursWk) + (hoursWk === 1 ? ' hour' : ' hours'),
+      payback, net1: this._usd(net1), netOn: this._usd(netOn), noPay,
+      todayHrs: this._n(hours) + (this._n(hours) === '1' ? ' hr' : ' hrs'), afterHrs: this._n(hours - hoursWk) + (this._n(hours - hoursWk) === '1' ? ' hr' : ' hrs'), afterW: (hours > 0 ? Math.max(2, Math.round((hours - hoursWk) / hours * 100)) : 0) + '%',
+      svcName: r[7], svcHref: r[8],
+      copyLabel: st.copied ? 'Link copied' : 'Copy link',
+      copy: () => { try { navigator.clipboard.writeText(shareUrl).then(() => this.setState({ copied: true })); } catch (e) {} },
+      liHref: 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl),
+      fbHref: 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(shareUrl),
+      faqs: """ + json.dumps(ROI2_FAQS) + """.map(([q, a, label, href]) => ({ q, a, label, href, has: !!href }))
+    };
+  }
+}"""
+ROI_SECS = '28'
+ROI2_BODY = ROI2_BODY.replace('__ROI_SECS__', ROI_SECS)
+
 PAGES = [
     dict(design='MissedCalls.dc.html', path='/tools/missed-call-calculator/', crumb='Missed-Call Cost Calculator',
          title='Missed Call Cost Calculator for Small Businesses | Nexora',
@@ -694,7 +864,7 @@ PAGES = [
     dict(design='Roi.dc.html', path='/tools/ai-roi-calculator/', crumb='AI Automation ROI Calculator',
          title='AI Automation ROI Calculator for Small Businesses | Nexora',
          desc='Free AI automation ROI calculator: see the yearly savings and payback period of automating a task, including setup and running costs. No sign-up.',
-         body=ROI_BODY, code=ROI_JS, height=3200, app='AI Automation ROI Calculator'),
+         body=ROI2_BODY, code=ROI2_JS, height=3400, app='AI Automation ROI Calculator'),
     dict(design='Demos.dc.html', path='/free-tools/', crumb='Free Tools',
          title='Free AI Tools for Small Businesses | Nexora Studios',
          desc='Free AI tools for small businesses: a missed-call cost calculator, an AI automation ROI calculator, a readiness assessment and demos of real AI systems.',
@@ -711,6 +881,8 @@ def head_for(p):
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": p['crumb'], "item": url}]},
     ]
+    if p['design'] == 'Roi.dc.html':
+        graph.append({"@type": "VideoObject", "@id": url + "#video", "name": "What repetitive admin costs a small business", "description": "A 28-second video: an owner spends another evening on the same admin tasks; then the AI automation ROI calculator shows what automating a task could save each year and when it pays back.", "thumbnailUrl": SITE + "/assets/roi-video-poster.jpg", "contentUrl": SITE + "/assets/roi-video.mp4", "uploadDate": "2026-12-26", "duration": "PT28S", "publisher": {"@id": SITE + "/#org"}})
     if p['design'] == 'MissedCalls.dc.html':
         graph.append({"@type": "VideoObject", "@id": url + "#video", "name": "What missed calls cost a small business", "description": "A 27-second video: a shop closes for the night, a new customer calls, nobody answers and she calls someone else; then the missed-call cost calculator shows what that could cost a year.", "thumbnailUrl": SITE + "/assets/missed-call-video-poster.jpg", "contentUrl": SITE + "/assets/missed-call-video.mp4", "uploadDate": "2026-12-26", "duration": "PT27S", "publisher": {"@id": SITE + "/#org"}})
     if p['app']:
@@ -790,7 +962,7 @@ if "key: 'tools'" not in h:
     h = h.replace('"options":["home","services","solutions","process","about","blog","faq","contact","assessment","casestudies","none"]', '"options":["home","services","solutions","process","about","blog","faq","contact","assessment","casestudies","tools","none"]')
     open(hp, 'w').write(h)
 import glob
-for old in ['missed-call-walkthrough.mp4', 'missed-call-walkthrough-poster.jpg']:
+for old in ['missed-call-walkthrough.mp4', 'missed-call-walkthrough-poster.jpg', 'roi-walkthrough.mp4', 'roi-walkthrough-poster.jpg']:
     try: os.remove(os.path.join(SRC, 'static/assets', old))
     except FileNotFoundError: pass
 for f in glob.glob('/home/claude/tools-build/media/*'):
