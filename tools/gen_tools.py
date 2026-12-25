@@ -1,6 +1,6 @@
 # Generates the three new pages (design files, SEO heads, pages.json entries) for the Nexora AI website.
 # Usage: python3 gen_tools.py <src dir unpacked from source.zip>
-import json, sys, os, html
+import json, sys, os, html, shutil
 
 SRC = sys.argv[1]
 SITE = 'https://ai.nexorastudios.me'
@@ -93,7 +93,7 @@ def steps_section(hid, eyebrow, h2a, h2b, intro, steps):
 </section>'''
 
 
-def page(title, desc, body, code, height):
+def page(title, desc, body, code, height, active='none'):
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -109,7 +109,7 @@ def page(title, desc, body, code, height):
 <style>{CSS}</style>
 </helmet>
 <div style="background: #06090A; color: #F4F7F5; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6; overflow-x: clip">
-<dc-import name="Header" active="none" hint-size="100%,73px"></dc-import>
+<dc-import name="Header" active="{active}" hint-size="100%,73px"></dc-import>
 <main id="main" tabindex="-1">
 {body}
 </main>
@@ -356,79 +356,124 @@ ROI_BODY = '\n'.join([
     faq_section('tc-faq-h', 'ROI questions,', 'answered.', 'Not sure which task to start with? Take the <a href="Assessment.dc.html" class="nx-link" style="color: #8EF0C5">AI readiness assessment</a> or try the <a href="MissedCalls.dc.html" class="nx-link" style="color: #8EF0C5">missed-call cost calculator</a>.'),
 ])
 
-# ---------------------------------------------------------------- 3. demo video gallery
-# Each demo is a real system Nexora Studios built and runs in-house. Add the AI receptionist recording here once it is made
-# (set "ready": True and fill in the video, poster and transcript).
-DEMOS = [
-    {"ready": False, "id": "receptionist", "eyebrow": "VOICE AGENT", "title": "AI receptionist: a real recorded call", "desc": "", "video": "", "poster": "", "seconds": 0, "date": "", "items": [], "svc": ["AI Chatbots & Support", "Service-Chatbots.dc.html"], "transcript": []},
-    {"ready": True, "id": "marketing", "eyebrow": "MARKETING AUTOMATION", "title": "Our social media automation, end to end", "desc": "The system Nexora Studios runs for its own social media: content is created, captions are written for each platform, and posts are scheduled and published automatically through Buffer.", "video": "/assets/marketing-automation-demo.mp4", "poster": "/assets/marketing-automation-demo-poster.jpg", "seconds": 25, "date": "2026-12-22", "meta": "25 seconds · works without sound", "items": ["Content creation", "Captions for each platform", "Scheduling with Buffer", "Publishing to Facebook and LinkedIn"], "svc": ["AI Marketing Automation", "Service-Marketing.dc.html"],
-     "links": [["See the live Facebook post", "https://www.facebook.com/reel/1211319868120652/"], ["See the live LinkedIn post", "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540779615729025025"]],
+# ---------------------------------------------------------------- 3. Free Tools page (feature rows, Enterprise 47-style structure, Nexora design)
+# Rows show in this order. Each video is a real recording: calculator walkthroughs are screen recordings of the live calculators;
+# demos are in-house Nexora systems. Add the AI receptionist recording by setting "ready": True and filling in its fields.
+ROWS = [
+    {"ready": False, "id": "receptionist", "eyebrow": "LISTEN · 1 MINUTE", "title": "Hear our AI receptionist take a real call", "desc": "", "cta": "Play the call", "href": "#receptionist", "video": "", "poster": "", "seconds": 0, "date": "", "portrait": False, "vlabel": "", "transcript": []},
+    {"ready": True, "id": "missed-calls", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "What are missed calls costing your business?", "desc": "Enter your weekly calls and what a new customer is worth, and see the revenue that unanswered calls could be putting at risk each month and each year.", "cta": "Calculate my number", "href": "MissedCalls.dc.html", "video": "/assets/missed-call-walkthrough.mp4", "poster": "/assets/missed-call-walkthrough-poster.jpg", "seconds": 10, "date": "2026-12-25", "portrait": False, "vlabel": "10-second walkthrough of the real calculator"},
+    {"ready": True, "id": "roi", "eyebrow": "CALCULATOR · 1 MINUTE", "title": "Is automating a task worth the money?", "desc": "Add the hours a task takes, what that time costs and what automation would cost to set up and run. See the yearly savings and how many months it takes to pay back.", "cta": "Check my ROI", "href": "Roi.dc.html", "video": "/assets/roi-walkthrough.mp4", "poster": "/assets/roi-walkthrough-poster.jpg", "seconds": 12, "date": "2026-12-25", "portrait": False, "vlabel": "12-second walkthrough of the real calculator"},
+    {"ready": True, "id": "marketing", "eyebrow": "DEMO · 25 SECONDS", "title": "Watch our social media automation run", "desc": "The real system Nexora Studios uses for its own social media: content is created, captions are written for each platform, and posts are scheduled and published through Buffer.", "cta": "See AI Marketing Automation", "href": "Service-Marketing.dc.html", "video": "/assets/marketing-automation-demo.mp4", "poster": "/assets/marketing-automation-demo-poster.jpg", "seconds": 25, "date": "2026-12-22", "portrait": True, "vlabel": "In-house system, works without sound",
      "transcript": ["Content is created: a reel is built from a simple spec with 3 video clips, 5 captions, an end card and an original music bed.", "Captions for each platform: the same idea is written one way for the Facebook page and another way for the LinkedIn page.", "Scheduled and published via Buffer: the December 21 posts went out automatically to the Facebook page, the LinkedIn page and the founder's LinkedIn profile at 9:05, 9:06 and 9:32 AM ET.", "Live on the platforms: the published Facebook and LinkedIn posts, with Facebook showing \u201cPublished by Buffer\u201d.", "One content calendar: every post is planned and tracked in one place. Planned posts are hidden in this demo; only published posts are shown."]},
-    {"ready": True, "id": "creative", "eyebrow": "AI CREATIVE STUDIO", "title": "Content made in our AI Creative Studio", "desc": "A short reel of the content our AI Creative Studio produces in-house, from UGC-style video ads and cinematic reels to carousels and social graphics, with human creative direction throughout.", "video": "/assets/creative-portfolio.mp4", "poster": "/assets/creative-portfolio-poster.jpg?v=2", "seconds": 20, "date": "2026-12-22", "meta": "20 seconds · captions on screen", "items": ["UGC-style video ads", "Cinematic reels", "Short-form video", "Carousels and graphics"], "svc": ["AI Creative Studio", "Service-Creative.dc.html"], "links": [], "transcript": []},
+    {"ready": True, "id": "creative", "eyebrow": "DEMO · 20 SECONDS", "title": "See what our AI Creative Studio makes", "desc": "A short reel of content produced in-house, from UGC-style video ads and cinematic reels to carousels and social graphics, with human creative direction throughout.", "cta": "See AI Creative Studio", "href": "Service-Creative.dc.html", "video": "/assets/creative-portfolio.mp4", "poster": "/assets/creative-portfolio-poster.jpg?v=2", "seconds": 20, "date": "2026-12-22", "portrait": True, "vlabel": "In-house samples, captions on screen", "transcript": []},
+]
+DEMOS = ROWS  # used by the page head for VideoObject schema
+
+FT_FAQS = [
+    ["Are these tools really free?", "Yes. Every tool on this page is free to use, with no sign-up, no email address and no trial. They exist so you can see what AI and automation could be worth to your business before you spend anything.", "", ""],
+    ["Do you see or store the numbers I enter?", "No. The calculators and the assessment run entirely in your browser. Nothing you type is sent to or stored by Nexora Studios, and refreshing the page clears it.", "", ""],
+    ["Which tool should I start with?", "If phone calls bring in your customers, start with the missed-call cost calculator. If your team loses hours to repetitive admin, try the ROI calculator. If you are not sure where AI fits yet, take the AI readiness assessment.", "", ""],
+    ["Are the demo videos real?", "Yes. The calculator walkthroughs are screen recordings of the calculators on this site, and the demos show systems Nexora Studios built and runs for itself. None of them are client projects, and none are mockups.", "", ""],
+    ["Who are these tools for?", "Owners and managers of small and growing businesses who want a practical, numbers-first view of AI before deciding anything. No technical knowledge is needed.", "Book a discovery call", "Contact.dc.html"],
 ]
 
-DG_CARD = '''<sc-for list="{{demos}}" as="d" hint-placeholder-count="2"><article class="dg-card" id="{{d.id}}" aria-labelledby="{{d.hid}}">
-<video class="dg-video" controls playsinline preload="none" poster="{{d.poster}}" width="720" height="1280" aria-label="{{d.aria}}"><source src="{{d.video}}" type="video/mp4"></video>
-<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 12px; flex: 1">
-<p style="margin: 0; ''' + MONO + '''; font-size: 11px; letter-spacing: 0.16em; color: #8EF0C5">{{d.eyebrow}} · <span style="color: #7D8B85">{{d.meta}}</span></p>
-<h2 id="{{d.hid}}" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -0.025em">{{d.title}}</h2>
-<p style="margin: 0; font-size: 15px; color: #A3B1AA">{{d.desc}}</p>
-<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{d.items}}" as="it" hint-placeholder-count="4"><li style="padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(142,240,197,0.25); font-size: 12.5px; color: #C3D0CA">{{it.t}}</li></sc-for></ul>
-<sc-if value="{{d.hasLinks}}" hint-placeholder-val="{{false}}"><p style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px"><sc-for list="{{d.links}}" as="l" hint-placeholder-count="2"><a href="{{l.href}}" target="_blank" rel="noopener noreferrer" class="nx-link" style="display: inline-flex; align-items: center; min-height: 44px; color: #8EF0C5" aria-label="{{l.aria}}">{{l.t}} ↗</a></sc-for></p></sc-if>
-<sc-if value="{{d.hasTr}}" hint-placeholder-val="{{false}}"><details class="dg-tr" style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 4px"><summary>Read the transcript</summary><ol style="margin: 4px 0 8px; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #A3B1AA"><sc-for list="{{d.tr}}" as="t" hint-placeholder-count="3"><li>{{t.t}}</li></sc-for></ol></details></sc-if>
-<a href="{{d.svcHref}}" class="nx-more" style="margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; font-size: 15px; color: #F4F7F5">{{d.svcName}} <span class="nx-arrow" aria-hidden="true" style="color: #8EF0C5">›</span></a>
-</div>
-</article></sc-for>'''
+FT_CSS = """
+.ft-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;padding:clamp(22px,3.2vw,44px);border-radius:30px;border:1px solid rgba(255,255,255,0.08);background:linear-gradient(180deg,#0B1210,#080D0C)}
+.ft-row[data-first="true"]{border-color:rgba(142,240,197,0.32);background:radial-gradient(circle at 85% 15%,rgba(20,82,58,0.45),rgba(6,9,10,0) 55%),linear-gradient(180deg,#0B1411,#080D0C)}
+.ft-row[data-flip="true"] .ft-media{order:-1}
+.ft-media{min-width:0;border-radius:22px;border:1px solid rgba(255,255,255,0.1);background:#050807;overflow:hidden}
+.ft-media video{display:block;width:100%;height:auto;background:#000}
+.ft-media[data-portrait="true"]{justify-self:center;width:min(100%,330px)}
+.ft-media[data-portrait="true"] video{aspect-ratio:9/16}
+.ft-media[data-portrait="false"] video{aspect-ratio:16/10}
+.ft-vlabel{display:block;padding:12px 16px;font-size:13px;color:#8E9B95;border-top:1px solid rgba(255,255,255,0.06)}
+.ft-pill{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;background:#8EF0C5;color:#06090A;font-weight:600;font-size:15.5px;transition:transform .2s,box-shadow .2s}
+.ft-pill:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(142,240,197,0.25)}
+.ft-pill:focus-visible{outline:2px solid #8EF0C5;outline-offset:3px}
+.ft-small{display:flex;flex-direction:column;padding:clamp(24px,3vw,34px);border-radius:26px;border:1px solid rgba(255,255,255,0.08);background:#0A100E;color:#F4F7F5;transition:border-color .2s,transform .2s}
+.ft-small:hover{border-color:rgba(142,240,197,0.4);transform:translateY(-2px)}
+.ft-ico{width:52px;height:52px;border-radius:14px;border:1px solid rgba(142,240,197,0.35);background:rgba(142,240,197,0.07);display:grid;place-items:center;color:#8EF0C5}
+.ft-faq{border-bottom:1px solid rgba(255,255,255,0.1)}
+.ft-faq summary{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:24px 0;min-height:44px;cursor:pointer;font-family:'Inter Tight',sans-serif;font-size:clamp(18px,1.7vw,21px);font-weight:600;list-style:none}
+.ft-faq summary::-webkit-details-marker{display:none}
+.ft-faq .ft-pm{flex-shrink:0;color:#8EF0C5;font-size:24px;line-height:1;transition:transform .2s}
+.ft-faq[open] .ft-pm{transform:rotate(45deg)}
+.ft-tr summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;font-size:14px;font-weight:600;color:#8EF0C5}
+@media (max-width:900px){.ft-row{grid-template-columns:minmax(0,1fr)}.ft-row[data-flip="true"] .ft-media{order:0}}
+@media (prefers-reduced-motion:reduce){.ft-pill,.ft-small,.ft-faq .ft-pm{transition:none}}
+"""
+CSS = CSS + FT_CSS
 
-TOOLS_CARDS = f"""<a href="MissedCalls.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">CALCULATOR · 1 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">Missed-Call Cost Calculator</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">See what unanswered calls could be costing you each month.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Open the calculator ›</span></a>
-<a href="Roi.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">CALCULATOR · 1 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">AI Automation ROI Calculator</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">Check the yearly savings and payback period of automating a task.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Open the calculator ›</span></a>
-<a href="Assessment.dc.html" class="dg-tool"><span style="{MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF8A5C">ASSESSMENT · 2 MIN</span><strong style="margin-top: 14px; font-family: 'Inter Tight', sans-serif; font-size: 21px; letter-spacing: -0.02em">AI Readiness Assessment</strong><span style="margin-top: 8px; font-size: 15px; color: #A3B1AA">Six questions that point to the best place to start with AI.</span><span style="margin-top: 18px; color: #8EF0C5; font-weight: 600">Take the assessment ›</span></a>"""
+ICON = lambda paths: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ''.join(f'<path d="{p}"/>' for p in paths) + '</svg>'
 
-DG_BODY = f'''<!-- 1 · HERO + TOOLS -->
-<section aria-labelledby="dg-h1" style="position: relative; padding: 48px 32px 110px; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,0.05)">
+DG_BODY = f'''<!-- 1 · HERO -->
+<section aria-labelledby="dg-h1" style="position: relative; padding: 48px 32px 56px; overflow: hidden">
 {BG_SVG}
-<div style="position: relative; max-width: 1320px; margin: 0 auto">
+<div style="position: relative; max-width: 1240px; margin: 0 auto">
 {crumbs('Free Tools')}
-<p class="nx-in" style="margin: 40px 0 24px; display: flex; align-items: center; gap: 10px; {MONO}; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5"><span class="nx-pulse" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #8EF0C5"></span>FREE TOOLS · NO SIGN-UP</p>
-<h1 id="dg-h1" class="nx-in" style="margin: 0; max-width: 980px; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(44px, 5.4vw, 78px); line-height: 0.98; letter-spacing: -0.05em; animation-delay: .1s"><span style="background: linear-gradient(90deg, #8EF0C5 0%, #C9F7E2 55%, #FF8A5C 100%); -webkit-background-clip: text; background-clip: text; color: transparent">Free AI tools</span> for small businesses.</h1>
-<p class="nx-in" style="margin: 28px 0 0; max-width: 660px; font-size: 18px; line-height: 1.65; color: #B7C3BD; animation-delay: .16s">Work out what AI and automation could be worth to your business, then watch real systems we built doing the job. Every tool runs in your browser, free, with nothing to sign up for.</p>
-<div class="nx-in" style="margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; animation-delay: .22s">
-{TOOLS_CARDS}
+<p class="nx-in" style="margin: 36px 0 0; display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(142,240,197,0.35); background: rgba(142,240,197,0.06); {MONO}; font-size: 12px; letter-spacing: 0.14em; color: #8EF0C5">100% FREE · NO SIGN-UP · RUNS IN YOUR BROWSER</p>
+<h1 id="dg-h1" class="nx-in" style="margin: 26px 0 0; max-width: 1000px; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(42px, 5.6vw, 80px); line-height: 0.98; letter-spacing: -0.05em; animation-delay: .1s">Free AI tools for <span style="background: linear-gradient(90deg, #8EF0C5 0%, #C9F7E2 50%, #FF8A5C 100%); -webkit-background-clip: text; background-clip: text; color: transparent">small businesses.</span></h1>
+<p class="nx-in" style="margin: 26px 0 0; max-width: 640px; font-size: 18.5px; line-height: 1.65; color: #B7C3BD; animation-delay: .16s">Find out what AI and automation could be worth to your business before you spend anything. Put a number on missed calls, check the payback of automating a task, and watch real systems we built at work.</p>
+</div>
+</section>
+
+<!-- 2 · FEATURE ROWS -->
+<section aria-label="Free tools and demos" style="padding: 0 32px 40px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px">
+<sc-for list="{{{{rows}}}}" as="r" hint-placeholder-count="4"><article class="ft-row" id="{{{{r.id}}}}" data-first="{{{{r.first}}}}" data-flip="{{{{r.flip}}}}" aria-labelledby="{{{{r.hid}}}}">
+<div style="min-width: 0">
+<p style="margin: 0; {MONO}; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5">{{{{r.eyebrow}}}}</p>
+<h2 id="{{{{r.hid}}}}" style="margin: 16px 0 0; font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: clamp(28px, 3vw, 42px); line-height: 1.06; letter-spacing: -0.035em">{{{{r.title}}}}</h2>
+<p style="margin: 16px 0 0; max-width: 520px; font-size: 16.5px; line-height: 1.65; color: #A3B1AA">{{{{r.desc}}}}</p>
+<a href="{{{{r.href}}}}" class="ft-pill" style="margin-top: 28px">{{{{r.cta}}}} <span aria-hidden="true">›</span></a>
+<sc-if value="{{{{r.hasTr}}}}" hint-placeholder-val="{{{{false}}}}"><details class="ft-tr" style="margin-top: 14px"><summary>Read the video transcript</summary><ol style="margin: 4px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #A3B1AA"><sc-for list="{{{{r.tr}}}}" as="t" hint-placeholder-count="3"><li>{{{{t.t}}}}</li></sc-for></ol></details></sc-if>
+</div>
+<figure class="ft-media" data-portrait="{{{{r.portrait}}}}" style="margin: 0"><video controls playsinline preload="none" poster="{{{{r.poster}}}}" aria-label="{{{{r.aria}}}}"><source src="{{{{r.video}}}}" type="video/mp4"></video><figcaption class="ft-vlabel">{{{{r.vlabel}}}}</figcaption></figure>
+</article></sc-for>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px">
+<a href="Assessment.dc.html" class="ft-small"><span class="ft-ico">{ICON(['M9 11l3 3L22 4', 'M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11'])}</span><span style="margin-top: 22px; {MONO}; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5">ASSESSMENT · 2 MINUTES</span><strong style="margin-top: 12px; font-family: 'Inter Tight', sans-serif; font-size: clamp(22px, 2vw, 27px); letter-spacing: -0.025em">AI readiness assessment</strong><span style="margin-top: 10px; font-size: 15.5px; color: #A3B1AA">Six multiple-choice questions that show your readiness stage and the best place to start with AI.</span><span style="margin-top: 20px; color: #8EF0C5; font-weight: 600">Take the assessment ›</span></a>
+<a href="Main.dc.html#assessment" class="ft-small"><span class="ft-ico">{ICON(['M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z', 'M9 18h6', 'M10 22h4'])}</span><span style="margin-top: 22px; {MONO}; font-size: 12px; letter-spacing: 0.16em; color: #8EF0C5">QUICK CHECK · 30 SECONDS</span><strong style="margin-top: 12px; font-family: 'Inter Tight', sans-serif; font-size: clamp(22px, 2vw, 27px); letter-spacing: -0.025em">Which AI system should you build first?</strong><span style="margin-top: 10px; font-size: 15.5px; color: #A3B1AA">Four quick answers about your business give you an instant starting suggestion.</span><span style="margin-top: 20px; color: #8EF0C5; font-weight: 600">Do the quick check ›</span></a>
 </div>
 </div>
 </section>
 
-<!-- 2 · DEMO VIDEOS -->
-<section id="demos" aria-labelledby="dg-demos-h" style="padding: 120px 32px">
-<div style="max-width: 1320px; margin: 0 auto">
-<p style="margin: 0 0 22px; {MONO}; font-size: 12px; letter-spacing: 0.18em; color: #8EF0C5">DEMOS · REAL SYSTEMS, RECORDED</p>
-<h2 id="dg-demos-h" style="{H2}">See our AI systems <span style="font-weight: 300; color: #8E9B95">at work.</span></h2>
-<p style="margin: 20px 0 0; max-width: 660px; font-size: 16.5px; color: #A3B1AA">Short recordings of AI and automation systems we built and run for Nexora Studios itself. No mockups: each video shows the real system doing its job.</p>
-<aside aria-label="About these demos" style="margin-top: 24px; max-width: 660px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(142,240,197,0.25); background: rgba(142,240,197,0.05); font-size: 13.5px; line-height: 1.6; color: #B7C3BD"><strong style="color: #8EF0C5; font-weight: 600">Transparency note:</strong> These are in-house Nexora Studios systems, not client projects. Where a demo uses made-up data, the video says so.</aside>
-<div style="margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; align-items: start">
-{DG_CARD.replace('<h2 id="{{d.hid}}"', '<h3 id="{{d.hid}}"').replace('{{d.title}}</h2>', '{{d.title}}</h3>')}
+<!-- 3 · FAQ -->
+<section aria-labelledby="ft-faq-h" style="padding: 100px 32px 40px">
+<div style="max-width: 1240px; margin: 0 auto">
+<p style="margin: 0 0 18px; {MONO}; font-size: 12px; letter-spacing: 0.18em; color: #8EF0C5">FAQ</p>
+<h2 id="ft-faq-h" style="{H2}">Questions about <span style="font-weight: 300; color: #8E9B95">our free tools.</span></h2>
+<div style="margin-top: 36px; border-top: 1px solid rgba(255,255,255,0.1)">
+<sc-for list="{{{{faqs}}}}" as="q" hint-placeholder-count="5"><details class="ft-faq"><summary>{{{{q.q}}}}<span class="ft-pm" aria-hidden="true">+</span></summary><p style="margin: 0 0 24px; max-width: 880px; font-size: 16px; color: #A3B1AA">{{{{q.a}}}}</p><sc-if value="{{{{q.has}}}}" hint-placeholder-val="{{{{false}}}}"><a href="{{{{q.href}}}}" class="nx-link" style="display: inline-flex; align-items: center; min-height: 44px; margin: -12px 0 14px; color: #8EF0C5; font-size: 15px; font-weight: 600">{{{{q.label}}}} ›</a></sc-if></details></sc-for>
 </div>
-<div style="margin-top: 56px; padding: clamp(28px, 4vw, 48px); border-radius: 28px; border: 1px solid rgba(255,138,92,0.3); background: radial-gradient(circle at 90% 10%, rgba(255,106,43,0.12), rgba(6,9,10,0) 55%), #0A100E; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
-<div style="flex: 1 1 420px; min-width: 0"><h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: clamp(26px, 2.6vw, 36px); font-weight: 700; letter-spacing: -0.03em">Want a system like these for your business?</h2><p style="margin: 10px 0 0; font-size: 16px; color: #A3B1AA">Tell us about your process on a free 30-minute call, and we will show you what we would build first.</p></div>
-<a href="Contact.dc.html" class="nx-btn" style="display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #FF6A2B; color: #06090A; font-weight: 600; font-size: 15.5px">Book Your AI Discovery Call</a>
 </div>
+</section>
+
+<!-- 4 · CTA -->
+<section aria-labelledby="ft-cta-h" style="padding: 60px 32px 120px">
+<div style="box-sizing: border-box; max-width: 1240px; margin: 0 auto; padding: clamp(30px, 4.5vw, 56px); border-radius: 30px; border: 1px solid rgba(142,240,197,0.28); background: radial-gradient(circle at 92% 20%, rgba(255,106,43,0.14), rgba(6,9,10,0) 50%), radial-gradient(circle at 10% 100%, rgba(20,82,58,0.5), rgba(6,9,10,0) 55%), #0A100E; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 460px; min-width: 0"><h2 id="ft-cta-h" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-size: clamp(30px, 3.4vw, 46px); font-weight: 700; line-height: 1.05; letter-spacing: -0.04em">Prefer to talk it through?</h2><p style="margin: 14px 0 0; max-width: 560px; font-size: 16.5px; color: #A3B1AA">Book a free 30-minute call. We will look at where your time and enquiries go, and tell you honestly where AI would help and where it would not.</p></div>
+<a href="Contact.dc.html" class="nx-btn" style="display: inline-flex; align-items: center; gap: 8px; min-height: 54px; padding: 0 28px; border-radius: 999px; background: #FF6A2B; color: #06090A; font-weight: 600; font-size: 16px">Book Your AI Discovery Call<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
 </section>'''
 
-DG_JS = '''class Component extends DCLogic {
+DG_JS = """class Component extends DCLogic {
   renderVals() {
-    const D = ''' + json.dumps(DEMOS) + ''';
+    const R = """ + json.dumps(ROWS) + """;
+    const F = """ + json.dumps(FT_FAQS) + """;
+    const rows = R.filter((r) => r.ready);
     return {
-      demos: D.filter((d) => d.ready).map((d) => ({
-        id: d.id, hid: 'dg-' + d.id, eyebrow: d.eyebrow, meta: d.meta, title: d.title, desc: d.desc, video: d.video, poster: d.poster,
-        aria: d.title + ' (video, ' + d.seconds + ' seconds)',
-        items: d.items.map((t) => ({ t })), links: (d.links || []).map(([t, href]) => ({ t, href, aria: t + ' (opens in a new tab)' })), hasLinks: !!(d.links && d.links.length),
-        tr: (d.transcript || []).map((t) => ({ t })), hasTr: !!(d.transcript && d.transcript.length),
-        svcName: d.svc[0], svcHref: d.svc[1]
-      }))
+      rows: rows.map((r, i) => ({
+        id: r.id, hid: 'ft-' + r.id, first: i === 0 ? 'true' : 'false', flip: i % 2 ? 'true' : 'false',
+        eyebrow: r.eyebrow, title: r.title, desc: r.desc, cta: r.cta, href: r.href,
+        video: r.video, poster: r.poster, portrait: r.portrait ? 'true' : 'false', vlabel: r.vlabel,
+        aria: r.title + ' (video, ' + r.seconds + ' seconds)',
+        tr: (r.transcript || []).map((t) => ({ t })), hasTr: !!(r.transcript && r.transcript.length)
+      })),
+      faqs: F.map(([q, a, label, href]) => ({ q, a, label, href, has: !!href }))
     };
   }
-}'''
+}"""
 
 PAGES = [
     dict(design='MissedCalls.dc.html', path='/tools/missed-call-calculator/', crumb='Missed-Call Cost Calculator',
@@ -459,7 +504,7 @@ def head_for(p):
         graph.append({"@type": "WebApplication", "@id": url + "#app", "name": p['app'], "url": url, "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": SITE + "/#org"}})
     else:
         for dm in [x for x in DEMOS if x['ready']]:
-            graph.append({"@type": "VideoObject", "@id": url + "#" + dm['id'], "name": dm['title'], "description": dm['desc'], "thumbnailUrl": SITE + dm['poster'].split('?')[0], "contentUrl": SITE + dm['video'], "uploadDate": dm['date'], "duration": "PT%dS" % dm['seconds'], "publisher": {"@id": SITE + "/#org"}})
+            graph.append({"@type": "VideoObject", "@id": url + "#" + dm['id'], "name": dm['title'], "description": dm['desc'] or dm['vlabel'], "thumbnailUrl": SITE + dm['poster'].split('?')[0], "contentUrl": SITE + dm['video'], "uploadDate": dm['date'], "duration": "PT%dS" % dm['seconds'], "publisher": {"@id": SITE + "/#org"}})
     img = SITE + '/og/nexora-ai-default.jpg'
     return f'''<title>{t}</title>
 <meta name="description" content="{d}">
@@ -492,7 +537,7 @@ pj_path = os.path.join(SRC, 'seo/seo/pages.json')
 pj = json.load(open(pj_path))
 pj['pages'] = [x for x in pj['pages'] if x['path'] not in [p['path'] for p in PAGES]]
 for p in PAGES:
-    open(os.path.join(SRC, 'design', p['design']), 'w').write(page(p['title'], p['desc'], p['body'], p['code'], p['height']))
+    open(os.path.join(SRC, 'design', p['design']), 'w').write(page(p['title'], p['desc'], p['body'], p['code'], p['height'], 'tools' if p['design'] == 'Demos.dc.html' else 'none'))
     hf = p['path'].strip('/').replace('/', '__') + '.html'
     open(os.path.join(SRC, 'seo/seo/head', hf), 'w').write(head_for(p))
     pj['pages'].append({"url": SITE + p['path'], "path": p['path'], "output_file": p['path'].strip('/') + '/index.html', "design_file": p['design'],
@@ -517,4 +562,21 @@ assert M in c
 if 'nx:tool' not in c:
     c = c.replace(M, "  // A free tool (calculator) was used: counted once per page view, only when analytics is on\n  document.addEventListener('nx:tool', function (e) {\n    var t = (e && e.detail && e.detail.tool) || 'tool';\n    if (!once('nx-tool-' + t + '-' + location.pathname + '-' + Math.floor(Date.now() / 60000))) return;\n    track('tool_used', { tool_name: t });\n  });\n" + M)
     open(cp, 'w').write(c)
+hp = os.path.join(SRC, 'design/Header.dc.html')
+h = open(hp).read()
+if "key: 'tools'" not in h:
+    A1 = "      { key: 'about', label: 'About', href: 'About.dc.html' },\n      { key: 'blog', label: 'Blog', href: 'Blog.dc.html' }"
+    assert h.count(A1) == 1, 'header items not found'
+    h = h.replace(A1, "      { key: 'about', label: 'About', href: 'About.dc.html' },\n      { key: 'tools', label: 'Free Tools', href: 'Demos.dc.html', badge: true },\n      { key: 'blog', label: 'Blog', href: 'Blog.dc.html' }")
+    A2 = "      { key: 'assessment', label: 'AI Readiness Assessment', href: 'Assessment.dc.html' },"
+    assert h.count(A2) == 1, 'mobile items not found'
+    h = h.replace(A2, "      { key: 'tools', label: 'Free Tools', href: 'Demos.dc.html' },\n" + A2)
+    A3 = '<li><a href="{{item.href}}" class="nx-link" aria-current="{{item.current}}" style="color: {{item.color}}">{{item.label}}</a></li>'
+    assert h.count(A3) == 1, 'nav link template not found'
+    h = h.replace(A3, '<li><a href="{{item.href}}" class="nx-link" aria-current="{{item.current}}" style="color: {{item.color}}; display: inline-flex; align-items: center; gap: 7px">{{item.label}}<sc-if value="{{item.badge}}" hint-placeholder-val="{{false}}"><span style="padding: 2px 7px; border-radius: 999px; background: #8EF0C5; color: #06090A; font-family: \'JetBrains Mono\', monospace; font-size: 9.5px; font-weight: 500; letter-spacing: 0.08em; line-height: 1.5">FREE</span></sc-if></a></li>')
+    h = h.replace('"options":["home","services","solutions","process","about","blog","faq","contact","assessment","casestudies","none"]', '"options":["home","services","solutions","process","about","blog","faq","contact","assessment","casestudies","tools","none"]')
+    open(hp, 'w').write(h)
+import glob
+for f in glob.glob('/home/claude/tools-build/media/*'):
+    shutil.copy(f, os.path.join(SRC, 'static/assets', os.path.basename(f)))
 print('wired')
