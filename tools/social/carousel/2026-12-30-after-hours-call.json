@@ -1,0 +1,59 @@
+{
+  "_source": "Cover photo: Pixabay 2561011 (https://pixabay.com/photos/dark-room-people-man-guy-talking-2561011/); end photo: Pixabay 2588594 (https://pixabay.com/photos/people-woman-call-shop-coffee-2588594/). Pixabay Content License. Chosen 2026-12-30 slot by the weekly task.",
+  "cover": {
+    "bg": "../assets/pixabay-2561011-evening-call.jpg",
+    "focus": "center 50%",
+    "eyebrow": "8:40 PM call",
+    "l1": "A leak at night.",
+    "l2": "Who *answers?*",
+    "pill": "Swipe through the call"
+  },
+  "slides": [
+    {
+      "kind": "step",
+      "label": "First ring",
+      "title": "It answers in your company's name.",
+      "text": "A calm, friendly greeting, even after your crew has gone home.",
+      "chips": ["24/7", "Your greeting"]
+    },
+    {
+      "kind": "step",
+      "label": "The details",
+      "title": "It asks what matters.",
+      "text": "Name, address, what's wrong, how urgent it is and a callback number.",
+      "chips": ["Address", "Problem", "Urgency"]
+    },
+    {
+      "kind": "compare",
+      "title": "Who handles what?",
+      "a_label": "The AI handles",
+      "a_text": "Routine questions, bookings and taking down the details.",
+      "b_label": "*You* handle",
+      "b_text": "Emergencies, custom quotes, complaints and anything you choose."
+    },
+    {
+      "kind": "step",
+      "label": "Urgent calls",
+      "title": "Emergencies go to a person.",
+      "text": "It can transfer the call or alert whoever is on call, details included.",
+      "chips": ["Human handoff"]
+    },
+    {
+      "kind": "step",
+      "label": "Next morning",
+      "title": "A summary is waiting.",
+      "text": "Who called, what they need and what was booked or passed on.",
+      "chips": ["Caller", "Request", "Next step"]
+    }
+  ],
+  "end": {
+    "bg": "../assets/pixabay-2588594-morning-callback.jpg",
+    "focus": "center 40%",
+    "eyebrow": "Hear it yourself",
+    "l1": "You call back",
+    "l2": "with every *detail.*",
+    "text": "Nexora Studios sets up AI receptionists for small businesses. Call our demo line to hear one.",
+    "cta": "Call +1 (332) 220-1890",
+    "url": "ai.nexorastudios.me"
+  }
+}
