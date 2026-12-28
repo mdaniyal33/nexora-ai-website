@@ -1,0 +1,83 @@
+{
+ "slug": "dental-ai-receptionist",
+ "og": {
+  "eyebrow": "Dental practices",
+  "title": "Dental AI receptionist: <em>what to check first</em>"
+ },
+ "images": [
+  {
+   "type": "photo",
+   "file": "photo",
+   "pixabay_id": 1639683,
+   "focus_y": 0.0,
+   "alt": "A dentist in blue scrubs showing a patient her X-ray in the treatment room, the kind of hands-on work that leaves calls for a dental AI receptionist to answer"
+  },
+  {
+   "type": "steps",
+   "file": "checklist",
+   "eyebrow": "Before you sign",
+   "title": "Six checks for a <em>dental AI receptionist</em>",
+   "steps": [
+    {
+     "t": "Signed BAA",
+     "d": "In writing, on the plan you will actually buy"
+    },
+    {
+     "t": "Your PMS",
+     "d": "Books straight into Dentrix, Open Dental or yours"
+    },
+    {
+     "t": "Booking rules",
+     "d": "Instant booking or staff review, by appointment type"
+    },
+    {
+     "t": "Emergencies",
+     "d": "A clear route to the on-call dentist"
+    },
+    {
+     "t": "Patient identity",
+     "d": "Verified before any account details are shared"
+    },
+    {
+     "t": "Live transfer",
+     "d": "Included on your plan, not an upgrade"
+    }
+   ],
+   "alt": "Checklist of six things to check before choosing a dental AI receptionist: a signed BAA, practice management software integration, booking rules, emergency routing, patient identity checks and live transfer"
+  },
+  {
+   "type": "compare",
+   "file": "two-pricing-models",
+   "eyebrow": "Two pricing models",
+   "title": "Same job, <em>very different bills</em>",
+   "columns": [
+    "Published price",
+    "BAA mentioned?"
+   ],
+   "rows": [
+    [
+     "Upfirst Starter",
+     "$24.95/mo, 30 calls",
+     "Enterprise plan only"
+    ],
+    [
+     "Upfirst Enterprise",
+     "Custom, 1,000+ calls",
+     "Yes"
+    ],
+    [
+     "Dentina Standard",
+     "From $299/mo, unlimited calls",
+     "Not on the page; ask"
+    ],
+    [
+     "Dentina Premium",
+     "From $399/mo, adds warm transfer",
+     "Not on the page; ask"
+    ]
+   ],
+   "source": "Upfirst pricing page and Dentina website, checked Dec 28, 2026. Dentina prices are billed annually, per location.",
+   "alt": "Comparison of published dental AI receptionist prices: Upfirst Starter $24.95 a month for 30 calls with a BAA only on Enterprise, Dentina Standard from $299 a month and Premium from $399 a month with unlimited calls and no BAA mentioned on the page"
+  }
+ ]
+}

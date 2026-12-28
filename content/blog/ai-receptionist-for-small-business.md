@@ -93,7 +93,7 @@ This is general information, not legal advice. Check the rules that apply where 
 - **Be careful with outbound calls.** The FCC has ruled that [AI-generated voices count as "artificial" under the TCPA](https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal), so automated outbound calls generally need the recipient's prior consent. Answering inbound calls is a different situation from calling people.
 - **Update your privacy policy.** Explain that calls may be recorded and transcribed, and why.
 
-Law firms have extra confidentiality and intake rules to think about; see our guide to the [AI receptionist for law firms](/blog/ai-receptionist-for-law-firms/).
+Law firms have extra confidentiality and intake rules to think about; see our guide to the [AI receptionist for law firms](/blog/ai-receptionist-for-law-firms/). Dental practices handle patient health information, so they also need a signed HIPAA business associate agreement with the provider; our [dental AI receptionist](/blog/dental-ai-receptionist/) guide covers what to check first.
 
 ## AI receptionist vs. answering service vs. voicemail
 

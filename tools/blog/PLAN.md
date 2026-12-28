@@ -9,7 +9,6 @@ Keyword data: Ubersuggest, United States, December 2026. Volume = monthly search
 
 | # | Working title | Main keyword | Volume | SD | Links to |
 |---|---|---|---|---|---|
-| 2 | Dental AI Receptionist: What to Check First | dental ai receptionist | 170 | 33 | Receptionist article |
 | 3 | AI for Small Business Marketing | ai for small business marketing | 140 | 47 | Main guide, AI marketing automation service |
 | 4 | Marketing Automation for Small Business: Where to Start | marketing automation for small business | 210 | 44 | AI marketing automation service, "AI for Small Business Marketing" article, Zapier vs Make vs n8n |
 | 5 | AI Marketing Automation Tools for Small Business (by Task) | ai marketing automation tools | 210 | 37 | AI marketing automation service, best AI tools article, Zapier vs Make vs n8n |
@@ -41,8 +40,11 @@ and "People also ask"), pick keywords no published article targets, and add them
 | 2026-12-21 | AI Agents for Small Business: What They Are and Where They Help | ai-agents-for-small-business | ai agents for small business | live |
 | 2026-12-23 | Best AI Tools for Small Business (by Task) | best-ai-tools-for-small-business | best ai tools for small business | live |
 | 2026-12-25 | This Week in AI for Small Business: December 25, 2026 | ai-news-small-business-2026-12-25 | ai news for small business (weekly roundup) | draft |
+| 2026-12-28 | Dental AI Receptionist: What to Check First | dental-ai-receptionist | dental ai receptionist | live |
 
 ## Pending links (add when the draft goes live)
+
+- Done 2026-12-28: a link to dental-ai-receptionist was added to ai-receptionist-for-small-business.md (in "Legal and customer checks before you go live", after the law firms sentence).
 
 - ai-news-small-business-2026-12-25: in ai-news-small-business-2026-12-18.md, at the end of "## Getting started", add "For the following week's news, see [This Week in AI for Small Business: December 25, 2026](/blog/ai-news-small-business-2026-12-25/)." Not added yet because a live page must not link to an unpublished draft.
 - Done 2026-12-25: the best-ai-tools-for-small-business link was added to the FAQ answer "What is the best AI for a small business?" in ai-for-small-business.md (the article was approved and is live).
