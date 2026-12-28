@@ -2,6 +2,10 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2026-12-29: fix (Daniyal's request)
+- Added a "Free tools" section to llms.txt (static/llms.txt in source.zip) listing /free-tools/, /tools/missed-call-calculator/, /tools/ai-roi-calculator/ and /tools/ai-receptionist-demo/, with descriptions taken from each page's meta description. Rebuilt and compared with a build of the previous source: only llms.txt changed (36 pages, 14 articles).
+- Closed: 4 Free Tools pages missing from llms.txt.
+
 ## 2026-12-27: monitor run
 - Rankings: no new data. Ubersuggest still holds the 2026-12-21 reading (next refresh 2026-12-28), so no rows were added to rankings.csv. In the top 100: nexora studios 81 only. 20 not in the top 100; 4 with no reading (unstable): ai automation for small business, ai consulting for small business, ai readiness assessment, chatgpt for small business. No movers.
 - Search Console: not read (no browser tools in this run), so no impressions, clicks, new queries or indexing counts.
