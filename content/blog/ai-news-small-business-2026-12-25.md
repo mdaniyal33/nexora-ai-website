@@ -13,7 +13,7 @@ seo_description: >-
   ChatGPT meeting notes on Mac, and a new Pennsylvania law on AI-made ads.
 cover_label: AI news
 featured: false
-draft: true
+draft: false
 ---
 **The short answer:** the AI news for small business this week is that Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, Google launched Gemini Helium, a faster and cheaper model now reaching the Gemini app and Workspace, and ChatGPT's "dots" can now take meeting notes on Mac for Business and Enterprise users. Also, Pennsylvania's law requiring labels on misleading AI-made ads took effect on December 21.
 
