@@ -2,6 +2,10 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2026-12-30: PageSpeed reading (Daniyal's request)
+- Home page via Ubersuggest pagespeed_audit (fresh run; lab data only, no 0-100 scores). Mobile: LCP 2.6 s, CLS 0.000, TBT 33 ms, FCP 1.6 s, Speed Index 1.9 s, TTI 2.6 s. Desktop: LCP 0.56 s, CLS 0.002, TBT 0 ms, FCP 0.40 s. All within Google's "good" limits (LCP under 2.5 s is borderline on mobile). Only opportunity: "Redirects" (601 ms mobile), most likely the audit starting from http:// and being sent to https://; visitors from Google land on https directly.
+- Dental article: not read (pagespeed.web.dev needs a real browser; Claude in Chrome not connected to this cloud session). Search Console still not read for the same reason.
+
 ## 2026-12-29: fixer run
 - Checks: site_check (local build of main, 8cf69ed): 36 pages, 0 problems; no duplicate or missing titles/descriptions, one H1 per page, canonicals correct, no console errors or mobile overflow, every page linked internally, skip-link target present, no broken internal links, every content image has alt + width (card thumbnails and logo use empty alt on purpose, next to their text). axe WCAG 2 A/AA/2.1/2.2 AA on home, about, services, AI chatbots service page, blog, dental-ai-receptionist (newest), ai-news-small-business-2026-12-25 and free-tools at phone and desktop width: no violations. Article audit (14 published, no drafts left): titles 47 to 60 characters, descriptions 141 to 158, 8+ in-text links out, 4+ pages linking in, each linked from a service page or related article, hero alt text present, all in sitemap.xml and llms.txt.
 - New since last run: dental-ai-receptionist (live 2026-12-28; 12 pages link in incl. AI chatbots service page) and ai-news-small-business-2026-12-25 (published via Pages CMS; 9 pages link in).
