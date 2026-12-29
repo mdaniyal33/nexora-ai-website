@@ -17,7 +17,7 @@ Competitor tracked: enterprise47.com.
 | ai receptionist for law firms | /blog/ai-receptionist-for-law-firms/ |
 | ai agents for small business | /blog/ai-agents-for-small-business/ |
 | best ai tools for small business | /blog/best-ai-tools-for-small-business/ |
-| dental ai receptionist | (planned article) |
+| dental ai receptionist | /blog/dental-ai-receptionist/ |
 | ai for small business marketing | (planned article) |
 | ai consulting for small business | /services/ai-consulting/ |
 | ai consultant for small business | /services/ai-consulting/ |

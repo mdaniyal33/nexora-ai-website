@@ -2,6 +2,15 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2026-12-29: fixer run
+- Checks: site_check (local build of main, 8cf69ed): 36 pages, 0 problems; no duplicate or missing titles/descriptions, one H1 per page, canonicals correct, no console errors or mobile overflow, every page linked internally, skip-link target present, no broken internal links, every content image has alt + width (card thumbnails and logo use empty alt on purpose, next to their text). axe WCAG 2 A/AA/2.1/2.2 AA on home, about, services, AI chatbots service page, blog, dental-ai-receptionist (newest), ai-news-small-business-2026-12-25 and free-tools at phone and desktop width: no violations. Article audit (14 published, no drafts left): titles 47 to 60 characters, descriptions 141 to 158, 8+ in-text links out, 4+ pages linking in, each linked from a service page or related article, hero alt text present, all in sitemap.xml and llms.txt.
+- New since last run: dental-ai-receptionist (live 2026-12-28; 12 pages link in incl. AI chatbots service page) and ai-news-small-business-2026-12-25 (published via Pages CMS; 9 pages link in).
+- Found: no site problems. keywords.md still marked dental ai receptionist as a planned article. The dental article title is exactly 60 characters with the " | Nexora Studios" suffix (build rule allows up to 60); left as is, within Google's usual limit.
+- Fixed: keywords.md dental row now points to /blog/dental-ai-receptionist/ (no website change, so no rebuild or deploy needed).
+- Not read: PageSpeed and Search Console (no browser tools in this cloud run).
+- Left for Daniyal: confirm indexing of the AI agents, best AI tools, dental article, Dec 25 news post and the 4 Free Tools pages in Search Console; turn on "Require this computer" for the SEO tasks so PageSpeed and Search Console can be read; start outside mentions/backlinks.
+- Open issues: ranking drop of the Claude articles and pricing article to confirm (needs Search Console); indexing of ai-agents-for-small-business, best-ai-tools-for-small-business, dental-ai-receptionist, ai-news-small-business-2026-12-25 and the 4 Free Tools pages unconfirmed (needs Search Console); PageSpeed full reading overdue since 2026-12-22 (needs browser tools); no outside mentions or backlinks recorded yet (needs Daniyal); small tap targets on every page (24 to 40 under 24 px; low priority); no HSTS header (GitHub Pages limitation, optional Cloudflare). Closed: Dec 25 news draft review (published); keywords.md dental status.
+
 ## 2026-12-29: fix (Daniyal's request)
 - Added a "Free tools" section to llms.txt (static/llms.txt in source.zip) listing /free-tools/, /tools/missed-call-calculator/, /tools/ai-roi-calculator/ and /tools/ai-receptionist-demo/, with descriptions taken from each page's meta description. Rebuilt and compared with a build of the previous source: only llms.txt changed (36 pages, 14 articles).
 - Closed: 4 Free Tools pages missing from llms.txt.
