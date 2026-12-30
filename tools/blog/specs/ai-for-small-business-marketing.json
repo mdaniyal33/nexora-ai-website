@@ -1,0 +1,45 @@
+{
+  "slug": "ai-for-small-business-marketing",
+  "og": {
+    "eyebrow": "Marketing",
+    "title": "AI for small business marketing: <em>where it helps</em>"
+  },
+  "images": [
+    {
+      "type": "photo",
+      "file": "photo",
+      "pixabay_id": 10622125,
+      "focus_y": 0.3,
+      "alt": "A smiling florist in an apron holding a finished bouquet of roses and tulips in her sunlit flower shop, the kind of everyday moment that small business marketing with AI can help turn into posts and emails"
+    },
+    {
+      "type": "stats",
+      "file": "the-numbers",
+      "eyebrow": "Use AI, keep it human",
+      "title": "Owners use it. <em>Customers are wary.</em>",
+      "items": [
+        {"v": "46%", "l": "of US employer firms use AI"},
+        {"v": "83%", "l": "of those use it for writing or marketing"},
+        {"v": "49%", "l": "of Americans view AI-made ads negatively"},
+        {"v": "75%", "l": "accept AI for ideas and drafts if disclosed"}
+      ],
+      "source": "Fed Small Business 2026 Report on Employer Firms; Gallup-Bentley, Aug 2026. Checked Dec 30, 2026.",
+      "alt": "Data card: 46% of US employer firms use AI and 83% of those use it for writing or marketing, while 49% of Americans view AI-made ads negatively and 75% accept AI for ideas and drafts when disclosed"
+    },
+    {
+      "type": "steps",
+      "file": "first-30-days",
+      "eyebrow": "Where to start",
+      "title": "A 30-day start with <em>AI marketing</em>",
+      "steps": [
+        {"t": "Write a one-page brand brief", "d": "Who you serve, how you sound, words you never use"},
+        {"t": "Pick one job", "d": "Social posts, emails or review replies, not all three"},
+        {"t": "Draft with AI, finish by hand", "d": "Add your photos, prices and real details"},
+        {"t": "Automate the follow-up", "d": "New enquiries get a reply and a reminder"},
+        {"t": "Check what worked", "d": "Bookings, replies and time saved after 30 days"}
+      ],
+      "alt": "Five steps to start using AI for small business marketing in 30 days: write a brand brief, pick one job, draft with AI and finish by hand, automate the follow-up, then check what worked",
+      "caption": "Start with one job and a person approving everything that goes out."
+    }
+  ]
+}

@@ -70,7 +70,7 @@ Two developments this month are worth knowing about if you run ads or plan campa
 - **Meta's new image and video models.** On December 16, Meta introduced [Muse Image 2 and Muse Video 2](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/). The video model makes clips up to 30 seconds with matching audio, and Meta says the image model powers image generation in Advantage+ creative and the video model powers generation in Ads Creative Studio. If you already advertise on Facebook or Instagram, these appear inside the tools you use.
 - **ChatGPT for Marketing.** OpenAI's [marketing plugin](https://openai.com/business/plugins/marketing/) helps with briefs, campaign emails, ad visuals and market research, and can follow your brand guidelines. OpenAI says availability depends on your plan and workspace settings.
 
-Whatever you use, a person who knows your customers should edit before anything is published. AI drafts are fast; they are not automatically right for your brand.
+Whatever you use, a person who knows your customers should edit before anything is published. AI drafts are fast; they are not automatically right for your brand. For where AI fits across your marketing as a whole, and where customers push back, see our guide to [AI for small business marketing](/blog/ai-for-small-business-marketing/).
 
 ## What is the best AI tool for meeting notes?
 
