@@ -50,7 +50,7 @@ FREE = f'''<!-- FREE TOOLS -->
 <p style="margin: 0 0 22px; {MONO}; font-size: 12px; letter-spacing: 0.18em; color: #FF9A6B">FREE AI TOOLS · NO SIGN-UP</p>
 <h2 id="ft-h" style="margin: 0; {TIGHT}; font-weight: 700; font-size: clamp(40px, 5vw, 68px); line-height: 1; letter-spacing: -0.045em">Experience AI <span style="color: #8EF0C5">before you invest.</span></h2>
 <p style="margin: 22px 0 0; max-width: 520px; font-size: 16.5px; line-height: 1.65; color: #A3B1AA">Listen, plan and run the numbers yourself. Five free tools that show how an AI receptionist and everyday automations work, so you can judge what AI would do for your business before you talk to us.</p>
-<div class="nx-bd nx-bd-on" style="margin-top: 36px; border-radius: 22px; border: 1px solid rgba(142,240,197,0.22); background: linear-gradient(180deg, #0C1513, #080E0C); box-shadow: 0 40px 100px rgba(0,0,0,0.5); overflow: hidden">
+<div class="nx-bd nx-bd-on" style="position: relative; margin-top: 36px; border-radius: 22px; border: 1px solid rgba(142,240,197,0.22); background: linear-gradient(180deg, #0C1513, #080E0C); box-shadow: 0 40px 100px rgba(0,0,0,0.5); overflow: hidden">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; padding: 13px 18px; border-bottom: 1px solid rgba(255,255,255,0.07); {MONO}; font-size: 10.5px; letter-spacing: 0.12em">
 <span style="display: inline-flex; align-items: center; gap: 8px; color: #8EF0C5"><span class="nx-pulse" style="width: 7px; height: 7px; border-radius: 50%; background: #8EF0C5"></span>RECORDED DEMO CALL</span>
 <span style="padding: 3px 8px; border-radius: 999px; border: 1px solid rgba(255,138,92,0.35); color: #FFB28F">FICTIONAL BUSINESS · AI VOICES</span>
@@ -100,7 +100,7 @@ IND_HTML = f'''<!-- INDUSTRIES -->
 <button type="button" role="tab" id="{{{{t.tabId}}}}" aria-controls="ind-panel" aria-selected="{{{{t.selected}}}}" tabindex="{{{{t.ti}}}}" onClick="{{{{t.pick}}}}" class="nx-tab nx-ind-tab" style="min-height: 48px; padding: 0 18px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.12); background-color: transparent; color: #C8D3CE; font-family: Inter, sans-serif; font-size: 14.5px; font-weight: 500; text-align: left">{{{{t.label}}}}</button>
 </sc-for>
 </div>
-<div id="ind-panel" role="tabpanel" aria-labelledby="{{{{ind.tabId}}}}" class="nx-bd nx-bd-on" style="flex: 1 1 560px; min-width: 0; padding: clamp(24px, 3.2vw, 36px); border-radius: 24px; border: 1px solid rgba(142,240,197,0.22); background: linear-gradient(180deg, #0B1513, #08100E)">
+<div id="ind-panel" role="tabpanel" aria-labelledby="{{{{ind.tabId}}}}" class="nx-bd nx-bd-on" style="position: relative; flex: 1 1 560px; min-width: 0; padding: clamp(24px, 3.2vw, 36px); border-radius: 24px; border: 1px solid rgba(142,240,197,0.22); background: linear-gradient(180deg, #0B1513, #08100E)">
 <p style="margin: 0; {MONO}; font-size: 11px; letter-spacing: 0.16em; color: #FF9A6B">{{{{ind.eyebrow}}}}</p>
 <h3 style="margin: 14px 0 0; {TIGHT}; font-size: clamp(24px, 2.4vw, 32px); font-weight: 700; letter-spacing: -0.03em">{{{{ind.title}}}}</h3>
 <p style="margin: 12px 0 0; max-width: 640px; font-size: 15.5px; line-height: 1.6; color: #B7C3BD">{{{{ind.lead}}}}</p>
