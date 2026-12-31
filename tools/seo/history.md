@@ -2,6 +2,11 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2027-01-01: Zapier table header + monitor notes (Daniyal's request)
+- Fixed: the comparison table in /blog/zapier-vs-make-vs-n8n/ had an empty top-left header cell (axe empty-table-header). It now reads "Compared on"; nothing else in the article changed. axe clean at desktop and phone width.
+- Keyword swap complete and recorded: "ai phone answering service" tracked in Ubersuggest since 2027-01-01, "ai readiness assessment" removed. README watch list item 4 tells the monitor to record its first reading (~2027-01-04) and not to re-add any keyword.
+- Website development and maintenance phase closed by Daniyal on 2027-01-01: from now on, change the site only for a genuine technical issue or an approved business requirement.
+
 ## 2027-01-01: follow-up fixes (Daniyal's request)
 - Fixed: article tables had the same "Table" region label (axe landmark-unique). Each now reads "Table: <heading above it>", numbered if a heading has two tables (commit e2ecc66). Only aria-labels changed; axe clean on 5 articles at desktop and phone width.
 - Found (not changed, needs Daniyal): the Zapier vs Make vs n8n comparison table has an empty top-left header cell (axe empty-table-header); fixing it means editing the article.

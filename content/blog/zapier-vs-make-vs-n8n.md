@@ -24,7 +24,7 @@ Prices in this guide were checked on December 13, 2026 from each company's own p
 
 ## Zapier vs Make vs n8n at a glance
 
-| | Zapier | Make | n8n |
+| Compared on | Zapier | Make | n8n |
 |---|---|---|---|
 | Free option | 100 tasks a month, two-step workflows | 1,000 credits a month, 2 active workflows | Free Community Edition if you host it yourself |
 | Entry paid plan | Professional from $19.99 a month (billed annually) for 750 tasks | Core from $12 a month for 10,000 credits | Starter from €20 a month (billed annually) for 2,500 executions |
