@@ -38,3 +38,12 @@ for p in [D('design/Receptionist.dc.html'), os.path.join(TOOLS, 'gen_tools.py')]
     if '.rc-wait{margin:12px 0 0;font-size:14px;color:#6F7D77}' in s:
         wr(p, s.replace('.rc-wait{margin:12px 0 0;font-size:14px;color:#6F7D77}', '.rc-wait{margin:12px 0 0;font-size:14px;color:#9AA8A2}'))
 print('maint ok')
+
+# 5. AI Receptionist page: playing a demo call counts as use of the demo tool (existing nx:tool -> tool_used event,
+#    once per page view, only when analytics consent is given). No new event types.
+p = D('design/ServiceDetail.dc.html'); s = rd(p)
+if 'rc-hear' in s and "tool: 'ai_receptionist_demo'" not in s:
+    s = once(s, 'class Component extends DCLogic {',
+             "class Component extends DCLogic {\n  componentDidMount() { try { if (this.props.service === 'receptionist' && !window.__nxRcPlay) { window.__nxRcPlay = true; document.addEventListener('play', (e) => { const t = e.target; if (t && t.closest && t.closest('#rc-hear')) document.dispatchEvent(new CustomEvent('nx:tool', { detail: { tool: 'ai_receptionist_demo' } })); }, true); } } catch (e) {} }", 'service play tracking')
+    wr(p, s)
+print('tracking ok')
