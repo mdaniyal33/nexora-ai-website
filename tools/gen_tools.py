@@ -912,7 +912,7 @@ RC_CSS = """
 .rc-kv dd{margin:0;color:#F4F7F5;font-weight:500}
 .rc-new{animation:rc-in .45s cubic-bezier(.2,.7,.2,1)}
 @keyframes rc-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.rc-wait{margin:12px 0 0;font-size:14px;color:#6F7D77}
+.rc-wait{margin:12px 0 0;font-size:14px;color:#9AA8A2}
 .rc-slot{margin:12px 0 0;font-family:'Inter Tight',sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.02em}
 .rc-sms{margin:12px 0 0;padding:12px 14px;border-radius:14px 14px 14px 4px;background:#13201B;font-size:14px;line-height:1.5;color:#E6EDEA}
 .rc-sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}

@@ -1,0 +1,40 @@
+# Maintenance fixes (idempotent): dynamic copyright year, launcher hidden over the Services list,
+# homepage announcement bar as a labelled region, readable placeholder text on the demo calls page.
+import os, sys
+SRC, TOOLS = sys.argv[1], sys.argv[2]
+D = lambda *p: os.path.join(SRC, *p)
+rd = lambda p: open(p, encoding='utf-8').read()
+def wr(p, s): open(p, 'w', encoding='utf-8').write(s)
+def once(s, a, b, what):
+    assert s.count(a) == 1, f'{what}: {s.count(a)} matches'
+    return s.replace(a, b, 1)
+
+# 1. footer: year comes from the visitor's clock (build-time value is pre-rendered, runtime keeps it current)
+p = D('design/Footer.dc.html'); s = rd(p)
+if '{{year}}' not in s:
+    s = once(s, '<span>© 2026 Nexora Studios. All rights reserved.</span>', '<span>© {{year}} Nexora Studios. All rights reserved.</span>', 'footer year')
+    s = once(s, '  renderVals() { return {}; }', '  renderVals() { return { year: String(new Date().getFullYear()) }; }', 'footer vals')
+    wr(p, s)
+
+# 2. Services page: hide the chat launcher while the service list is on screen (same behaviour as the homepage grid)
+p = D('design/Services.dc.html'); s = rd(p)
+if 'nx-svc-in' not in s:
+    s = once(s, '<style>body{margin:0;background:#06090A}',
+             '<style>body{margin:0;background:#06090A} html.nx-svc-in .nxa-launch{opacity:0;visibility:hidden;pointer-events:none} .nxa-launch{transition:opacity .25s,visibility .25s,transform .25s,box-shadow .25s,border-color .25s}', 'services css')
+    s = once(s, 'class Component extends DCLogic {\n  renderVals() {',
+             "class Component extends DCLogic {\n  componentDidMount() { try { const r = document.querySelector('.nx-svcrow'); const el = r && (r.closest('ol, ul') || r.closest('section')); if (el && 'IntersectionObserver' in window) { this._io = new IntersectionObserver((es) => { document.documentElement.classList.toggle('nx-svc-in', es[0].isIntersecting); }); this._io.observe(el); } } catch (e) {} }\n  componentWillUnmount() { try { this._io && this._io.disconnect(); document.documentElement.classList.remove('nx-svc-in'); } catch (e) {} }\n  renderVals() {", 'services observer')
+    wr(p, s)
+
+# 3. homepage announcement bar becomes a named landmark (axe "region")
+p = D('design/Main.dc.html'); s = rd(p)
+A = '<div style="position: relative; z-index: 31; border-bottom: 1px solid rgba(255,255,255,0.06); background: linear-gradient(90deg, rgba(14,42,32,0.6), rgba(6,9,10,0.6), rgba(14,42,32,0.6)); padding: 9px 24px;'
+if 'aria-label="Announcement"' not in s:
+    s = once(s, A, A.replace('<div style=', '<div role="region" aria-label="Announcement" style=', 1), 'announcement')
+    wr(p, s)
+
+# 4. demo calls page: placeholder text colour with enough contrast (#6F7D77 -> #9AA8A2), source and generator
+for p in [D('design/Receptionist.dc.html'), os.path.join(TOOLS, 'gen_tools.py')]:
+    s = rd(p)
+    if '.rc-wait{margin:12px 0 0;font-size:14px;color:#6F7D77}' in s:
+        wr(p, s.replace('.rc-wait{margin:12px 0 0;font-size:14px;color:#6F7D77}', '.rc-wait{margin:12px 0 0;font-size:14px;color:#9AA8A2}'))
+print('maint ok')
