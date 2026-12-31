@@ -2,6 +2,10 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2027-01-01: homepage hero line fix (Daniyal's report)
+- Bug: a large rounded, animated orange/mint line was drawn over the homepage hero. Cause: the new industry panel and Free Tools demo card use the animated .nx-bd border, whose ::before is position:absolute; inset:0, but neither box had position:relative, so the industry panel's border attached to the page (top of the homepage) and the demo card's border outlined the whole Free Tools section. Introduced by 7d4879d.
+- Fix: position:relative on both boxes (commit 49906c3, rollback point 0afc9c1). Only those two inline styles changed. Verified live in Chrome: hero clean, every .nx-bd on the page is now position:relative. axe clean at 1366 and 390 px.
+
 ## 2027-01-01: homepage improvements deployed (Daniyal's request)
 - Commit 7d4879d (rollback point bb480ac). Homepage only: Free AI Tools section after the hero (recorded plumber demo call, 5 tool tiles, View all free tools), industry solutions tabs (home services first; dental/healthcare, law/professional, real estate, e-commerce, salons; use cases across all 8 services; arrow/Home/End keyboard support), announcement bar for the 4 recorded demo calls, hero text link to #free-tools, "See Our AI Systems in Action" in-house proof (own AI receptionist line, marketing automation recording) replacing the illustrative example build, AI receptionist added to the capability strip and In Short. Chat launcher hidden over Free Tools, services grid and Industries. Demo audio fetches nothing on load; duration loads when the section is on screen. New asset: marketing-automation-demo-poster-sm.jpg (17 KB).
 - Live PageSpeed: mobile 98/100/100/100 (LCP 2.4 s, CLS 0, TBT 30 ms); desktop 100/100/100/100 (LCP 0.5 s). Local Lighthouse before/after (same server): mobile 97 -> 95, LCP 2.56 -> 2.87 s, +26 KB; desktop 100 -> 100.
