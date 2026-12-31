@@ -187,3 +187,9 @@ if 'nx-svc-in' not in m:
     m = once(m, 'componentDidMount() {',
              "componentDidMount() { try { const el = document.getElementById('services'); if (el && 'IntersectionObserver' in window) { new IntersectionObserver((es) => { document.documentElement.classList.toggle('nx-svc-in', es[0].isIntersecting); }).observe(el); } } catch (e) {}", 'home observer')
     wr(mp, m)
+
+# later wording fixes, applied even when the sections already exist
+sd = rd(sp)
+for a, b in [('font-size: 15px">Get a personalized quote</a>', 'font-size: 15px">Book a call for your quote</a>')]:
+    if a in sd: sd = sd.replace(a, b)
+wr(sp, sd)
