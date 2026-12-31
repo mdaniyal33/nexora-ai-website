@@ -2,6 +2,12 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2027-01-01: homepage improvements deployed (Daniyal's request)
+- Commit 7d4879d (rollback point bb480ac). Homepage only: Free AI Tools section after the hero (recorded plumber demo call, 5 tool tiles, View all free tools), industry solutions tabs (home services first; dental/healthcare, law/professional, real estate, e-commerce, salons; use cases across all 8 services; arrow/Home/End keyboard support), announcement bar for the 4 recorded demo calls, hero text link to #free-tools, "See Our AI Systems in Action" in-house proof (own AI receptionist line, marketing automation recording) replacing the illustrative example build, AI receptionist added to the capability strip and In Short. Chat launcher hidden over Free Tools, services grid and Industries. Demo audio fetches nothing on load; duration loads when the section is on screen. New asset: marketing-automation-demo-poster-sm.jpg (17 KB).
+- Live PageSpeed: mobile 98/100/100/100 (LCP 2.4 s, CLS 0, TBT 30 ms); desktop 100/100/100/100 (LCP 0.5 s). Local Lighthouse before/after (same server): mobile 97 -> 95, LCP 2.56 -> 2.87 s, +26 KB; desktop 100 -> 100.
+- Live checks: section order and wording, audio and video play, industry tabs, launcher, 23 homepage links, 7 discovery-call buttons match existing click tracking, WebSite/Organization/ProfessionalService/WebPage + FAQPage (6) structured data valid, one H1, canonical, all 40 sitemap pages 200. axe clean at 1366/1024/768/390/360 (local build, identical files). One tool_used event (demo play) came from Daniyal's own Chrome during the test (analytics accepted there); no leads or bookings.
+- Website development closed again: change the site only for a genuine technical issue or an approved business requirement.
+
 ## 2027-01-01: Zapier table header + monitor notes (Daniyal's request)
 - Fixed: the comparison table in /blog/zapier-vs-make-vs-n8n/ had an empty top-left header cell (axe empty-table-header). It now reads "Compared on"; nothing else in the article changed. axe clean at desktop and phone width.
 - Keyword swap complete and recorded: "ai phone answering service" tracked in Ubersuggest since 2027-01-01, "ai readiness assessment" removed. README watch list item 4 tells the monitor to record its first reading (~2027-01-04) and not to re-add any keyword.
