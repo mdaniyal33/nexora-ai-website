@@ -1601,7 +1601,11 @@ DS_CSS = """
 .ds-feed ol{list-style:none;margin:0;padding:0;position:relative}
 .ds-feed ol::before{content:"";position:absolute;left:50%;top:6px;bottom:6px;width:1px;background:rgba(255,255,255,0.08)}
 .ds-row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,220px) minmax(0,1fr);gap:12px;align-items:stretch;padding:8px 0;transition:opacity .35s,transform .35s}
-.ds-row[data-on="false"]{opacity:0.2;transform:translateY(4px)}
+.ds-row[data-on="false"] .ds-lane{background:transparent;border-style:dashed;border-color:rgba(255,255,255,0.12)}
+.ds-row[data-on="false"] .ds-lane > *{visibility:hidden}
+.ds-row[data-on="false"] .ds-mid strong{color:#C8D3CE}
+.ds-lane > *{transition:opacity .35s}
+.ds-row[data-on="false"] .ds-lane > *{opacity:0}
 .ds-mid{position:relative;z-index:1;align-self:center;text-align:center;padding:10px 12px;border-radius:14px;background:#0B1210;border:1px solid rgba(255,255,255,0.08)}
 .ds-mid time{display:block;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:0.06em;color:#8EF0C5}
 .ds-mid strong{display:block;margin-top:4px;font-size:13.5px;line-height:1.35;font-weight:600;color:#F4F7F5}

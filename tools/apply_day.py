@@ -1,6 +1,6 @@
 # Rebuild gen_tools.py = repo HEAD version + "A Day With vs Without AI" (idempotent)
 import subprocess
-g = subprocess.check_output(['git', '-C', '/home/claude/nexora-ai-website', 'show', 'HEAD:tools/gen_tools.py']).decode()
+g = subprocess.check_output(['git', '-C', '/home/claude/nexora-ai-website', 'show', 'd98f76a:tools/gen_tools.py']).decode()
 part = open('/home/claude/tools-build/day_part.py').read()
 assert g.count('\nPAGES = [') == 1
 g = g.replace('\nPAGES = [', '\n' + part + '\n\nPAGES = [', 1)
