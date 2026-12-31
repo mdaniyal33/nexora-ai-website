@@ -259,7 +259,7 @@ __BG__
 <p style="margin: 0 0 18px; __MONO__; font-size: 12px; letter-spacing: 0.18em; color: #8EF0C5">WHAT WAS WORKING IN THE BACKGROUND</p>
 <h2 id="ds-cap-h" style="__H2__; max-width: 860px">More than a receptionist. <span style="font-weight: 300; color: #8E9B95">And a person where it counts.</span></h2>
 <ul class="ds-cap-grid">
-<li><b>AI receptionist</b><span>Answers calls your team can’t get to, books into open times and passes urgent calls to a person.</span><a href="Service-Chatbots.dc.html" class="nx-link">AI chatbots and customer support ›</a></li>
+<li><b>AI receptionist</b><span>Answers calls your team can’t get to, books into open times and passes urgent calls to a person.</span><a href="Service-Receptionist.dc.html" class="nx-link">AI receptionist service ›</a></li>
 <li><b>Instant enquiry replies</b><span>Web forms and messages get a reply in a minute, with a booking link or the next step.</span><a href="Service-Chatbots.dc.html" class="nx-link">How enquiries are handled ›</a></li>
 <li><b>Follow-ups and reminders</b><span>Estimate follow-ups, appointment reminders, recall texts and review requests go out on schedule.</span><a href="Service-Automation.dc.html" class="nx-link">AI business automation ›</a></li>
 <li><b>Drafted paperwork</b><span>Quotes, invoices and summaries are drafted for a person to check and send.</span><a href="Service-Automation.dc.html" class="nx-link">Automating admin ›</a></li>
