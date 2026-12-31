@@ -196,7 +196,7 @@ PRICE = f'''<sc-if value="{{{{is.receptionist}}}}" hint-placeholder-val="{{{{fal
 </ul>
 <div style="margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
 <p style="flex: 1 1 520px; margin: 0; font-size: 15px; line-height: 1.6; color: #B7C3BD">You get a personalized quote after a free discovery call. We don't publish fixed prices because call volume, hours covered and the tools we connect differ for every business. For a rough picture first, try the <a href="MissedCalls.dc.html" class="nx-link" style="color: #8EF0C5">missed-call cost calculator</a> or the <a href="Roi.dc.html" class="nx-link" style="color: #8EF0C5">AI ROI calculator</a>.</p>
-<a href="Contact.dc.html" class="nx-btn" style="flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; border-radius: 999px; background: #FF6A2B; color: #06090A; font-weight: 600; font-size: 15px">Get a personalized quote</a>
+<a href="Contact.dc.html" class="nx-btn" style="flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; border-radius: 999px; background: #FF6A2B; color: #06090A; font-weight: 600; font-size: 15px">Book a call for your quote</a>
 </div>
 </div>
 </section>
