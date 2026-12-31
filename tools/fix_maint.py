@@ -47,3 +47,14 @@ if 'rc-hear' in s and "tool: 'ai_receptionist_demo'" not in s:
              "class Component extends DCLogic {\n  componentDidMount() { try { if (this.props.service === 'receptionist' && !window.__nxRcPlay) { window.__nxRcPlay = true; document.addEventListener('play', (e) => { const t = e.target; if (t && t.closest && t.closest('#rc-hear')) document.dispatchEvent(new CustomEvent('nx:tool', { detail: { tool: 'ai_receptionist_demo' } })); }, true); } } catch (e) {} }", 'service play tracking')
     wr(p, s)
 print('tracking ok')
+
+# 6. build: article "updated" dates were Date objects printed as "Mon Dec 28" (invalid sitemap lastmod,
+#    dateModified and article:modified_time). Normalize them to YYYY-MM-DD like the publish date.
+p = D('build2.js'); s = rd(p)
+L = "    const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date || '').slice(0, 10);\n"
+if 'updatedYmd' not in s:
+    s = once(s, L, L + "    const updatedYmd = data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : String(data.updated || '').slice(0, 10);\n", 'updated ymd')
+    assert s.count('String(data.updated).slice(0, 10)') == 3
+    s = s.replace('String(data.updated).slice(0, 10)', 'updatedYmd')
+    wr(p, s)
+print('dates ok')

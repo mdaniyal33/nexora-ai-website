@@ -18,7 +18,7 @@ Competitor tracked: enterprise47.com.
 | ai agents for small business | /blog/ai-agents-for-small-business/ |
 | best ai tools for small business | /blog/best-ai-tools-for-small-business/ |
 | dental ai receptionist | /blog/dental-ai-receptionist/ |
-| ai for small business marketing | (planned article) |
+| ai for small business marketing | /blog/ai-for-small-business-marketing/ |
 | ai consulting for small business | /services/ai-consulting/ |
 | ai consultant for small business | /services/ai-consulting/ |
 | ai automation agency | / |
@@ -30,5 +30,18 @@ Competitor tracked: enterprise47.com.
 | custom ai integrations | /services/ai-integration-services/ |
 | ai readiness assessment | /ai-readiness-assessment/ |
 | claude ai for business | /blog/what-claude-can-do-for-a-small-business/ |
+
+## Mapped but not yet tracked in Ubersuggest (plan limit of 25 is full; watch these in Search Console)
+
+| Keyword | Page meant to rank | Notes |
+|---|---|---|
+| ai phone answering service | /services/ai-receptionist/ | Primary keyword of the service page (US 2,900/mo, SD 33, CPC $56; Ubersuggest data from 2026-12-31). Commercial intent. |
+| ai receptionist service(s) | /services/ai-receptionist/ | Secondary keyword (in the H1). No verified volume yet. |
+| ai receptionist cost / how much does an ai receptionist cost | /services/ai-receptionist/ (pricing FAQ) | US 210/mo each. Explained without prices. |
+| ai receptionist | (no single page yet) | 74,000/mo, SD 51. Too broad to target now; the service page and the blog posts all support it. |
+
+Cannibalization rule for AI receptionist pages: the service page owns buying-intent searches ("ai phone answering service", "ai receptionist service"). The blog posts own informational ones (small business costs/setup, best/compare, dental, law firms). Do not retitle a blog post toward "service" wording, and do not add "for small business"/"best"/"dental"/"law firm" to the service page title. Every AI receptionist post links to the service page. If Search Console shows the service page and a post swapping positions for the same query, tell Daniyal before changing either page.
+
+Swap suggestion (needs Daniyal's OK, it changes the Ubersuggest project): replace "nexora studios" or "ai readiness assessment" with "ai phone answering service" so the service page is tracked weekly.
 
 When a planned article is published, update its row. To swap a keyword, edit the Ubersuggest project (get_project, then add_project_keywords with the full new list) and this file together.
