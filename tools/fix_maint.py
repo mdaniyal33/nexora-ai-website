@@ -58,3 +58,26 @@ if 'updatedYmd' not in s:
     s = s.replace('String(data.updated).slice(0, 10)', 'updatedYmd')
     wr(p, s)
 print('dates ok')
+
+# 7. articles: each scrolling table region gets a descriptive, unique label from the heading above it
+#    (was the same "Table" for every table, axe landmark-unique). No visual or content change.
+p = D('build2.js'); s = rd(p)
+OLD = "    html = html.replace(/<table>/g, '<div class=\"nx-table\" role=\"region\" aria-label=\"Table\" tabindex=\"0\"><table>').replace(/<\\/table>/g, '</table></div>');\n"
+NEW = r"""    {
+      const used = {};
+      html = html.replace(/<table>/g, (m, at) => {
+        const before = html.slice(0, at);
+        const hs = [...before.matchAll(/<h([23])[^>]*>([\s\S]*?)<\/h\1>/g)];
+        const head = hs.length ? hs[hs.length - 1][2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '';
+        let label = head ? 'Table: ' + head : 'Table: ' + String(data.title || 'article');
+        used[label] = (used[label] || 0) + 1;
+        if (used[label] > 1) label += ' (' + used[label] + ')';
+        label = label.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+        return '<div class="nx-table" role="region" aria-label="' + label + '" tabindex="0"><table>';
+      }).replace(/<\/table>/g, '</table></div>');
+    }
+"""
+if 'used[label]' not in s:
+    s = once(s, OLD, NEW, 'table labels')
+    wr(p, s)
+print('tables ok')
