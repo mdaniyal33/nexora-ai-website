@@ -2,6 +2,14 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2027-01-01: AI Receptionist page launch + fixes (Daniyal's request)
+- New page: /services/ai-receptionist/ (commits e98edba, 8d7832f, 9706c97). Primary keyword "ai phone answering service", secondary "ai receptionist service". Title "AI Phone Answering Service & AI Receptionist | Nexora", canonical self, WebPage + Service + BreadcrumbList + FAQPage (7) data, own share image, in sitemap.xml and llms.txt. Linked from menu, footer, homepage, Services page, AI Chatbots page, all 4 AI receptionist articles and all free tools. PageSpeed (live): mobile 99/100/100/100 (LCP 2.0 s, CLS 0), desktop 100/100/100/100.
+- Search Console (read in Chrome): the page was "URL is unknown to Google"; indexing requested (priority crawl queue). Indexing > Pages: 30 indexed, 4 "Crawled - currently not indexed".
+- Found and fixed: sitemap had 10 "Invalid date" errors. Article lastmod, dateModified and article:modified_time were written as "Mon Dec 28" (YAML date object stringified). build2.js now writes YYYY-MM-DD; the "Updated" label shows only when an article really was updated (law firms, Claude article). Sitemap resubmitted Jan 1, 2027 (commit 4fa2509); the error count clears after Google's next read.
+- Fixed: homepage announcement bar is a labelled region (axe "region"); demo calls page placeholder text contrast (#9AA8A2); dynamic copyright year; chat launcher hidden over the Services list (commits 1908de0, 017976d).
+- Cannibalization check: blog posts keep informational titles (costs/setup, best/compare, dental, law firms); only the service page uses "service"/"phone answering service" wording. Rule written in keywords.md.
+- Open issues: blog posts with 2+ tables repeat the region label "Table" (axe best-practice "landmark-unique"; low priority); "ai phone answering service" not tracked in Ubersuggest (25-keyword limit full; swap needs Daniyal's OK); confirm the sitemap error count drops to 0 and the new page gets indexed on the next run.
+
 ## 2026-12-30: PageSpeed reading (Daniyal's request)
 - Home page via Ubersuggest pagespeed_audit (fresh run; lab data only, no 0-100 scores). Mobile: LCP 2.6 s, CLS 0.000, TBT 33 ms, FCP 1.6 s, Speed Index 1.9 s, TTI 2.6 s. Desktop: LCP 0.56 s, CLS 0.002, TBT 0 ms, FCP 0.40 s. All within Google's "good" limits (LCP under 2.5 s is borderline on mobile). Only opportunity: "Redirects" (601 ms mobile), most likely the audit starting from http:// and being sent to https://; visitors from Google land on https directly.
 - Dental article: not read (pagespeed.web.dev needs a real browser; Claude in Chrome not connected to this cloud session). Search Console still not read for the same reason.
