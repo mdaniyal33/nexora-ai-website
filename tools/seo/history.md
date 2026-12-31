@@ -6,7 +6,7 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - Fixed: article tables had the same "Table" region label (axe landmark-unique). Each now reads "Table: <heading above it>", numbered if a heading has two tables (commit e2ecc66). Only aria-labels changed; axe clean on 5 articles at desktop and phone width.
 - Found (not changed, needs Daniyal): the Zapier vs Make vs n8n comparison table has an empty top-left header cell (axe empty-table-header); fixing it means editing the article.
 - Search Console: the 4 "Crawled - currently not indexed" pages are /tools/missed-call-calculator/, /tools/ai-receptionist-demo/, /blog/dental-ai-receptionist/, /blog/ai-news-small-business-2026-12-25/ (last crawled 2026-12-30). Added to the README watch list with the service page and the sitemap.
-- Ubersuggest swap approved but pending (see keywords.md): connector cannot remove keywords.
+- Ubersuggest swap done: "ai readiness assessment" removed in the Ubersuggest site (Daniyal signed in), "ai phone answering service" added; 25/25 tracked, "nexora studios" kept. Past readings for the removed keyword stay in rankings.csv.
 
 ## 2027-01-01: AI Receptionist page launch + fixes (Daniyal's request)
 - New page: /services/ai-receptionist/ (commits e98edba, 8d7832f, 9706c97). Primary keyword "ai phone answering service", secondary "ai receptionist service". Title "AI Phone Answering Service & AI Receptionist | Nexora", canonical self, WebPage + Service + BreadcrumbList + FAQPage (7) data, own share image, in sitemap.xml and llms.txt. Linked from menu, footer, homepage, Services page, AI Chatbots page, all 4 AI receptionist articles and all free tools. PageSpeed (live): mobile 99/100/100/100 (LCP 2.0 s, CLS 0), desktop 100/100/100/100.
