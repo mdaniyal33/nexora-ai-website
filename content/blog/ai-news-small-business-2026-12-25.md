@@ -82,7 +82,7 @@ According to the law firm summaries from [Reed Smith](https://www.reedsmith.com/
 3. **If your team uses ChatGPT Business,** agree a consent rule before anyone turns on meeting notes.
 4. **If you run ads,** check them for AI-made images, video or audio that could mislead, and label or fix them.
 
-Want a wider view of which tools fit which jobs? See our guide to the [best AI tools for small business](/blog/best-ai-tools-for-small-business/), or last week's roundup, [This Week in AI for Small Business: December 18, 2026](/blog/ai-news-small-business-2026-12-18/).
+Want a wider view of which tools fit which jobs? See our guide to the [best AI tools for small business](/blog/best-ai-tools-for-small-business/), or last week's roundup, [This Week in AI for Small Business: December 18, 2026](/blog/ai-news-small-business-2026-12-18/). For the following week's news, see [This Week in AI for Small Business: January 1, 2027](/blog/ai-news-small-business-2027-01-01/).
 
 ## Frequently asked questions
 

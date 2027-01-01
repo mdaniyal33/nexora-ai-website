@@ -1,0 +1,39 @@
+{
+  "slug": "ai-news-small-business-2027-01-01",
+  "og": {
+    "eyebrow": "AI news",
+    "title": "This week in AI <em>for small business</em>"
+  },
+  "images": [
+    {
+      "type": "cover",
+      "file": "photo",
+      "eyebrow": "This week in AI · Jan 1, 2027",
+      "title": "This week in AI <em>for small business</em>",
+      "chips": [
+        "CA chatbot law",
+        "Claude privacy",
+        "Mistral breach",
+        "GPT-4o shutdown"
+      ],
+      "text_width": 1000,
+      "mark": "<em>AI</em>",
+      "mark_size": 400,
+      "copy_bottom": 340,
+      "alt": "Nexora Studios AI news for small business cover, January 1, 2027: California's chatbot law, a Claude Desktop privacy fix, the Mistral Vibe breach and the GPT-4o API shutdown"
+    },
+    {
+      "type": "steps",
+      "file": "new-year-checklist",
+      "eyebrow": "First week of January",
+      "title": "Four AI checks to start <em>the new year</em>",
+      "steps": [
+        {"t": "Customer-facing chatbots", "d": "Say it is AI and offer an easy way to reach a person"},
+        {"t": "Claude Desktop users", "d": "Update the app on every company computer"},
+        {"t": "AI tools with your keys", "d": "List which tools hold passwords or API keys"},
+        {"t": "OpenAI-powered automations", "d": "Switch off GPT-4o and GPT-4.1 before January 14"}
+      ],
+      "alt": "Checklist of four AI checks for small businesses in January 2027: label customer chatbots and offer a human, update Claude Desktop, audit tools holding API keys, move automations off GPT-4o before January 14"
+    }
+  ]
+}

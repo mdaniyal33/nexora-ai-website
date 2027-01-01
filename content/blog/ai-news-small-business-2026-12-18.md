@@ -102,3 +102,5 @@ Not according to this week's survey. AI-using small businesses were more likely 
 This week's news makes AI easier to reach from the tools you already use, but the winning approach hasn't changed: pick one repetitive task, keep a person in charge of the result, and measure the time it saves. For the bigger picture, read our [practical guide to AI for small business](/blog/ai-for-small-business/).
 
 If you would like help deciding which of these tools fits your business, our [AI consulting for small businesses](/services/ai-consulting/) starts with exactly that, or you can [book a free discovery call](/contact/).
+
+For the following week's news, see [This Week in AI for Small Business: December 25, 2026](/blog/ai-news-small-business-2026-12-25/).
