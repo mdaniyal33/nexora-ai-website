@@ -188,3 +188,9 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 ## 2027-01-01 — Blog naming made consistent
 - One name for the blog section: "Blog". The mobile menu item "Insights" is now "Blog" (it matches the desktop menu, the footer, the /blog/ URL and the breadcrumb). The small label above the blog page heading and the homepage blog section label now say "BLOG" instead of "INSIGHTS". "The Nexora Journal" stays as the blog's title. The page title, URL, meta and structured data are unchanged.
 - Rollback point: 3f30530. Script: tools/fix_blog_label.py.
+
+## 2027-01-01 — Footer reorganized
+- Footer now has 5 columns: brand, Services (8), Free Tools (All Free Tools + 6 tools), Company (About Us, Solutions, Case Studies, How We Work, Blog, Contact), Get in Touch. The redundant "Home" link was removed. The tools previously sat at the end of the Company column.
+- Brand line now reads "AI automation, AI receptionists, intelligent marketing and business dashboards…".
+- The chat launcher now hides while the footer's bottom bar (Privacy Policy, Terms, Cookie settings) is on screen; it previously covered the Privacy Policy link on desktop and tablet.
+- Shared footer, so all 41 pages changed. Link targets are unchanged. Rollback point: 0a44606. Script: tools/fix_footer.py.
