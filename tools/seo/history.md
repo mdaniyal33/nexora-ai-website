@@ -194,3 +194,8 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - Brand line now reads "AI automation, AI receptionists, intelligent marketing and business dashboards…".
 - The chat launcher now hides while the footer's bottom bar (Privacy Policy, Terms, Cookie settings) is on screen; it previously covered the Privacy Policy link on desktop and tablet.
 - Shared footer, so all 41 pages changed. Link targets are unchanged. Rollback point: 0a44606. Script: tools/fix_footer.py.
+
+## 2027-01-01 — Free Tools page reordered
+- /free-tools/ now lists the 5 interactive tools, then the AI Readiness Assessment and Quick Check, then a new section "See our own systems in action" (eyebrow "In-house demos") holding the social media automation and AI Creative Studio videos. Before, the two videos sat between the ROI Calculator and the Assessment.
+- Intro line now ends "and watch systems we run for our own business." No other text, links, videos, transcripts or FAQ changed. Only this page changed.
+- Rollback point: 3f8ad82. Script: tools/fix_freetools.py.
