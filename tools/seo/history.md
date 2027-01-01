@@ -184,3 +184,7 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - Cal.com iframe switched to embed mode (?embed=true&embedType=inline); same look.
 - CSP: connect.facebook.net (script/connect), www.facebook.com (img/connect).
 - Privacy Policy section 03 rewritten; Last updated December 23, 2026.
+
+## 2027-01-01 — Blog naming made consistent
+- One name for the blog section: "Blog". The mobile menu item "Insights" is now "Blog" (it matches the desktop menu, the footer, the /blog/ URL and the breadcrumb). The small label above the blog page heading and the homepage blog section label now say "BLOG" instead of "INSIGHTS". "The Nexora Journal" stays as the blog's title. The page title, URL, meta and structured data are unchanged.
+- Rollback point: 3f30530. Script: tools/fix_blog_label.py.
