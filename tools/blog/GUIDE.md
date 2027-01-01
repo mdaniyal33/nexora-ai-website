@@ -20,6 +20,40 @@ Read `publishing_mode` at the top of PLAN.md.
 - `auto`: no draft field; the article goes live when pushed.
 If PLAN.md gives a date after which review ends, and today is after it, use `auto`.
 
+## Duplicate check (required, approved by Daniyal 2027-01-01)
+
+Never publish two articles in one run or on one day, never write over an existing article, never force-push.
+This section overrides any older wording that says to push PLAN.md separately (for example "update PLAN.md ... and push that too" in the task prompt): the article and PLAN.md go in one commit.
+
+Before choosing a topic:
+1. Get the latest repository state: `git fetch origin main` and `git reset --hard origin/main` on a clean working copy
+   (or a fresh clone). Work only from that.
+2. Today's date is the date in the Asia/Karachi time zone (`TZ=Asia/Karachi date +%F`).
+3. Stop, publish nothing and report "An article was already published today: <title>, nothing new was published" if
+   any of these is true:
+   - a file in content/blog/ has `date:` equal to today;
+   - `git log origin/main --since="<today> 00:00 +05:00" --grep="^Blog:"` shows a commit;
+   - PLAN.md "Published" already has a row dated today;
+   - Friday: content/blog/ai-news-small-business-<today>.md already exists.
+4. For the chosen topic, skip it (take the next one) if its slug already exists in content/blog/, or its main keyword is
+   already the main keyword of a row in PLAN.md "Published" or of any article's front matter.
+
+Before pushing:
+5. Commit the article, its images, its spec and the PLAN.md update together in ONE commit (message starting "Blog:").
+   Linking changes to older articles may go in the same commit.
+6. `git fetch origin main` again and repeat checks 3 and 4 against origin/main (ignoring your own unpushed commit).
+   If another article for today or the same slug or keyword has appeared, do not push: discard your commit and report.
+7. If origin/main moved for other reasons (SEO notes, social files), rebase onto it with `git pull --rebase`, resolve
+   nothing by overwriting other people's files (if a conflict touches anything other than PLAN.md, stop and report),
+   rebuild, re-run the checks, then push. Never use `git push --force`.
+8. If the push is rejected, go back to step 6. Stop after 3 attempts and report.
+
+Interrupted runs and retries:
+- A run that starts after an interrupted one begins with the checks above, so a pushed article is never written twice.
+- If the article is on origin/main but PLAN.md was not updated (older runs used two commits), only add the missing
+  PLAN.md row in a commit "Blog: PLAN.md catch-up", and do not write a new article in that run.
+- If nothing was pushed, start over normally.
+
 ## Article template (handled by the site, do not add these yourself)
 
 Breadcrumbs, category, author line with photo, published/updated dates, reading time, share buttons, the hero
@@ -102,8 +136,9 @@ overlapping, and paste the Markdown lines it prints into the article.
 - Build locally (see README.md in this folder) and confirm: the build succeeds, the article page renders,
   all internal links return 200, images load, no text spills off the page at 390px wide.
 - The title is unique, the main keyword is new, every external link was opened today.
-- Then commit and push to `main`. The site deploys itself through GitHub Actions in about a minute.
-- Update PLAN.md: move the topic to Published (with date, slug, keyword and status: draft or live).
+- Update PLAN.md: move the topic to Published (with date, slug, keyword and status: draft or live) BEFORE committing,
+  so the article and PLAN.md go out in one commit.
+- Then follow "Duplicate check" steps 5-8 and push to `main`. The site deploys itself through GitHub Actions in about a minute.
 
 ## Reporting
 

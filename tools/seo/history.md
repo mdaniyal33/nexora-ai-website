@@ -2,6 +2,12 @@
 
 Newest first. One entry per run: date, what changed, issues found or fixed. Keep entries short.
 
+## 2027-01-01: weekly SEO schedule + blog duplicate check (approved by Daniyal)
+- Schedules (task IDs unchanged, nothing recreated): Search Console + Analytics readout turned back on, Mondays 15:05 on Daniyal's computer (prompt now also reads the sitemap, not-indexed URLs and the watch-list URL Inspection results, read only); SEO progress report Mondays 16:10 (was Mon/Wed/Fri 13:43; 2-week trial on a smaller model); SEO monitor Mondays 16:41 (was every 2nd day); SEO fixer Tuesdays 17:37 (was every 4th day), acting only on genuine issues.
+- README.md: weekly schedule, where Search Console data comes from (doc section; fresh vs historical with its date), fixer permissions and approval boundaries.
+- tools/blog/GUIDE.md: duplicate-publication check (latest repo state, Karachi date, slugs, keywords and roundup files, re-check before push, article + PLAN.md in one commit, retries and concurrent changes, no overwrite or force push). Blog stays at 3 a week including the Friday roundup.
+- Backup of the previous task settings: project doc claude/scheduled-task-backup-2027-01-01.md. Repo rollback point: 53e3219.
+
 ## 2027-01-01: fixer run
 - Checks: site_check (local build of main, e3945a4): 41 pages, 16 articles, no drafts. axe WCAG 2 A/AA/2.1/2.2 AA at 1366 and 390 px on home, about, services, AI receptionist service page, blog, ai-news-small-business-2027-01-01 (newest), solutions, AI receptionist builder and A Day with AI. Article audit: titles 47 to 60 characters, descriptions 141 to 158, 8+ in-text links out, 5+ pages linking in (each from related articles), hero alt text present, all in sitemap.xml and llms.txt.
 - Found: /services/ meta description 169 characters (too long, cut off in Google); /tools/a-day-with-ai/ speed button's screen reader label ("Speed: normal...") did not include its visible text "1×" (axe label-content-name-mismatch, serious).
