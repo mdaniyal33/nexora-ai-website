@@ -7,8 +7,8 @@ Used by the Claude scheduled tasks "Nexora SEO monitor" and "Nexora SEO fixer". 
 | Karachi time | Task | What it does |
 |---|---|---|
 | Monday 15:05 | Search Console + Analytics readout (runs on Daniyal's computer, in his Chrome) | Reads Search Console and Analytics (read only) and writes the "## Search Console and Analytics" section of the SEO report doc |
-| Monday 16:10 | SEO progress report | Updates the report doc and emails Daniyal |
 | Monday 16:41 | SEO monitor | Rankings, site check, history.md entry |
+| Monday 17:45 | SEO progress report | Updates the report doc and emails Daniyal, using that day's monitor run; lists completed and pending fixes separately |
 | Tuesday 17:37 | SEO fixer | Fixes only genuine issues found (see "SEO fixer: when to act") |
 
 These replace the old "every second day" and "every fourth day" schedules. One run of each per week.

@@ -6,7 +6,7 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - Blog task prompt now runs the GUIDE.md duplicate check first and commits the article and PLAN.md together (one "Blog:" commit, re-check before push, no force-push). Schedule and model unchanged.
 - SEO fixer prompt: weekly on Tuesday, acts only on genuine issues within README "SEO fixer: when to act", labels Search Console data fresh or historical.
 - SEO progress report prompt: weekly on Monday; labels Search Console/Analytics and monitor results "fresh" or "historical (<date>)". Sonnet trial continues; review January 18.
-- Open recommendation (not applied): move the report from Monday 16:10 to about 17:45 so it follows that day's 16:41 monitor run.
+- Report moved to Monday 17:45 (approved): it now follows that day's 16:41 monitor run and lists completed and pending fixes separately.
 - Replaced prompt passages recorded in the project doc claude/scheduled-task-backup-2027-01-01.md.
 
 ## 2027-01-01: weekly SEO schedule + blog duplicate check (approved by Daniyal)
