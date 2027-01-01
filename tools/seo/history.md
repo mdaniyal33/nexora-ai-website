@@ -207,3 +207,4 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - Schema: WebApplication added to /ai-readiness-assessment/; ItemList of the 6 tools added to /free-tools/ (WebPage mainEntity). /free-tools/ meta description updated to name all tools.
 - Note: FAQPage schema was already present and matches the visible FAQs on all tool pages; Google shows FAQ rich results only for a narrow set of sites, so no rich-result change is expected from it.
 - Rollback point: 3f11c86. Script: tools/fix_interlink.py.
+- Search Console (2027-01-01 evening): indexing requested for /tools/missed-call-calculator/, /tools/ai-receptionist-demo/, /free-tools/ and /ai-readiness-assessment/ after the interlinking deploy. URL Inspection showed all four as "URL is on Google", so the two tool pages from the unindexed list are now indexed.
