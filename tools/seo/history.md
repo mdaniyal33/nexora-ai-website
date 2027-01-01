@@ -199,3 +199,11 @@ Newest first. One entry per run: date, what changed, issues found or fixed. Keep
 - /free-tools/ now lists the 5 interactive tools, then the AI Readiness Assessment and Quick Check, then a new section "See our own systems in action" (eyebrow "In-house demos") holding the social media automation and AI Creative Studio videos. Before, the two videos sat between the ROI Calculator and the Assessment.
 - Intro line now ends "and watch systems we run for our own business." No other text, links, videos, transcripts or FAQ changed. Only this page changed.
 - Rollback point: 3f8ad82. Script: tools/fix_freetools.py.
+
+## 2027-01-01 — Free tools interlinked + schema touch-ups
+- Each of the 6 tool pages (demo calls, builder, day simulator, missed-call calculator, ROI calculator, readiness assessment) now ends with "Try another free tool": 4 hand-picked tool cards plus "See all free tools". Every tool is now linked from at least 3 other tool pages.
+- Result-stage suggestions: ROI calculator → assessment; builder → demo calls; assessment results → ROI calculator (missed-call calculator and day simulator already had one).
+- Fix: the missed-call calculator's "See how an AI receptionist works" button now goes to /services/ai-receptionist/ (was /services/ai-chatbots/).
+- Schema: WebApplication added to /ai-readiness-assessment/; ItemList of the 6 tools added to /free-tools/ (WebPage mainEntity). /free-tools/ meta description updated to name all tools.
+- Note: FAQPage schema was already present and matches the visible FAQs on all tool pages; Google shows FAQ rich results only for a narrow set of sites, so no rich-result change is expected from it.
+- Rollback point: 3f11c86. Script: tools/fix_interlink.py.
